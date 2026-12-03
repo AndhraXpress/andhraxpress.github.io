@@ -4,7 +4,7 @@
  "url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},
  "description":"Andhra Pradesh news, politics and development updates in Telugu and English, published from the @"~cfg.x_username~" account on X.",
  "areaServed":{"@type":"AdministrativeArea","name":"Andhra Pradesh, India"},"knowsLanguage":["te","en"],
- "sameAs":[cfg.x_profile_url,cfg.archive_url]}|jsonld }}</script>
+ "sameAs":[cfg.x_profile_url]}|jsonld }}</script>
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"AboutPage","name":page_title,"url":abs_url("/about/"),"mainEntity":{"@id":abs_url("/")~"#org"}}|jsonld }}</script>
 {% endblock %}
 {% block content %}
@@ -26,7 +26,6 @@
 <h2 class="sec">Elsewhere</h2>
 <ul>
 <li><a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }} on X</a></li>
-<li><a href="{{ cfg.archive_url }}" rel="noopener" target="_blank">{{ cfg.archive_name }}</a> on GitHub</li>
 </ul>
 <div class="cta"><a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }}</a></div>
 </div>
