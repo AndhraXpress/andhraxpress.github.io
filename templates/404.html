@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block content %}
+<section class="hero"><h1>Page not found</h1><p>The page you are looking for does not exist or has moved.</p>
+<div class="cta"><a class="btn" href="{{ u('/') }}">Go to home</a><a class="btn ghost" href="{{ cfg.x_profile_url }}" target="_blank" rel="me noopener">@{{ cfg.x_username }} on X</a></div></section>
+<h2 class="sec">Latest news</h2>
+<ul class="list">{% for a in posts %}{{ card(a) }}{% endfor %}</ul>
+{% endblock %}

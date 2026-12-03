@@ -1,0 +1,73 @@
+# AndhraNow – Andhra Pradesh news site (@AndhraXpress)
+
+A static, tracker-free news website generated from the posts of the X account
+[@AndhraXpress](https://x.com/AndhraXpress). It is built for Google indexing: one
+NewsArticle page per post, district and topic pages, Google News sitemap, RSS, and a
+call-to-action on every page that sends readers back to X.
+
+Hosted free on GitHub Pages at **https://andhraxpress.github.io/** (repo `AndhraXpress/andhraxpress.github.io`).
+A GitHub Action refreshes it every hour.
+
+## What gets generated (`site/`)
+
+| URL | What |
+| --- | --- |
+| `/` | Homepage, latest 30 stories, topic and district chips |
+| `/news/YYYY/MM/<slug>-<id>/` | One article per post: title ≤ 60 chars, meta description, canonical, Open Graph, Twitter card, `NewsArticle` + `BreadcrumbList` JSON-LD, `lang` te/en, "Read on X" and "Follow @AndhraXpress" buttons |
+| `/news/`, `/news/YYYY/MM/` | Archive |
+| `/district/<name>/`, `/topic/<name>/` | Auto-tagged by AP district and topic keywords (English and Telugu) – see `scripts/taxonomy.py` |
+| `/about/` | About page with `NewsMediaOrganization` JSON-LD, `sameAs` the X profile |
+| `/sitemap.xml`, `/news_sitemap.xml` | Full sitemap and Google News sitemap (last 48 h) |
+| `/feed.xml`, `/robots.txt`, `/404.html` | RSS, robots, 404 |
+
+Very short posts (under 40 letters once links, hashtags and @mentions are removed – e.g. "🤣🤣", link-only posts)
+are not turned into pages, because thin pages hurt indexing. Change `min_chars` in `site.json` to adjust.
+
+## Files
+
+```
+site.json                 single config: base_url, names, X handle, thresholds
+data/posts.json           the posts (id, created_at, text, media, metrics)
+scripts/fetch_posts.py    pulls new posts from the X API v2 (needs X_BEARER_TOKEN)
+scripts/generate.py       posts.json -> site/
+scripts/taxonomy.py       district / topic keywords
+templates/, static/       Jinja templates, CSS (inlined into each page), logo, default share image
+.github/workflows/update.yml   hourly fetch + build + deploy to GitHub Pages
+```
+
+## One-time setup
+
+1. **Create the repo** `andhraxpress.github.io` under the `AndhraXpress` GitHub account (public).
+   If you use another repo name or a custom domain, edit `base_url` in `site.json` (the only place it is set).
+2. **Push this folder** to the `main` branch.
+3. **Enable Pages:** repo → *Settings → Pages → Build and deployment → Source: **GitHub Actions***.
+4. **Add the secret** `X_BEARER_TOKEN`: repo → *Settings → Secrets and variables → Actions → New repository secret*.
+   Value: an app-only Bearer Token from <https://developer.x.com> (project/app with read access to posts).
+   Without it the workflow still builds and deploys from the committed `data/posts.json`; it just doesn't pick up new posts.
+5. **Run it once:** *Actions → Update news site → Run workflow*. After that it runs hourly.
+6. **Google Search Console** (<https://search.google.com/search-console>):
+   1. *Add property → URL prefix* → `https://andhraxpress.github.io/`
+   2. Verify with the **HTML tag** method: paste the `<meta name="google-site-verification" ...>` into `templates/base.html` inside `<head>`, push, then click Verify.
+   3. *Sitemaps* → submit `sitemap.xml` and `news_sitemap.xml`.
+   4. Use *URL Inspection → Request indexing* on the homepage and a few articles.
+7. Optional: apply to **Google Publisher Center** (<https://publishercenter.google.com>) to be eligible for Google News / Top stories, and add the site to Bing Webmaster Tools.
+
+## Run locally
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+.venv/bin/python scripts/generate.py            # writes ./site
+cd site && python3 -m http.server 8000          # open http://localhost:8000
+X_BEARER_TOKEN=... .venv/bin/python scripts/fetch_posts.py   # optional: pull new posts first
+```
+
+`--base-url` / the `SITE_BASE_URL` env var override `base_url` for test builds.
+
+## Notes and limits
+
+- X API access: reading a user's posts needs a paid X API tier (or pay-per-use credits). The free tier cannot read posts.
+  The fetch asks for original posts only (replies and retweets are excluded) and keeps full text for long posts (`note_tweet`).
+- Images are hot-linked from X's CDN (`pbs.twimg.com`); videos show their preview image with a "watch on X" link.
+- The first load of `data/posts.json` came from the most recent ~200 posts; the Action adds everything newer.
+- X controls how x.com pages rank on Google; this site gives Google indexable pages of the same news that link to your X profile.
+- The footer and About page link to the public repo `AndhraXpress/AndhraXpress-Archive` (e-paper archive).

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page_title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ abs_url(canonical) }}">
+<meta name="robots" content="{{ 'noindex,follow' if noindex else 'index,follow,max-image-preview:large,max-snippet:-1' }}">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:site_name" content="{{ cfg.site_name }}">
+<meta property="og:type" content="{{ og_type|default('website') }}">
+<meta property="og:title" content="{{ og_title|default(page_title) }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ abs_url(canonical) }}">
+<meta property="og:locale" content="{{ 'te_IN' if lang == 'te' else 'en_IN' }}">
+<meta property="og:image" content="{{ og_image|default(default_image) }}">
+<meta name="twitter:card" content="{{ 'summary_large_image' }}">
+<meta name="twitter:site" content="@{{ cfg.x_username }}">
+<meta name="twitter:creator" content="@{{ cfg.x_username }}">
+<meta name="twitter:title" content="{{ og_title|default(page_title) }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ og_image|default(default_image) }}">
+{% block head_extra %}{% endblock %}
+<link rel="alternate" type="application/rss+xml" title="{{ cfg.site_name }} RSS" href="{{ u('/feed.xml') }}">
+<link rel="icon" href="{{ u('/favicon.svg') }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ u('/static/logo.png') }}">
+<style>{{ css|safe }}</style>
+{% block jsonld %}{% endblock %}
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="{{ u('/') }}"><img src="{{ u('/static/logo.png') }}" alt="" width="34" height="34">{{ cfg.site_name }}</a>
+  <nav class="main" aria-label="Main">
+    <a href="{{ u('/') }}">Home</a><a href="{{ u('/news/') }}">Archive</a><a href="{{ u('/about/') }}">About</a>
+    <a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }}</a>
+  </nav>
+</div></header>
+<main class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="site"><div class="wrap">
+  <div><strong>{{ cfg.site_name }}</strong> – {{ cfg.tagline }}. Every story links to the original post on <a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">X (@{{ cfg.x_username }})</a>.</div>
+  {% if nav_topics %}<h4>Topics</h4><div>{% for t in nav_topics %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
+  {% if nav_dists %}<h4>Districts</h4><div>{% for t in nav_dists %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
+  <h4>More</h4><div><a href="{{ u('/news/') }}">Archive</a><a href="{{ u('/about/') }}">About</a><a href="{{ u('/feed.xml') }}">RSS</a><a href="{{ u('/sitemap.xml') }}">Sitemap</a><a href="{{ cfg.archive_url }}" rel="noopener">E-paper archive</a></div>
+  <p>© {{ year }} {{ cfg.site_name }}. No trackers, no cookies.</p>
+</div></footer>
+</body>
+</html>

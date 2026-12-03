@@ -1,0 +1,20 @@
+{
+  "base_url": "https://andhraxpress.github.io",
+  "site_name": "AndhraNow",
+  "site_title": "AndhraNow – Andhra Pradesh News & Politics (@AndhraXpress)",
+  "tagline": "Andhra Pradesh news, politics and updates in Telugu and English",
+  "tagline_te": "ఆంధ్రప్రదేశ్ వార్తలు, రాజకీయాలు, తాజా అప్‌డేట్స్",
+  "x_username": "AndhraXpress",
+  "x_user_id": "1598110684503760896",
+  "x_profile_url": "https://x.com/AndhraXpress",
+  "contact_email": "",
+  "min_chars": 40,
+  "home_posts": 30,
+  "rss_posts": 50,
+  "news_sitemap_hours": 48,
+  "timezone": "Asia/Kolkata",
+  "min_tag_posts": 2,
+  "archive_url": "https://github.com/AndhraXpress/AndhraXpress-Archive",
+  "archive_name": "AndhraXpress Archive (district-wise e-paper collection)",
+  "github_repo": "AndhraXpress/andhraxpress.github.io"
+}

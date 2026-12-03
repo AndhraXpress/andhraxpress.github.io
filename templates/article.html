@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% set img = a.image %}
+{% set og_image = pbs(img.url, 'large') if img else default_image %}
+{% set og_title = a.title %}
+{% block head_extra %}
+<meta property="article:published_time" content="{{ a.dt|iso }}">
+<meta property="article:modified_time" content="{{ a.dt|iso }}">
+<meta property="article:author" content="{{ cfg.x_profile_url }}">
+{% for t in a.tags %}<meta property="article:tag" content="{{ t.name }}">
+{% endfor %}
+{% endblock %}
+{% block jsonld %}
+{% set crumbs = [{"@type":"ListItem","position":1,"name":"Home","item":abs_url("/")},{"@type":"ListItem","position":2,"name":"News","item":abs_url("/news/")},{"@type":"ListItem","position":3,"name":a.title,"item":abs_url(a.path)}] %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsArticle",
+ "mainEntityOfPage":{"@type":"WebPage","@id":abs_url(a.path)},
+ "headline":a.title,"description":a.desc,"articleBody":a.plain,
+ "image":[og_image],
+ "datePublished":a.dt|iso,"dateModified":a.dt|iso,
+ "inLanguage":a.lang,"isAccessibleForFree":true,
+ "articleSection":(a.tags[0].name if a.tags else "Andhra Pradesh News"),
+ "keywords":(a.tags|map(attribute="name")|join(", ")) or "Andhra Pradesh news",
+ "author":{"@type":"Organization","name":cfg.site_name,"url":cfg.x_profile_url},
+ "publisher":{"@type":"NewsMediaOrganization","name":cfg.site_name,"url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},"sameAs":[cfg.x_profile_url]},
+ "isBasedOn":a.url,"sameAs":a.url
+}|jsonld }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":crumbs}|jsonld }}</script>
+{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> › <a href="{{ u('/news/') }}">News</a>{% if a.tags %} › <a href="{{ u(a.tags[0].path) }}">{{ a.tags[0].name }}</a>{% endif %}</nav>
+<article lang="{{ a.lang }}">
+  <h1>{{ a.title }}</h1>
+  <div class="meta">By <a href="{{ cfg.x_profile_url }}" rel="author me noopener" target="_blank">{{ cfg.site_name }} (@{{ cfg.x_username }})</a> · <time datetime="{{ a.dt|iso }}">{{ a.dt|fmt_dt }}</time></div>
+  {% for m in a.media[:4] %}
+  <figure class="fig"><img src="{{ pbs(m.url, 'large') }}" alt="{{ m.alt or a.title }}"{% if m.width and m.height %} width="{{ m.width }}" height="{{ m.height }}"{% endif %} loading="{{ 'eager' if loop.first else 'lazy' }}" decoding="async" referrerpolicy="no-referrer">
+  {% if m.type != 'photo' %}<figcaption>Video preview – <a href="{{ a.url }}" rel="noopener" target="_blank">watch on X</a></figcaption>{% endif %}</figure>
+  {% endfor %}
+  <div class="body">{{ a.body|render_text }}</div>
+  {% if a.tags %}<div class="tags" aria-label="Tags">{% for t in a.tags %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
+  <aside class="xbox" lang="en">
+    <div class="meta">Original post on X · <time datetime="{{ a.dt|iso }}">{{ a.dt|fmt_dt }}</time></div>
+    <p style="margin:0 0 10px">This story was first published by <strong>@{{ cfg.x_username }}</strong> on X. See the original post, replies and video there.</p>
+    <div class="cta" style="margin:0"><a class="btn" href="{{ a.url }}" rel="noopener" target="_blank">Read on X</a><a class="btn ghost" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }}</a></div>
+  </aside>
+  <p class="note" lang="en">Posts on this site are republished from the @{{ cfg.x_username }} account on X and may contain commentary and opinion. See <a href="{{ u('/about/') }}">About</a>.</p>
+</article>
+{% if related %}<h2 class="sec" lang="en">More Andhra Pradesh news</h2><ul class="list">{% for r in related %}{{ card(r) }}{% endfor %}</ul>{% endif %}
+{% endblock %}

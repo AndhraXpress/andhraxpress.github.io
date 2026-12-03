@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block jsonld %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":abs_url("/")},{"@type":"ListItem","position":2,"name":"News archive","item":abs_url(canonical)}]}|jsonld }}</script>
+{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> › {% if mode == 'month' %}<a href="{{ u('/news/') }}">News</a> › {{ label }}{% else %}News archive{% endif %}</nav>
+<section class="hero"><h1>{% if mode == 'month' %}Andhra Pradesh news – {{ label }}{% else %}News archive{% endif %}</h1></section>
+{% if mode == 'index' %}
+<h2 class="sec">Browse by month</h2>
+<ul class="months">{% for m in months %}<li><a href="{{ u(m.path) }}">{{ m.label }}</a> ({{ m.n }})</li>{% endfor %}</ul>
+<h2 class="sec">Recent stories</h2>
+{% endif %}
+<ul class="list">{% for a in posts %}{{ card(a, loop.index <= 2) }}{% endfor %}</ul>
+{% endblock %}

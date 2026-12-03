@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block jsonld %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"NewsMediaOrganization","@id":abs_url("/")~"#org","name":cfg.site_name,"alternateName":["AndhraXpress","@"~cfg.x_username],
+ "url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},
+ "description":"Andhra Pradesh news, politics and development updates in Telugu and English, published from the @"~cfg.x_username~" account on X.",
+ "areaServed":{"@type":"AdministrativeArea","name":"Andhra Pradesh, India"},"knowsLanguage":["te","en"],
+ "sameAs":[cfg.x_profile_url,cfg.archive_url]}|jsonld }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"AboutPage","name":page_title,"url":abs_url("/about/"),"mainEntity":{"@id":abs_url("/")~"#org"}}|jsonld }}</script>
+{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> › About</nav>
+<section class="hero"><h1>About {{ cfg.site_name }}</h1></section>
+<div class="body">
+<p><strong>{{ cfg.site_name }}</strong> is the news website of the X account <a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }}</a>. It publishes Andhra Pradesh news, political updates, development and district reports in Telugu and English. This site currently carries {{ total }} stories, each republished from an original post on X and linked back to it.</p>
+<p lang="te">{{ cfg.tagline_te }} – తెలుగు, ఇంగ్లీష్ భాషల్లో.</p>
+<h2 class="sec">What you will find here</h2>
+<ul>
+<li>Andhra Pradesh politics – YSRCP, TDP, Jana Sena, BJP and elections</li>
+<li>District-wise news across Andhra Pradesh</li>
+<li>Farmers, welfare schemes, health, education, industry and the courts</li>
+</ul>
+<h2 class="sec">Editorial note</h2>
+<p>Stories are republished from the @{{ cfg.x_username }} account. They include reporting, commentary and opinion, and may quote claims made by political parties or other sources. Where a post carries a claim, the original post on X is the primary record.</p>
+<p>To suggest a correction, reply to the original post on X or message <a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }}</a>.</p>
+<h2 class="sec">Elsewhere</h2>
+<ul>
+<li><a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }} on X</a></li>
+<li><a href="{{ cfg.archive_url }}" rel="noopener" target="_blank">{{ cfg.archive_name }}</a> on GitHub</li>
+<li><a href="{{ u('/feed.xml') }}">RSS feed</a></li>
+</ul>
+<div class="cta"><a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }}</a></div>
+</div>
+{% endblock %}

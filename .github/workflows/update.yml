@@ -1,0 +1,66 @@
+name: Update news site
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly, at minute 17
+  workflow_dispatch:         # "Run workflow" button
+  push:
+    branches: [main]
+    paths-ignore:
+      - "README.md"
+      - "previews/**"
+
+permissions:
+  contents: write   # commit refreshed data/posts.json
+  pages: write      # deploy to GitHub Pages
+  id-token: write   # required by actions/deploy-pages
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Fetch new posts from X API v2
+        id: fetch
+        # Keeps the site deploying with the existing data if the token is missing or the API errors.
+        continue-on-error: true
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python scripts/fetch_posts.py
+
+      - name: Commit refreshed posts
+        run: |
+          if ! git diff --quiet -- data/posts.json; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/posts.json
+            git commit -m "data: refresh posts $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Generate site
+        run: python scripts/generate.py
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

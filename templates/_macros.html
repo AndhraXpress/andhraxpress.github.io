@@ -1,0 +1,10 @@
+{% macro card(a, first=false) %}
+<li class="card">
+  {% if a.image %}<a href="{{ u(a.path) }}" tabindex="-1" aria-hidden="true"><img class="thumb" src="{{ pbs(a.image.url, 'small') }}" alt="" width="108" height="80" loading="{{ 'eager' if first else 'lazy' }}" decoding="async"></a>{% endif %}
+  <div>
+    <h3 lang="{{ a.lang }}"><a href="{{ u(a.path) }}">{{ a.title }}</a></h3>
+    <p lang="{{ a.lang }}">{{ a.desc }}</p>
+    <div class="meta"><time datetime="{{ a.dt|iso }}">{{ a.dt|fmt_dt }}</time>{% for t in a.tags[:3] %} · <a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>
+  </div>
+</li>
+{% endmacro %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "_macros.html" import card %}
+{% block jsonld %}
+{% set items = [] %}{% for a in posts[:50] %}{% set _ = items.append({"@type":"ListItem","position":loop.index,"url":abs_url(a.path)}) %}{% endfor %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"CollectionPage","name":h1,"description":description,"url":abs_url(canonical),"inLanguage":["te","en"],
+ "isPartOf":{"@type":"WebSite","name":cfg.site_name,"url":abs_url("/")},
+ "mainEntity":{"@type":"ItemList","itemListElement":items}}|jsonld }}</script>
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":abs_url("/")},{"@type":"ListItem","position":2,"name":h1,"item":abs_url(canonical)}]}|jsonld }}</script>
+{% endblock %}
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ u('/') }}">Home</a> › {{ h1 }}</nav>
+<section class="hero"><h1>{{ h1 }} – Andhra Pradesh</h1><p lang="te">{{ te }}</p>
+<p>{{ posts|length }} stories from <a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }}</a>, newest first.</p>
+<div class="cta"><a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }}</a></div></section>
+<ul class="list">{% for a in posts %}{{ card(a, loop.index <= 2) }}{% endfor %}</ul>
+{% endblock %}
