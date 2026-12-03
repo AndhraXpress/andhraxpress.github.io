@@ -20,16 +20,28 @@ A GitHub Action refreshes it every hour.
 | `/sitemap.xml`, `/news_sitemap.xml` | Full sitemap and Google News sitemap (last 48 h) |
 | `/feed.xml`, `/robots.txt`, `/404.html` | RSS, robots, 404 |
 
-Very short posts (under 40 letters once links, hashtags and @mentions are removed – e.g. "🤣🤣", link-only posts)
-are not turned into pages, because thin pages hurt indexing. Change `min_chars` in `site.json` to adjust.
+Only three kinds of original posts are published (rules and keywords are in `site.json` under `filter`, so they can be tuned without editing code):
+
+1. **News videos** – the post has native X video (reaction GIFs alone are not enough).
+2. **Paper clippings** – a photo that looks like a newspaper / e-paper clipping or an official document (Telugu/English OCR, text density, mastheads such as Eenadu, Sakshi, Prajasakti, Andhra Jyothy).
+3. **Data** – the caption or an image contains figures and units (%, ₹, crore, lakh, seats, votes, and the Telugu equivalents), or the image is a chart, table or infographic.
+
+**Tagged tweets are excluded:** if the visible text contains an `@handle` of another account, the post is left off, even if it also has a video or a clipping. An `@` that appears only inside an expanded URL does not count. Replies and retweets are already excluded when posts are fetched.
+
+`data/posts.json` stays complete (so a change to the rules can be replayed). Each run writes `data/filter_report.json` (per-post include/exclude reason) and `data/media_cache.json` (OCR judgements, so CI only downloads new images). Tesseract with the Telugu language pack is required in CI; the workflow installs it.
+
+Very short captions on a video or a clipping still get a page. Change the thresholds and keyword lists in `site.json` to adjust.
 
 ## Files
 
 ```
 site.json                 single config: base_url, names, X handle, thresholds
-data/posts.json           the posts (id, created_at, text, media, metrics)
+data/posts.json           the posts (id, created_at, text, media, metrics) — unfiltered
+data/filter_report.json   per-post include/exclude reason (video / clipping / data / tagged)
+data/media_cache.json     cached OCR judgements for photos
 scripts/fetch_posts.py    pulls new posts from the X API v2 (needs X_BEARER_TOKEN)
-scripts/generate.py       posts.json -> site/
+scripts/generate.py       posts.json -> filter -> site/
+scripts/filter.py         content filter (rules from site.json)
 scripts/taxonomy.py       district / topic keywords
 templates/, static/       Jinja templates, CSS (inlined into each page), logo, default share image
 .github/workflows/update.yml   hourly fetch + build + deploy to GitHub Pages

@@ -13,6 +13,7 @@ from markupsafe import Markup, escape
 
 sys.path.insert(0, str(Path(__file__).parent))
 from taxonomy import DISTRICTS, TOPICS, tag_post  # noqa: E402
+from filter import apply_filter, save_cache, save_report  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
@@ -101,13 +102,11 @@ def build_model(cfg, posts, now):
         dt = datetime.fromisoformat(p["created_at"].replace("Z", "+00:00")).astimezone(tz)
         text = p["text"]
         words = strip_noise(text)
-        if letters(words) < cfg["min_chars"]:
-            skipped += 1
-            continue
         title, title_is_full, first_line = make_title(text)
         if not title:
-            skipped += 1
-            continue
+            # Media-led posts (a video, a clipping) may have a short caption.
+            seed = lead_clean(re.sub(r"\s+", " ", words)) or "Andhra Pradesh news update"
+            title, title_is_full, first_line = trim(seed, 60)[0], False, seed
         dists, tops = tag_post(text)
         lang = detect_lang(words)
         # description: the rest of the text after the headline, else everything
@@ -150,7 +149,10 @@ def main():
     out = Path(args.out)
 
     data = json.loads((ROOT / "data" / "posts.json").read_text())
-    arts, skipped = build_model(cfg, data["posts"], now)
+    included, report, cache = apply_filter(data["posts"], cfg)
+    save_cache(cache)
+    save_report(report)
+    arts, skipped = build_model(cfg, included, now)
 
     # --- tag indexes
     by_dist, by_topic = defaultdict(list), defaultdict(list)
@@ -345,7 +347,10 @@ def main():
         "User-agent: *\nAllow: /\n\n"
         f"Sitemap: {abs_url('/sitemap.xml')}\nSitemap: {abs_url('/news_sitemap.xml')}\n", encoding="utf-8")
 
-    print(json.dumps(dict(posts_in_data=len(data["posts"]), articles=len(arts), skipped_thin=skipped, district_pages=len(dist_pages),
+    print(json.dumps(dict(posts_in_data=len(data["posts"]), included=report["included"],
+                          by_category=report["by_category"],
+                          excluded_tagged=report["excluded_tagged"], excluded_other=report["excluded_other"],
+                          articles=len(arts), skipped_thin=skipped, district_pages=len(dist_pages),
                           topic_pages=len(topic_pages), month_pages=len(months), news_sitemap_items=len(recent),
                           sitemap_urls=len(sitemap_urls), base_url=base_url, out=str(out))))
 

@@ -10,7 +10,7 @@
 <section class="hero">
   <h1>Andhra Pradesh News &amp; Politics</h1>
   <p lang="te">{{ cfg.tagline_te }}</p>
-  <p>Latest news, political updates and district reports from <strong>{{ cfg.site_name }}</strong> (<a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }}</a>), in Telugu and English.</p>
+  <p>News videos, newspaper clippings and data-led posts from <strong>{{ cfg.site_name }}</strong> (<a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">@{{ cfg.x_username }}</a>), in Telugu and English. Posts that tag other accounts are not listed here.</p>
   <div class="cta"><a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }} on X</a><a class="btn ghost" href="{{ u('/feed.xml') }}">RSS</a></div>
   {% if nav_topics %}<div class="chips" aria-label="Topics">{% for t in nav_topics %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
 </section>
