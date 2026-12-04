@@ -1,15 +1,100 @@
 {
- "posts_in_data": 197,
- "included": 115,
+ "posts_in_data": 205,
+ "included": 123,
  "by_category": {
-  "video": 71,
-  "clipping": 28,
-  "data": 48
+  "video": 75,
+  "clipping": 32,
+  "data": 53
  },
  "excluded_tagged": 46,
  "excluded_other": 36,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2128782979287691493",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Remembering Sri K. Rosaiah Garu on his Death Anniversary! 🙏🏻🤍\n\n#Chandrababu #KonijetiRosaiah #AndhraPradesh #AndhraNow\n#AndhrNowArchives"
+  },
+  {
+   "id": "2128778921512443992",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2195c/25l; ocr-stats:4,550 కోట్లు,12%,2400 కోట్లు,రూ.4,550",
+   "mentions": [],
+   "text": "జగన్ గారి పోర్టు ఆధారిత అభివృద్ధి, ఫిష్ మార్టుల గురించి చెబితే వెటకారం చేశారు. ఇప్పుడు పోర్టుల వల్ల వచ్చే ఉద్యోగాలు, పరిశ్రమలు, వాణిజ్యం, రాష్ట్ర ఆదాయం గురించి ఈనాడే రాస్తోంది! 😌\n\n"
+  },
+  {
+   "id": "2128775866398240841",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1,092",
+   "mentions": [],
+   "text": "కొండగట్టు అంజన్నకు 1,092 శ్రీరామ నామాలతో రామకోటి శాలువా! 🙏\n\nసిరిసిల్లకు చెందిన చేనేత కళాకారుడు హరిప్రసాద్ రెండు రోజుల పాటు శ్రమించి మగ్గంపై 1,092 శ్రీరామ నామాలను నేస్తూ ప్రత్యేక పట"
+  },
+  {
+   "id": "2128772570216329717",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "టీడీపీకి ఓటేయలేదని గ్రామానికే కరెంటు కట్  ?\n\nఎన్టీఆర్ జిల్లా తిరువూరు మండలం అక్కపాలెంలో పంచాయతీ ఎన్నికల్లో టీడీపీకి ఓటు వేయలేదనే కారణంతో విద్యుత్ వైర్లు కట్ చేశారు\n\n#AndhraPradesh "
+  },
+  {
+   "id": "2128765245292228700",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మహిళా సాధికారత అంటే ఇదేనా చంద్రబాబు గారూ? 💔\n\nఓటు వేయనీయడం లేదని ప్రశ్నించినందుకే ఒక మహిళ ఇంటిపై పెట్రోల్ పోసి నిప్పంటించారనే వార్త కలచివేస్తోంది!\n\nతన ఓటు హక్కు కోసం గొంతెత్తిన ఆడబి"
+  },
+  {
+   "id": "2128607902491389977",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1228c/11l; table-digits:56; image:dense-text:762c/16l; ocr-stats:2000 crores; image:ocr-stats:2.58%,10.32%,206.40 Cr,21,032 Cr; text-stats:2,000 కోట్ల,3,651 కోట్ల,2,000 కోట్లు,10.32%,17 కోట్లు,206.40 కోట్లు",
+   "mentions": [],
+   "text": "🚨 అమరావతి పేరుతో ₹2,000 కోట్ల అప్పు… పదేళ్లలో ₹3,651 కోట్ల చెల్లింపులు!\n\n2018 ఆగస్టు 16న APCRDA తీసుకున్న అమరావతి బాండ్ల అప్పు లెక్కలివి.\n\n🔴 అప్పు: ₹2,000 కోట్లు\n🔴 వడ్డీ రేటు: 10.3"
+  },
+  {
+   "id": "2128564488987193843",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1301c/25l; image:dense-text:1533c/24l; image:dense-text:1133c/20l; table-digits:37; image:dense-text:411c/13l",
+   "mentions": [],
+   "text": "పవన్‌ కల్యాణ్‌ గారి పంచాయతీరాజ్‌ శాఖ పనితీరు ఇదేనా?\n\nపల్లెల్లో పారిశుధ్యం మెరుగుపరుస్తాం.. గ్రామాల రూపురేఖలు మారుస్తాం.. అంటూ ప్రకటనలు గుప్పిస్తే సరిపోదు!\n\nగ్రామాల్లో మురుగు పేరుకు"
+  },
+  {
+   "id": "2128541393517740434",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:document:government of andhra pradesh; table-digits:44; image:document:abstract; table-digits:68; text-stats:10 కోట్ల,రూ.10",
+   "mentions": [],
+   "text": "కాంగ్రెస్ వ్యతిరేక DNA అంటూ నీతులు చెప్పే చంద్రబాబు.. 2019లో అదే కాంగ్రెస్‌తో రాజకీయ వేదిక పంచుకున్న చరిత్రను ఎలా మరిచిపోయారు?\n\nమరోవైపు, ఢిల్లీలో నిర్వహించిన ఒక్కరోజు ధర్మపోరాట దీక"
+  },
   {
    "id": "2128518691814019374",
    "included": true,
