@@ -1,15 +1,26 @@
 {
- "posts_in_data": 205,
- "included": 123,
+ "posts_in_data": 206,
+ "included": 124,
  "by_category": {
-  "video": 75,
+  "video": 76,
   "clipping": 32,
-  "data": 53
+  "data": 54
  },
  "excluded_tagged": 46,
  "excluded_other": 36,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2128846046910443772",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:32,458 కోట్లు,5,223.90 కోట్లు,16%,₹32,458,₹5,223.90,32,458",
+   "mentions": [],
+   "text": "రాష్ట్ర పునర్నిర్మాణం మాటలకే పరిమితమా?\nకేంద్రం దగ్గర సాగని కూటమి పలుకుబడి!\n\n2026-27 బడ్జెట్‌లో కేంద్రం నుంచి రావాల్సిన అంచనా నిధులు ₹32,458 కోట్లు. తొలి ఆరు నెలల్లో విడుదలైంది కేవల"
+  },
   {
    "id": "2128782979287691493",
    "included": true,
