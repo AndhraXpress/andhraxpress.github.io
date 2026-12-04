@@ -24,11 +24,13 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -56,14 +58,45 @@ jobs:
             git config user.name  "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "data: refresh posts and filter cache $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            # Rebase onto latest main, then push with retries. Never force-push.
+            for i in 1 2 3; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                echo "Rebase conflict; retrying with -X theirs (local data commit wins)"
+                git rebase --abort || true
+                if ! git rebase -X theirs origin/main; then
+                  echo "Rebase failed even with -X theirs"
+                  git rebase --abort || true
+                  sleep 10
+                  continue
+                fi
+              fi
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $i failed; waiting to retry..."
+              sleep 10
+            done
+            echo "Push failed after 3 attempts"
+            exit 1
           fi
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - id: deployment
-        uses: actions/deploy-pages@v4
+        name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      - name: Wait before retrying Pages deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+
+      - id: deployment_retry
+        name: Retry deploy to GitHub Pages
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v5
