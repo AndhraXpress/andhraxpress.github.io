@@ -47,6 +47,10 @@ templates/, static/       Jinja templates, CSS (inlined into each page), logo, d
 .github/workflows/update.yml   hourly fetch + build + deploy to GitHub Pages
 ```
 
+## Landing pages (`pages/`)
+
+`pages/<slug>/page.json` (+ optional `pages/<slug>/assets/`) is rendered by `scripts/generate.py` to `/<slug>/` with `templates/video_page.html`; the assets are copied next to it. Pages are listed in `sitemap.xml`, their videos in `video_sitemap.xml` (also in `robots.txt`), and linked from the homepage and footer. First page: `/jagan-investments/` (Andhra investments by Jagan, 2019–24: two videos, transcript, list of 36 industries, VideoObject / ItemList / FAQPage JSON-LD). The hourly refresh does not touch `pages/`.
+
 ## One-time setup
 
 1. **Create the repo** `andhraxpress.github.io` under the `AndhraXpress` GitHub account (public).

@@ -256,6 +256,23 @@ def main():
     def render(tpl, **kw):
         return env.get_template(tpl).render(**common, **kw)
 
+    # --- landing pages: pages/<slug>/page.json (+ assets/) -> /<slug>/ (static video/data pages, see README)
+    featured, video_entries = [], []
+    landing = [(pj, json.loads(pj.read_text(encoding="utf-8"))) for pj in sorted((ROOT / "pages").glob("*/page.json"))]
+    common["featured"] = [dict(path=f"/{pg['slug']}/", title=pg["h1"], blurb=pg["blurb"]) for _, pg in landing]
+    for pj, pg in landing:
+        slug = pg["slug"]
+        for i, r in enumerate(pg["industries"], 1):
+            r["jsonld"] = {"@type": "ListItem", "position": i, "name": r["name"], "url": abs_url(f"/{slug}/#industry-{r['entry']}")}
+        if (pj.parent / "assets").is_dir():
+            shutil.copytree(pj.parent / "assets", out / slug, dirs_exist_ok=True)
+        write(f"/{slug}/", render("video_page.html", p=pg, h1=pg["h1"], canonical=f"/{slug}/", page_title=pg["page_title"],
+                                 description=pg["description"], lang="en"))
+        pub = datetime.fromisoformat(pg["published"])
+        sitemap_urls.append((f"/{slug}/", pub, dict(url=abs_url(f"/{slug}/og-andhra-investments-by-jagan.jpg"))))
+        for v in pg.get("videos", []):
+            video_entries.append(dict(page=f"/{slug}/", pub=pub, **v))
+
     latest = arts[: cfg["home_posts"]]
     newest = arts[0]["dt"] if arts else now
 
@@ -342,10 +359,26 @@ def main():
            f'<atom:link href="{x(abs_url("/feed.xml"))}" rel="self" type="application/rss+xml"/>' + "".join(items) + "</channel></rss>\n")
     (out / "feed.xml").write_text(rss, encoding="utf-8")
 
+    # --- video sitemap (landing pages): one <url> per page, one <video:video> per video
+    if video_entries:
+        lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">']
+        for page in dict.fromkeys(v["page"] for v in video_entries):
+            lines.append(f"<url><loc>{x(abs_url(page))}</loc>")
+            for v in (e for e in video_entries if e["page"] == page):
+                lines.append(f"<video:video><video:thumbnail_loc>{x(abs_url(page + v['cover']))}</video:thumbnail_loc>"
+                             f"<video:title>{x(v['title'])}</video:title><video:description>{x(v['desc'])}</video:description>"
+                             f"<video:content_loc>{x(abs_url(page + v['file']))}</video:content_loc><video:duration>{v['duration']}</video:duration>"
+                             f"<video:publication_date>{iso(v['pub'])}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>")
+            lines.append("</url>")
+        lines.append("</urlset>")
+        (out / "video_sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
     # --- robots
     (out / "robots.txt").write_text(
         "User-agent: *\nAllow: /\n\n"
-        f"Sitemap: {abs_url('/sitemap.xml')}\nSitemap: {abs_url('/news_sitemap.xml')}\n", encoding="utf-8")
+        f"Sitemap: {abs_url('/sitemap.xml')}\nSitemap: {abs_url('/news_sitemap.xml')}\n"
+        + (f"Sitemap: {abs_url('/video_sitemap.xml')}\n" if video_entries else ""), encoding="utf-8")
 
     print(json.dumps(dict(posts_in_data=len(data["posts"]), included=report["included"],
                           by_category=report["by_category"],

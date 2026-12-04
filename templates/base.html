@@ -43,7 +43,7 @@
   <div><strong>{{ cfg.site_name }}</strong> – {{ cfg.tagline }}. Every story links to the original post on <a href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">X (@{{ cfg.x_username }})</a>.</div>
   {% if nav_topics %}<h4>Topics</h4><div>{% for t in nav_topics %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
   {% if nav_dists %}<h4>Districts</h4><div>{% for t in nav_dists %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
-  <h4>More</h4><div><a href="{{ u('/news/') }}">Archive</a><a href="{{ u('/about/') }}">About</a></div>
+  <h4>More</h4><div>{% for f in featured|default([]) %}<a href="{{ u(f.path) }}">{{ f.title }}</a>{% endfor %}<a href="{{ u('/news/') }}">Archive</a><a href="{{ u('/about/') }}">About</a></div>
   <p>© {{ year }} {{ cfg.site_name }}. No trackers, no cookies.</p>
 </div></footer>
 </body>

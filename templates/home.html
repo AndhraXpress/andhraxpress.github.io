@@ -14,6 +14,7 @@
   <div class="cta"><a class="btn" href="{{ cfg.x_profile_url }}" rel="me noopener" target="_blank">Follow @{{ cfg.x_username }} on X</a></div>
   {% if nav_topics %}<div class="chips" aria-label="Topics">{% for t in nav_topics %}<a href="{{ u(t.path) }}">{{ t.name }}</a>{% endfor %}</div>{% endif %}
 </section>
+{% for f in featured|default([]) %}<div class="feat"><h2><a href="{{ u(f.path) }}">{{ f.title }}</a></h2><p>{{ f.blurb }}</p></div>{% endfor %}
 <h2 class="sec">Latest news</h2>
 <ul class="list">{% for a in posts %}{{ card(a, loop.index <= 2) }}{% endfor %}</ul>
 <p><a href="{{ u('/news/') }}">All {{ total }} stories in the archive →</a></p>
