@@ -1,15 +1,33 @@
 {
- "posts_in_data": 207,
+ "posts_in_data": 209,
  "included": 125,
  "by_category": {
   "video": 76,
   "clipping": 33,
   "data": 55
  },
- "excluded_tagged": 46,
- "excluded_other": 36,
+ "excluded_tagged": 47,
+ "excluded_other": 37,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2128926041523855490",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "kktpaty"
+   ],
+   "text": "Wishing you a happy birthday @kktpaty Anna ❤️"
+  },
+  {
+   "id": "2128904236922528139",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "BREAKING:\n\nYSRCP కి రాజీనామాపై ధర్మవరం మాజీ MLA కేతిరెడ్డి వెంకటరామిరెడ్డి క్లారిటీ\n\nతాను రాజీనామా చేస్తానంటూ జరుగుతున్న ప్రచారాన్ని ఖండించిన కేతిరెడ్డి"
+  },
   {
    "id": "2128891976888049974",
    "included": true,
