@@ -1,15 +1,26 @@
 {
- "posts_in_data": 206,
- "included": 124,
+ "posts_in_data": 207,
+ "included": 125,
  "by_category": {
   "video": 76,
-  "clipping": 32,
-  "data": 54
+  "clipping": 33,
+  "data": 55
  },
  "excluded_tagged": 46,
  "excluded_other": 36,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2128891976888049974",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:261c/19l; ocr-stats:76.7%,24694 cr,cr 1,18,995; text-stats:76.7%,18,995 cr,21,270 cr,4,845 cr,4,014 cr,5,224 cr",
+   "mentions": [],
+   "text": "Andhra Pradesh Central Grants Fall 76.7% After 2024: Jagan vs Naidu\n\nCentral grants to Andhra Pradesh fell 76.7% after 2024 📉 April–September grants (CAG actuals): 2022: ₹18,995 cr"
+  },
   {
    "id": "2128846046910443772",
    "included": true,

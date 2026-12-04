@@ -1723,5 +1723,25 @@
    "avg_confidence": 55.7
   },
   "preview": "ఈనె టీ 42 8 ° @ https://goir.ap.gov.in : Search Government Orders - from June, 2008 DEPARTMENT -FINANCE ఇ SECTION, \"| 60౫0 715 | ‘AMOUNT IN GO From: SEARCH TEXT Search ‘otal Record(s) Found: 19 ‘Number of records per page: 100 + co Amount ౧"
+ },
+ "https://pbs.twimg.com/media/HYtX-DWWwAAMM7k.jpg": {
+  "url": "https://pbs.twimg.com/media/HYtX-DWWwAAMM7k.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:261c/19l; ocr-stats:76.7%,24694 cr,cr 1,18,995",
+  "metrics": {
+   "width": 1600,
+   "height": 900,
+   "good_chars": 261,
+   "good_lines": 19,
+   "telugu_chars": 3,
+   "digits": 63,
+   "long_telugu_words": 0,
+   "avg_confidence": 83.7
+  },
+  "preview": "Central grants to Andhra Pradesh collapsed after 2024 @ April-September grants-in-aid, ₹ crore, CAG actuals Govt change June 2024 | | ‘Average Apr-Sep grants fell మమా 76.7% | 0 18,995 1 220133 24694 cr 1 1 1 1 | 1 5,224 4,845 | 1 2022 2023 "
  }
 }
