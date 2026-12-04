@@ -1,7 +1,47 @@
 {
  "account": "AndhraXpress",
- "post_count": 207,
+ "post_count": 209,
  "posts": [
+  {
+   "id": "2128926041523855490",
+   "created_at": "2026-12-04T18:54:56.000Z",
+   "text": "Wishing you a happy birthday @kktpaty Anna ❤️",
+   "lang": null,
+   "media": [
+    {
+     "type": "animated_gif",
+     "url": "https://pbs.twimg.com/tweet_video_thumb/HYt28uYXMAAQnBt.jpg",
+     "width": 480,
+     "height": 320,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "views": 231,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2128926041523855490"
+  },
+  {
+   "id": "2128904236922528139",
+   "created_at": "2026-12-04T17:28:17.000Z",
+   "text": "BREAKING:\n\nYSRCP కి రాజీనామాపై ధర్మవరం మాజీ MLA కేతిరెడ్డి వెంకటరామిరెడ్డి క్లారిటీ\n\nతాను రాజీనామా చేస్తానంటూ జరుగుతున్న ప్రచారాన్ని ఖండించిన కేతిరెడ్డి",
+   "lang": null,
+   "media": [],
+   "metrics": {
+    "likes": 39,
+    "reposts": 5,
+    "replies": 1,
+    "quotes": 0,
+    "views": 731,
+    "bookmarks": 2
+   },
+   "url": "https://x.com/AndhraXpress/status/2128904236922528139"
+  },
   {
    "id": "2128891976888049974",
    "created_at": "2026-12-04T16:39:34.000Z",
