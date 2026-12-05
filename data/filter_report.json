@@ -1,15 +1,33 @@
 {
- "posts_in_data": 215,
- "included": 129,
+ "posts_in_data": 217,
+ "included": 130,
  "by_category": {
   "video": 79,
   "clipping": 34,
-  "data": 57
+  "data": 58
  },
  "excluded_tagged": 49,
- "excluded_other": 37,
+ "excluded_other": 38,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129198087495147903",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పాడేరు జిల్లాలో దారుణం\n\nకొన ఊపిరితో ఉన్న మహిళకు వైద్యం అందించని డాక్టర్లు\n\nపరీక్షలు చేయకుండానే మహిళ చనిపోయిందని నిర్ధారణ\n\nతల్లికి సీపీఆర్ చేసి ప్రాణాలు కాపాడిన కుమారుడు\n\nవైద్యుల ని"
+  },
+  {
+   "id": "2129195149796548893",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "image:ocr-stats:seats 11",
+   "mentions": [],
+   "text": "మీరు గెలుస్తాము అన్న ప్రతి సారి పడిపోయారు సో పిచ్చ లైట్  https://twitter.com/paulesupaadham/status/2129177042101104769"
+  },
   {
    "id": "2129121654018330983",
    "included": true,
