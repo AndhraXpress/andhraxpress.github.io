@@ -1,15 +1,84 @@
 {
- "posts_in_data": 217,
- "included": 130,
+ "posts_in_data": 224,
+ "included": 134,
  "by_category": {
-  "video": 79,
-  "clipping": 34,
-  "data": 58
+  "video": 81,
+  "clipping": 36,
+  "data": 60
  },
- "excluded_tagged": 49,
- "excluded_other": 38,
+ "excluded_tagged": 50,
+ "excluded_other": 40,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129262639108784160",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Same inflation will destroy TDP and JSP led NDA  in AP.. YSJ will become CM in 2029 .."
+  },
+  {
+   "id": "2129253451783643521",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి; ocr-stats:1 రూ,8030.50కోట్లు,7,000 కోట్లు,15,030.50 కోట్లు; text-stats:రూ.15",
+   "mentions": [],
+   "text": "రైతు మెడపై రికవరీ కత్తి.. కుదేలవుతున్న అన్నదాత!\n\n▪️ మార్కెట్లో బంగారం ధరల పతనంతో గోల్డ్ లోన్ల విలువపై ఒత్తిడి\n\n▪️ రుణాలపై అదనపు చెల్లింపులంటూ బ్యాంకుల నుంచి నోటీసులు\n\n▪️ కాసుకు రూ."
+  },
+  {
+   "id": "2129246959986708787",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:540c/18l; table-digits:182; text-stats:4.5%,3.4%,7.3%,5.9%",
+   "mentions": [],
+   "text": "📊 Andhra Pradesh's unemployment rate declined between 2019 and 2024\n\nAccording to RBI data:\n\n🔹 Rural unemployment: 4.5% → 3.4%\n🔹 Urban unemployment: 7.3% → 5.9%\n\nA decline of 1.1 p"
+  },
+  {
+   "id": "2129241635401723944",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "GuruMYSRCP",
+    "NandigamSuresh7"
+   ],
+   "text": "మా నాయకుడు సామాన్య కార్యకర్తలకు ఇచ్చిన గౌరవం ఏంటో చెప్పడానికి @GuruMYSRCP గారు, @NandigamSuresh7 గారే సాక్ష్యం. సామాన్య కార్యకర్తలను ఏకంగా దేశ ప్రధాని ఉండే పార్లమెంట్‌లో కూర్చోబెట్"
+  },
+  {
+   "id": "2129230666801766515",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🔴 WE ARE LIVE – Please Join NOW!\n\n🎙️ YSRCP America Global Twitter Space has started!\n\n🔗 Join here:\n\n🎤 Special Guest: శ్రీ పుత్తా శివశంకర్ రెడ్డి గారు, YSRCP State Deputy General Se"
+  },
+  {
+   "id": "2129227946934018083",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మన ప్రాపర్టీస్ ఒకసారి చెక్ చేసుకుందామా"
+  },
+  {
+   "id": "2129226366314774768",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "1. Luno Lounge Bar &amp; Kitchen Pub – Gachibowli, Hyderabad\n2. The Rhythm Castle – Kadthal, Telangana\n3. DISHOOM JAIL MANDI – AS Rao Nagar, Hyderabad\n4. Check Inn – Three-Star Hot"
+  },
   {
    "id": "2129198087495147903",
    "included": false,
