@@ -9,6 +9,9 @@
   "x_profile_url": "https://x.com/AndhraXpress",
   "same_as": [
     "https://x.com/AndhraXpress",
+    "https://www.facebook.com/AndhraXpress",
+    "https://www.youtube.com/@AndhraNow",
+    "https://www.instagram.com/truethcheckap/",
     "https://github.com/AndhraXpress"
   ],
   "google_site_verification": "",
@@ -158,5 +161,23 @@
       "image_min_good_chars": 120,
       "min_comma_numbers": 2
     }
-  }
+  },
+  "socials": [
+    {
+      "name": "X",
+      "url": "https://x.com/AndhraXpress"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/AndhraXpress"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@AndhraNow"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/truethcheckap/"
+    }
+  ]
 }
