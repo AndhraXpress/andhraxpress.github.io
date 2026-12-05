@@ -128,6 +128,22 @@ def build_model(cfg, posts, now):
         )
         arts.append(a)
     arts.sort(key=lambda a: a["dt"], reverse=True)
+    # Unique <title> and meta description per page: disambiguate repeats with the date (then time).
+    for field, limit in (("title", None), ("desc", None)):
+        counts = defaultdict(int)
+        for a in arts:
+            counts[a[field]] += 1
+        for a in arts:
+            if counts[a[field]] > 1:
+                d = f"{a['dt'].day} {a['dt']:%b %Y}"
+                a[field] = f"{a[field]} – {d}" if field == "title" else f"{d}: {a[field]}"
+        counts = defaultdict(int)
+        for a in arts:
+            counts[a[field]] += 1
+        for a in arts:
+            if counts[a[field]] > 1:
+                t = f"{a['dt']:%H:%M}"
+                a[field] = f"{a[field]} {t}" if field == "title" else f"{t} {a[field]}"
     return arts, skipped
 
 
@@ -373,6 +389,10 @@ def main():
             lines.append("</url>")
         lines.append("</urlset>")
         (out / "video_sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # --- IndexNow key file (Bing/Yandex/Seznam/Naver): /<key>.txt containing the key
+    if cfg.get("indexnow_key"):
+        (out / f"{cfg['indexnow_key']}.txt").write_text(cfg["indexnow_key"], encoding="utf-8")
 
     # --- robots
     (out / "robots.txt").write_text(

@@ -3,7 +3,7 @@
 {% block jsonld %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":abs_url("/")~"#website","url":abs_url("/"),"name":cfg.site_name,"description":cfg.tagline,"inLanguage":["te","en"],"publisher":{"@id":abs_url("/")~"#org"}},
- {"@type":"NewsMediaOrganization","@id":abs_url("/")~"#org","name":cfg.site_name,"alternateName":"@"~cfg.x_username,"url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},"sameAs":[cfg.x_profile_url]}
+ {"@type":"NewsMediaOrganization","@id":abs_url("/")~"#org","name":cfg.site_name,"alternateName":"@"~cfg.x_username,"url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},"sameAs":cfg.same_as}
 ]}|jsonld }}</script>
 {% endblock %}
 {% block content %}

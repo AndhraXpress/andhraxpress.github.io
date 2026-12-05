@@ -8,7 +8,9 @@
 <link rel="canonical" href="{{ abs_url(canonical) }}">
 <meta name="robots" content="{{ 'noindex,follow' if noindex else 'index,follow,max-image-preview:large,max-snippet:-1' }}">
 <meta name="theme-color" content="#c2410c">
-<meta property="og:site_name" content="{{ cfg.site_name }}">
+{% if cfg.google_site_verification %}<meta name="google-site-verification" content="{{ cfg.google_site_verification }}">
+{% endif %}{% if cfg.bing_site_verification %}<meta name="msvalidate.01" content="{{ cfg.bing_site_verification }}">
+{% endif %}<meta property="og:site_name" content="{{ cfg.site_name }}">
 <meta property="og:type" content="{{ og_type|default('website') }}">
 <meta property="og:title" content="{{ og_title|default(page_title) }}">
 <meta property="og:description" content="{{ description }}">
@@ -22,6 +24,8 @@
 <meta name="twitter:description" content="{{ description }}">
 <meta name="twitter:image" content="{{ og_image|default(default_image) }}">
 {% block head_extra %}{% endblock %}
+<link rel="preconnect" href="https://pbs.twimg.com" crossorigin>
+<link rel="sitemap" type="application/xml" title="Sitemap" href="{{ u('/sitemap.xml') }}">
 <link rel="alternate" type="application/rss+xml" title="{{ cfg.site_name }} RSS" href="{{ u('/feed.xml') }}">
 <link rel="icon" href="{{ u('/favicon.svg') }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ u('/static/logo.png') }}">

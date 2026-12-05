@@ -21,7 +21,7 @@
  "articleSection":(a.tags[0].name if a.tags else "Andhra Pradesh News"),
  "keywords":(a.tags|map(attribute="name")|join(", ")) or "Andhra Pradesh news",
  "author":{"@type":"Organization","name":cfg.site_name,"url":cfg.x_profile_url},
- "publisher":{"@type":"NewsMediaOrganization","name":cfg.site_name,"url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},"sameAs":[cfg.x_profile_url]},
+ "publisher":{"@type":"NewsMediaOrganization","name":cfg.site_name,"url":abs_url("/"),"logo":{"@type":"ImageObject","url":publisher_logo,"width":512,"height":512},"sameAs":cfg.same_as},
  "isBasedOn":a.url,"sameAs":a.url
 }|jsonld }}</script>
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":crumbs}|jsonld }}</script>

@@ -48,6 +48,10 @@ jobs:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
         run: python scripts/fetch_posts.py
 
+      - name: Snapshot the live sitemap (for IndexNow change detection)
+        continue-on-error: true
+        run: curl -fsSL --max-time 30 https://andhraxpress.github.io/sitemap.xml -o /tmp/old_sitemap.xml || true
+
       - name: Generate site
         run: python scripts/generate.py
 
@@ -100,3 +104,10 @@ jobs:
         name: Retry deploy to GitHub Pages
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
+
+      - name: Ping IndexNow (Bing, Yandex) with new or changed URLs
+        # Never fails the run: a failed ping only means Bing finds the pages via the sitemap later.
+        continue-on-error: true
+        run: |
+          sleep 20   # let the Pages CDN pick up the new deploy
+          python scripts/indexnow.py --old /tmp/old_sitemap.xml --new site/sitemap.xml

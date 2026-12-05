@@ -87,3 +87,10 @@ X_BEARER_TOKEN=... .venv/bin/python scripts/fetch_posts.py   # optional: pull ne
 - The first load of `data/posts.json` came from the most recent ~200 posts; the Action adds everything newer.
 - X controls how x.com pages rank on Google; this site gives Google indexable pages of the same news that link to your X profile.
 - The footer and About page link to the public repo `AndhraXpress/AndhraXpress-Archive` (e-paper archive).
+
+## Search-engine indexing
+
+- `site.json` -> `google_site_verification` / `bing_site_verification`: paste the code from Search Console / Bing Webmaster (the `content` value of the HTML tag); it is rendered as a `<meta>` tag on every page. Empty = no tag.
+- `site.json` -> `indexnow_key`: IndexNow key; the file `/<key>.txt` is generated on every build. `scripts/indexnow.py` runs after each deploy (see workflow), diffs the new `sitemap.xml` against the previously live one and pings `api.indexnow.org` with new or changed URLs (Bing, Yandex, Seznam, Naver). Never fails the run. Google ignores IndexNow: submit `sitemap.xml`, `news_sitemap.xml`, `video_sitemap.xml` in Search Console.
+- `site.json` -> `same_as`: profiles used as `sameAs` in the Organization/NewsArticle JSON-LD.
+- Page titles and meta descriptions are made unique (repeats get the date appended).
