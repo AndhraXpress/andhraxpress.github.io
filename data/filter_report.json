@@ -1,15 +1,25 @@
 {
- "posts_in_data": 233,
- "included": 137,
+ "posts_in_data": 234,
+ "included": 138,
  "by_category": {
   "video": 82,
-  "clipping": 38,
+  "clipping": 39,
   "data": 62
  },
  "excluded_tagged": 53,
  "excluded_other": 43,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129626114792243596",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:97te",
+   "mentions": [],
+   "text": "ఆస్తి పై ఉన్న ప్రేమ ఆశయాలపై లేదు!  https://twitter.com/kethireddymla/status/2129504509626040521"
+  },
   {
    "id": "2129423682623926497",
    "included": false,
