@@ -1822,5 +1822,42 @@
    "avg_confidence": 63.4
   },
   "preview": "TABLE 9; STATE-WISE UNEMPLOYMENT RATE — USUAL STATUS (Adjusted) (Concid.) (Urban Overall) (Per Thous: State/Union Territory 1993-94 1999-00 2004-05 2009-10 2011-12 2017-18 2018-19 2019-20 2020-21 2021-22 2022-23 2023-24 2 Andhra Pradesh ట్వ"
+ },
+ "https://pbs.twimg.com/media/HY0VN8zXcAEY-BX.jpg": {
+  "url": "https://pbs.twimg.com/media/HY0VN8zXcAEY-BX.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 2048,
+   "height": 2048,
+   "good_chars": 19,
+   "good_lines": 6,
+   "telugu_chars": 7,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 42.7
+  },
+  "preview": "/ జీ we క ay | ల | శ \\ a | | y కా"
+ },
+ "https://pbs.twimg.com/media/HY0OPdFWkAAFZ1t.jpg": {
+  "url": "https://pbs.twimg.com/media/HY0OPdFWkAAFZ1t.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:2157c/29l; ocr-stats:610 ఎకరాల,2 కోట్లు,670 ఎకరాల,రూ.2",
+  "metrics": {
+   "width": 1187,
+   "height": 1049,
+   "good_chars": 2157,
+   "good_lines": 29,
+   "telugu_chars": 1977,
+   "digits": 40,
+   "long_telugu_words": 219,
+   "avg_confidence": 80.2
+  },
+  "preview": "లె. నాగన్‌పల్లి రెవెన్యూల పరిధిలో మొత్తం 610 ఎకరాల రామోజీ ఫిలిం సిటీ భూదాహంపై రైతుల కన్నెర.. © ఎకరాకు రూ.2 కోట్లు... 9 670 ఎకరాల భూములను కొట్టేసేందుకు 500 గజాల Yoo ఇవ్వాలి ఫిలింసిటీ యాజమాన్యం భూములను ్రైవేటు సంస్థలకు ఎలా కట్టబెడతారని ఆ లేదం"
  }
 }

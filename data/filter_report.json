@@ -1,15 +1,74 @@
 {
- "posts_in_data": 224,
- "included": 134,
+ "posts_in_data": 230,
+ "included": 136,
  "by_category": {
-  "video": 81,
-  "clipping": 36,
-  "data": 60
+  "video": 82,
+  "clipping": 37,
+  "data": 61
  },
- "excluded_tagged": 50,
- "excluded_other": 40,
+ "excluded_tagged": 53,
+ "excluded_other": 41,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129383880180273362",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఇది ఆంధ్రా రోడ్ల దుస్తితి\n#ApMirrorRoads"
+  },
+  {
+   "id": "2129381535011033479",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఎవరి స్థాయి ఎంత? వారికి ఇవ్వాల్సిన స్థానంఎంత?\n\nఅన్నది మోదీజీ బాగా తెలుసు 😎"
+  },
+  {
+   "id": "2129380698054123974",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "SUBHASHINIjsp"
+   ],
+   "text": "వెళ్లి మీ నాయకుడు అన్న అడుగు @SUBHASHINIjsp 🤡  https://twitter.com/subhashinijsp/status/2129196747876630547"
+  },
+  {
+   "id": "2129373863389863985",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2157c/29l; ocr-stats:610 ఎకరాల,2 కోట్లు,670 ఎకరాల,రూ.2; text-stats:2 కోట్లు,670 ఎకరాల,రూ.2",
+   "mentions": [],
+   "text": "రామోజీ ఫిలిం సిటీ భూదాహంపై రైతుల కన్నెర\n\nఎకరాకు రూ.2 కోట్లు.. 500 గజాల స్థలం ఇవ్వాలి\n\nలేదంటే భూములను ఇచ్చే ప్రసక్తే లేదు\n\n670 ఎకరాల భూములను కొట్టేసేందుకు ఫిలింసిటీ యాజమాన్యం యత్నిస"
+  },
+  {
+   "id": "2129373266431381596",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PawanKalyan"
+   ],
+   "text": "ఏంటి ఇది @PawanKalyan"
+  },
+  {
+   "id": "2129372117556769118",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ImYanamala"
+   ],
+   "text": "🚨 #ScamsterP\nపవన్ DCM అయిన దగ్గర నుండి, దేవాదాయ శాఖలో ఉద్యోగాల కుంభకోణం మొదలైనప్పటి నుండీ రుక్మిణి కోటా ఆస్తులు, వ్యాపారాలు ఎలా పెరిగాయో సీఐడీ అధికారులు విచారణ చేయరా?\n\n-యనమల నాగార్"
+  },
   {
    "id": "2129262639108784160",
    "included": false,
