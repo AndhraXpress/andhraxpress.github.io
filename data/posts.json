@@ -1,7 +1,31 @@
 {
  "account": "AndhraXpress",
- "post_count": 233,
+ "post_count": 234,
  "posts": [
+  {
+   "id": "2129626114792243596",
+   "created_at": "2026-12-06T17:16:46.000Z",
+   "text": "ఆస్తి పై ఉన్న ప్రేమ ఆశయాలపై లేదు!  https://twitter.com/kethireddymla/status/2129504509626040521",
+   "lang": "te",
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY3zqkOXEAAqp5O.jpg",
+     "width": 872,
+     "height": 840,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "views": 58,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2129626114792243596"
+  },
   {
    "id": "2129423682623926497",
    "created_at": "2026-12-06T03:52:23.000Z",
