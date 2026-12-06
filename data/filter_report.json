@@ -1,15 +1,77 @@
 {
- "posts_in_data": 234,
- "included": 138,
+ "posts_in_data": 239,
+ "included": 140,
  "by_category": {
-  "video": 82,
+  "video": 84,
   "clipping": 39,
-  "data": 62
+  "data": 63
  },
- "excluded_tagged": 53,
+ "excluded_tagged": 56,
  "excluded_other": 43,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129635514370466231",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ముఖ్యమంత్రి సొంత నియోజకవర్గం చంద్రగిరిలోనే విద్యార్థుల సంక్షేమం ప్రశ్నార్థకం..\n\nపాఠశాలల్లో అపరిశుభ్ర వాతావరణం… నాణ్యతలేని భోజనం… కనీస సౌకర్యాలు లేక విద్యార్థుల ఇబ్బందులు..\n\nవిద్యార"
+  },
+  {
+   "id": "2129634646803484683",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Kishoreddyk"
+   ],
+   "text": "Bro splitting facts 💔\n\nFeeling sad with @Kishoreddyk and 69 others https://twitter.com/kethireddymla/status/2129617574946361378"
+  },
+  {
+   "id": "2129631467865358400",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:10 లక్షల,రూ.10",
+   "mentions": [],
+   "text": "చిన్నారి వర్షిత్‌కు రూ.10 లక్షల ఆర్థిక సాయం! 🙏❤️\nడిసెంబర్ 3న చెక్ అందించినా.. డిసెంబర్ 6 వరకు ఈ విషయం బయటకు రాకుండా చూసుకున్నారంటే ఆ సహాయం వెనుక ప్రచారం కాదు.. మానవత్వం ఉందని అర్థం"
+  },
+  {
+   "id": "2129629691363410295",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "YSRCParty"
+   ],
+   "text": "ఫ్యాన్ గిరా గిరా తిరగబోతుంది 🔥🔥\n\nఎప్పడు ఎన్నికలు జరిగినా వచ్చేది @YSRCParty నే"
+  },
+  {
+   "id": "2129627695843516813",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PawanKalyan",
+    "Ragnarlathbroc",
+    "IamJaganJMR",
+    "molakalaravi",
+    "rj_4_all",
+    "CockroachGaruX",
+    "CONCISE99",
+    "chicagobachi",
+    "kkuchibhatla",
+    "UKkutami",
+    "erichoradon",
+    "PJR2244"
+   ],
+   "text": "Andhra Pradesh PMGSY Roads: 54.9% Growth in 11 Years\n\nBetween 2014-15 and 2025-26, Andhra Pradesh’s cumulative PMGSY road length increased from 12,022 km to 18,624 km, adding 6,602"
+  },
   {
    "id": "2129626114792243596",
    "included": true,
