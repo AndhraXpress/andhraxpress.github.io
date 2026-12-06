@@ -1,15 +1,42 @@
 {
- "posts_in_data": 230,
- "included": 136,
+ "posts_in_data": 233,
+ "included": 137,
  "by_category": {
   "video": 82,
-  "clipping": 37,
-  "data": 61
+  "clipping": 38,
+  "data": 62
  },
  "excluded_tagged": 53,
- "excluded_other": 41,
+ "excluded_other": 43,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129423682623926497",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "INC - I -Nara-Congress 🤣 https://twitter.com/ragadatweets/status/2129423353203380454"
+  },
+  {
+   "id": "2129416446761456053",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1795c/32l; table-digits:23",
+   "mentions": [],
+   "text": "డీలిమిటేషన్ జరిగినా ఎగిరేది గులాబీ జెండా నే 🔥\n\n#Telangana #BRSComingBack"
+  },
+  {
+   "id": "2129413496034983967",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "భారతరత్న ఎం.ఎస్. సుబ్బులక్ష్మి గారి అపురూపమైన సంగీత సేవలకు గుర్తింపుగా, తిరుపతి పూర్ణకుంభం సర్కిల్‌లో 2006 మే 28న 14 అడుగుల కాంస్య విగ్రహాన్ని ఆవిష్కరించింది అప్పటి వైఎస్సార్ ప్రభు"
+  },
   {
    "id": "2129383880180273362",
    "included": true,

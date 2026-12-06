@@ -1859,5 +1859,42 @@
    "avg_confidence": 80.2
   },
   "preview": "లె. నాగన్‌పల్లి రెవెన్యూల పరిధిలో మొత్తం 610 ఎకరాల రామోజీ ఫిలిం సిటీ భూదాహంపై రైతుల కన్నెర.. © ఎకరాకు రూ.2 కోట్లు... 9 670 ఎకరాల భూములను కొట్టేసేందుకు 500 గజాల Yoo ఇవ్వాలి ఫిలింసిటీ యాజమాన్యం భూములను ్రైవేటు సంస్థలకు ఎలా కట్టబెడతారని ఆ లేదం"
+ },
+ "https://pbs.twimg.com/media/HY00-OcWEAEUwA4.jpg": {
+  "url": "https://pbs.twimg.com/media/HY00-OcWEAEUwA4.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:1795c/32l; table-digits:23",
+  "metrics": {
+   "width": 1534,
+   "height": 1340,
+   "good_chars": 1795,
+   "good_lines": 32,
+   "telugu_chars": 1642,
+   "digits": 23,
+   "long_telugu_words": 185,
+   "avg_confidence": 68.0
+  },
+  "preview": "కారు జోరుకు లేదు లిమిటేషన్‌ తెలంగాణ ఇంటిపార్టీకి ఊరంతా పరివారం ఉద్యమ బలగం.. గులాబీ దళం సొంతం జింగుస్‌కేలనుకూలం సీట్లపు బీఆర్‌ఎస్‌కే వ్‌ పునర్విభజన అనుకూలం రు | ప్రతి పల్లెనా పరిమళిస్తున్న గులాబీలు 180. ‘ యువ * బీఆర్‌ఎస్‌లోనే జూనియర్‌... సీన"
+ },
+ "https://pbs.twimg.com/media/HY0ySetXAAA8WrP.jpg": {
+  "url": "https://pbs.twimg.com/media/HY0ySetXAAA8WrP.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 960,
+   "height": 1449,
+   "good_chars": 18,
+   "good_lines": 7,
+   "telugu_chars": 1,
+   "digits": 2,
+   "long_telugu_words": 0,
+   "avg_confidence": 38.8
+  },
+  "preview": "i \\ Ne | శ | — = | SS | | | 1 1 ="
  }
 }
