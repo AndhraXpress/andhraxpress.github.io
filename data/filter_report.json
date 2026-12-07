@@ -1,15 +1,43 @@
 {
- "posts_in_data": 263,
- "included": 150,
+ "posts_in_data": 266,
+ "included": 151,
  "by_category": {
-  "video": 94,
+  "video": 95,
   "clipping": 39,
   "data": 64
  },
- "excluded_tagged": 67,
- "excluded_other": 46,
+ "excluded_tagged": 68,
+ "excluded_other": 47,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129978712095666485",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "షర్మిళ పచ్చ చిలక పలుకులు"
+  },
+  {
+   "id": "2129976817050333575",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila"
+   ],
+   "text": "ఇది మీ తల్లి గారైన వైయస్ విజయలక్ష్మి గారు రాసిన పుస్తకం లో మాటలు.... ఇవి కూడా తప్పే జగన్ నే రాశాడు అంటవేమో @realyssharmila  https://twitter.com/realyssharmila/status/21299264750717"
+  },
+  {
+   "id": "2129976314174066963",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "TDP MLA Pathipati Pullarao and his wife have been named in a Hyderabad FIR over alleged bank loan fraud and forged guarantee papers. Axis Bank officials are also named."
+  },
   {
    "id": "2129906644775792916",
    "included": true,
