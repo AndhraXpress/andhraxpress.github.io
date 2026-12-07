@@ -1,15 +1,35 @@
 {
- "posts_in_data": 250,
+ "posts_in_data": 252,
  "included": 146,
  "by_category": {
   "video": 90,
   "clipping": 39,
   "data": 63
  },
- "excluded_tagged": 60,
- "excluded_other": 44,
+ "excluded_tagged": 61,
+ "excluded_other": 45,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129792491746386277",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PawanKalyan",
+    "ysjagan",
+    "ncbn"
+   ],
+   "text": "కార్పొరేట్ స్కూళ్ల కంటే ప్రభుత్వ పాఠశాలలు ఇప్పుడు బాగున్నాయని డిప్యూటీ సీఎం @PawanKalyan కితాబు\n\nనాడు-నేడుతో సర్కారు బడి రూపురేఖలు మార్చిన @ysjagan గారు\n\nమారిన గవర్నమెంట్ స్కూల్‌ను"
+  },
+  {
+   "id": "2129773259256107474",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "భూములిచ్చిన రైతుల భూములకు రుణాలు ఇవ్వరా? ఇదెక్కడి విడ్డూరం అయ్యా? https://twitter.com/mavigun_capital/status/2129405940201886189"
+  },
   {
    "id": "2129734464402075770",
    "included": true,
