@@ -1,15 +1,67 @@
 {
- "posts_in_data": 252,
- "included": 146,
+ "posts_in_data": 257,
+ "included": 148,
  "by_category": {
-  "video": 90,
+  "video": 92,
   "clipping": 39,
-  "data": 63
+  "data": 64
  },
- "excluded_tagged": 61,
+ "excluded_tagged": 64,
  "excluded_other": 45,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129847205720932575",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ncbn"
+   ],
+   "text": "క్రెడిట్ చోరీ జబ్బు ఏంటి @ncbn"
+  },
+  {
+   "id": "2129836662087733571",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:12.96 ఎకరాల,66.12 లక్షల,2,975 కోట్లు,52.20 లక్షల,₹2,975,₹4,500",
+   "mentions": [],
+   "text": "హైదరాబాద్‌లోని Rajapushpa Infina ప్రాజెక్టును తీసుకుందాం.\n\n12.96 ఎకరాల్లో 6 టవర్లు, 1,526 అపార్ట్‌మెంట్లు, సుమారు 66.12 లక్షల SFT బిల్ట్-అప్ ఏరియాతో నిర్మిస్తున్న ఈ ప్రాజెక్టు అంచన"
+  },
+  {
+   "id": "2129822957845254494",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మ‌హిళా భ‌ద్ర‌త‌పై మండ‌లిలో ప్ర‌భుత్వాన్ని నిల‌దీసిన వైసీపీ ఎమ్మెల్సీ\n\nఏపీలో మ‌హిళ‌ల‌కు క‌నీస ర‌క్ష‌ణ లేదు\n\nమహిళల్ని ఉన్నత స్థానంలో కూర్చోబెట్టడంతో పాటు భద్రత కూడా చాలా అవసరం\n\nమన రా"
+  },
+  {
+   "id": "2129817389634318354",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "datapelter",
+    "dheeraj_bharat"
+   ],
+   "text": "ఈ విషయం తెలుసా మీకు @datapelter @dheeraj_bharat 🤣"
+  },
+  {
+   "id": "2129816768898351240",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "anna @ysjagan 🔥"
+  },
   {
    "id": "2129792491746386277",
    "included": false,
