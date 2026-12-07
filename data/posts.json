@@ -1,7 +1,100 @@
 {
  "account": "AndhraXpress",
- "post_count": 263,
+ "post_count": 266,
  "posts": [
+  {
+   "id": "2129978712095666485",
+   "created_at": "2026-12-07T16:37:52.000Z",
+   "text": "షర్మిళ పచ్చ చిలక పలుకులు",
+   "lang": "te",
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2129978678951936001/img/fgf3UErSTkfLKSR1.jpg",
+     "width": 720,
+     "height": 720,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 34,
+    "reposts": 8,
+    "replies": 0,
+    "quotes": 0,
+    "views": 452,
+    "bookmarks": 1
+   },
+   "url": "https://x.com/AndhraXpress/status/2129978712095666485"
+  },
+  {
+   "id": "2129976817050333575",
+   "created_at": "2026-12-07T16:30:20.000Z",
+   "text": "ఇది మీ తల్లి గారైన వైయస్ విజయలక్ష్మి గారు రాసిన పుస్తకం లో మాటలు.... ఇవి కూడా తప్పే జగన్ నే రాశాడు అంటవేమో @realyssharmila  https://twitter.com/realyssharmila/status/2129926475071795488",
+   "lang": "te",
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yn5SWQAAHRrR.jpg",
+     "width": 2048,
+     "height": 2048,
+     "alt": ""
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yn5xXkAAqV43.jpg",
+     "width": 1152,
+     "height": 2048,
+     "alt": ""
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yn5eWoAE2ndT.jpg",
+     "width": 1152,
+     "height": 2048,
+     "alt": ""
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yn5ZWQAAwnRv.jpg",
+     "width": 2048,
+     "height": 1667,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 21,
+    "reposts": 3,
+    "replies": 0,
+    "quotes": 0,
+    "views": 366,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2129976817050333575"
+  },
+  {
+   "id": "2129976314174066963",
+   "created_at": "2026-12-07T16:28:21.000Z",
+   "text": "TDP MLA Pathipati Pullarao and his wife have been named in a Hyderabad FIR over alleged bank loan fraud and forged guarantee papers. Axis Bank officials are also named.",
+   "lang": "en",
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8yKyrWEAARcR4.jpg",
+     "width": 1712,
+     "height": 2048,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 16,
+    "reposts": 9,
+    "replies": 0,
+    "quotes": 0,
+    "views": 347,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2129976314174066963"
+  },
   {
    "id": "2129906644775792916",
    "created_at": "2026-12-07T11:51:30.000Z",
