@@ -1,15 +1,63 @@
 {
- "posts_in_data": 257,
- "included": 148,
+ "posts_in_data": 262,
+ "included": 149,
  "by_category": {
-  "video": 92,
+  "video": 93,
   "clipping": 39,
   "data": 64
  },
- "excluded_tagged": 64,
- "excluded_other": 45,
+ "excluded_tagged": 67,
+ "excluded_other": 46,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129897350986367396",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అయ్యో అయ్యో నారా కాంగ్రెస్ బయటకు వస్తుందే 😂 https://twitter.com/bigtvtelugu/status/2129874104643993622"
+  },
+  {
+   "id": "2129896429111947666",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "RagadaTweets"
+   ],
+   "text": "మార్పు చాలా కమ్మగా ఉంది చౌదర @RagadaTweets https://twitter.com/NewsLineTelugu/status/2129869085286731843"
+  },
+  {
+   "id": "2129892230911377694",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "bro_letstalk"
+   ],
+   "text": "Hey boss hand emaina undha @bro_letstalk https://twitter.com/ntvtelugulive/status/2129480963587772604"
+  },
+  {
+   "id": "2129883665224405235",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "JanaSenaParty"
+   ],
+   "text": "Idhi nuvve kadhara @JanaSenaParty  https://twitter.com/janasenaparty/status/2129605996674990299"
+  },
+  {
+   "id": "2129883178986820003",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నా చావుకు టీడీపీ ఎమ్మెల్యే చింత‌మ‌నేని కార‌ణం\n\nదెందులూరు నియోజకవర్గం పెదవేగి మండలం పినకడిమిలో యువకుడు ఆత్మహత్య\n\nతన చావుకు ఎమ్మెల్యే చింతమనేని ప్రభాకర్‌తో పాటు గ్రామంలోని టీడీపీ నాయ"
+  },
   {
    "id": "2129847205720932575",
    "included": false,
