@@ -1,15 +1,104 @@
 {
- "posts_in_data": 241,
- "included": 141,
+ "posts_in_data": 250,
+ "included": 146,
  "by_category": {
-  "video": 85,
+  "video": 90,
   "clipping": 39,
   "data": 63
  },
- "excluded_tagged": 57,
- "excluded_other": 43,
+ "excluded_tagged": 60,
+ "excluded_other": 44,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2129734464402075770",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చింతమనేని నాడు - నేడు"
+  },
+  {
+   "id": "2129733799730983289",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "🔥 Just 15 Days To Go ❤️"
+  },
+  {
+   "id": "2129731317730611225",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "టోపీల ట్రెండ్ సెట్ చేసిండు 🤣🤣🤣\n\nబాబు- భావితరాల బ్రతుకు బుగ్గిపాలు చేసేవాడు"
+  },
+  {
+   "id": "2129729947950326106",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రెండు సంవత్సరాల్లో చంద్రబాబు నాయుడు గారు గవర్నమెంట్ వచ్చిన దగ్గర నుండి మినిస్ట్రీ లెక్కల ప్రకారం 4502 ఎంఎస్ఎంఈలు (MSME's) క్లోజ్ అయిపోయినాయి 47,477 మంది అన్ఎంప్లాయిడ్ అయిపోయారు అని"
+  },
+  {
+   "id": "2129728673075085786",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PawanKalyan"
+   ],
+   "text": "ప్రసాదం జగన్ చేత్తో తిన్నారు\n\nఈ దొంగ సనాతని @PawanKalyan స్పూన్ తో\n\nసిగ్గు లేకుండా మళ్ళా నేను హిందువు అంటాడు 🤮"
+  },
+  {
+   "id": "2129727652458078556",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విద్యా వ్యవస్థను సర్వ నాశనం చేసిన లోకేష్ చంద్రబాబు\n\n #thuglaqcbn #MosaGaduBabu"
+  },
+  {
+   "id": "2129727150458577293",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "TVKVijayHQ",
+    "narendramodi"
+   ],
+   "text": "See the difference 🕉️\n\n@TVKVijayHQ                @narendramodi\non ground.                         on Bed"
+  },
+  {
+   "id": "2129726341725503894",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "A Big Heart Can Feed Thousands of Hungry Stomachs! ❤️\n\nYSR believed that serving the poor is the greatest form of leadership. Carrying that spirit forward through service to childr"
+  },
+  {
+   "id": "2129724260172099704",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ncbn"
+   ],
+   "text": "మర్చిపోయా అసలు QUANTUM VALLEY ఎంతవరకు వచ్చింది, @ncbn గారూ?"
+  },
   {
    "id": "2129714214763700268",
    "included": false,
