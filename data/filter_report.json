@@ -1,5 +1,5 @@
 {
- "posts_in_data": 285,
+ "posts_in_data": 287,
  "included": 163,
  "by_category": {
   "video": 102,
@@ -7,9 +7,25 @@
   "data": 69
  },
  "excluded_tagged": 71,
- "excluded_other": 51,
+ "excluded_other": 53,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130364242725376024",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "హుందాతనం ఆమె ఆభరణం.. ఆత్మవిశ్వాసం ఆమె బలం.. ఆత్మగౌరవం ఆమె వ్యక్తిత్వం!\n\nఎదుటివారి స్థాయిని బట్టి కాదు.. తన విలువలను బట్టి మాట్లాడే మనస్తత్వం ఆమెది. ఎన్ని ఒడిదుడుకులు ఎదురైనా తనదైన "
+  },
+  {
+   "id": "2130363423288672704",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "TDP channel lo ila 🤮\n\nమళ్ళా మహిళా రిజర్వేషన్ గురించి మాట్లాడుతున్నారు"
+  },
   {
    "id": "2130337079376715862",
    "included": true,
