@@ -1,15 +1,91 @@
 {
- "posts_in_data": 271,
- "included": 154,
+ "posts_in_data": 279,
+ "included": 159,
  "by_category": {
-  "video": 98,
-  "clipping": 39,
-  "data": 64
+  "video": 102,
+  "clipping": 40,
+  "data": 66
  },
  "excluded_tagged": 69,
- "excluded_other": 48,
+ "excluded_other": 51,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130259208335474806",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చంద్రబాబు ప్రభుత్వం వచ్చాక మా బతుకులు ఆగమాగం అయిపోయాయి\n\nనిత్యావసరాల ధరలు భారీగా పెరిగాయని చంద్రబాబుకి తెలుసు. కానీ.. ప్రతిపక్షం దుష్ప్రచారం చేస్తోందంటూ డ్రామాలు ఆడుతున్నాడు\n\nచంద్రబ"
+  },
+  {
+   "id": "2130257454365655240",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:short-telugu-clip:1827te; table-digits:26",
+   "mentions": [],
+   "text": "చిన్న శ్రీనుకు బిగ్‌ షాక్‌\n\n▪️ చిన్న శ్రీను దత్తత కుమార్తె ముస్కాన్ జైన్ అలియాస్ సిరి స‌హ‌స్ర‌కు పదవీ గండం.. ఆమె బీసీ కాదంటూ ఎమ్మార్వో నివేదిక.\n\n▪️ ఆమెను బీసీగా నిర్ధారించడానికి ఎల"
+  },
+  {
+   "id": "2130257102257950845",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అయోధ్యలో అఖిలేష్ యాదవ్ కాన్వాయ్‌పై దాడి\n\nదాడిలో కారు అద్దాలు ధ్వంసం\n\nరామ్ లల్లా దర్శనం కోసం అయోధ్య వెళ్లిన సమాజ్ వాదీ పార్టీ అధినేత అఖిలేష్ యాదవ్ దంప‌తులు"
+  },
+  {
+   "id": "2130256657565229255",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అసలైన మహిళా సాధికారత అంటే ఇది చంద్రబాబు"
+  },
+  {
+   "id": "2130256121755509086",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కాంగ్రెస్ పార్టీ ను చెప్పుతో కొట్టిన కేతిరెడ్డి గారు 🔥"
+  },
+  {
+   "id": "2130253934010814772",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:2,000 సీట్ల",
+   "mentions": [],
+   "text": "జగనన్న హయాంలోనే విజయవాడకు మరో మణిహారం! 💙\n\nఅంబేద్కర్ స్మృతివనంలో 2,000 సీట్ల సామర్థ్యంతో కన్వెన్షన్ సెంటర్.. విజయవాడకు మరో ప్రతిష్టాత్మక మౌలిక వసతి!\n\n▪️ శంకుస్థాపన: జూలై 2020\n▪️ అంబ"
+  },
+  {
+   "id": "2130252689170661622",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఇప్పుడే ఫొటోలు తీసుకోండి ఎప్పుడైనా మన పిల్లలకు ఇక్కడ కొండ వుండేది ఇప్పుడు గుండు ఉంది అని చూపించడానికి\n\n#Vizag #ApMattiMafia"
+  },
+  {
+   "id": "2130251927812243483",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": ""
+  },
   {
    "id": "2130166509850730524",
    "included": true,

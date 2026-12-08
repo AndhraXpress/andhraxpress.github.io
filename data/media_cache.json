@@ -2085,5 +2085,59 @@
    "avg_confidence": 68.4
   },
   "preview": "Yo circle The acco to the most. _ @ysjagar “10 2 ~100x 3 ~91x 4 81x x < ;"
+ },
+ "https://pbs.twimg.com/media/HZAx3K4XUAAosWa.jpg": {
+  "url": "https://pbs.twimg.com/media/HZAx3K4XUAAosWa.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "short-telugu-clip:1827te; table-digits:26",
+  "metrics": {
+   "width": 1131,
+   "height": 1600,
+   "good_chars": 1959,
+   "good_lines": 7,
+   "telugu_chars": 1827,
+   "digits": 26,
+   "long_telugu_words": 196,
+   "avg_confidence": 81.0
+  },
+  "preview": "మజ్జి శ్రీను కుమార్తె సిరి సహస్ర క్యాస్ట్‌ కలెక్టర్‌కు MRO నివేదిక పా ట్‌ 08-12-2026 డి (తుర్చు కపు) సంఘం, ॥ కలెక్టర్‌ గారి ఆదెశాలు అందిన వెంటనే, ఈ కార్యాలయం సదరు కుల ధృవికరణ పత్రం జారీకి సంబంధించిన అందుబాటులో ఉన్న అన్ని రికార్డులను, అంటే మ"
+ },
+ "https://pbs.twimg.com/media/HZAx3YLWQAEyAA3.jpg": {
+  "url": "https://pbs.twimg.com/media/HZAx3YLWQAEyAA3.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1300,
+   "height": 900,
+   "good_chars": 4,
+   "good_lines": 1,
+   "telugu_chars": 0,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 44.1
+  },
+  "preview": "7 A‘ ’"
+ },
+ "https://pbs.twimg.com/media/HZAxizXWwAAfrj1.jpg": {
+  "url": "https://pbs.twimg.com/media/HZAxizXWwAAfrj1.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1600,
+   "height": 1200,
+   "good_chars": 41,
+   "good_lines": 8,
+   "telugu_chars": 19,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 43.2
+  },
+  "preview": "_ <> జో ప్‌ = అలీ క్ర జీ . జీ = ( NS Yer | 1 el టీ. ఛి es a త |"
  }
 }
