@@ -1,15 +1,35 @@
 {
- "posts_in_data": 269,
- "included": 153,
+ "posts_in_data": 271,
+ "included": 154,
  "by_category": {
-  "video": 97,
+  "video": 98,
   "clipping": 39,
   "data": 64
  },
- "excluded_tagged": 68,
+ "excluded_tagged": 69,
  "excluded_other": 48,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130166509850730524",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అసలైన మహిళా సాధికారత అంటే ఇది చంద్రబాబు"
+  },
+  {
+   "id": "2130142610853347687",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "NivaBupaSupport"
+   ],
+   "text": ".@NivaBupaSupport What exactly is the “MISREPRESENTATION” in my claim?\n\nClaim ID: 4016843\nPolicy No: 35775392202600\n\nClearly specify what information was allegedly misrepresented, "
+  },
   {
    "id": "2130111312369762446",
    "included": false,
