@@ -1,15 +1,67 @@
 {
- "posts_in_data": 280,
- "included": 160,
+ "posts_in_data": 285,
+ "included": 163,
  "by_category": {
   "video": 102,
-  "clipping": 41,
-  "data": 67
+  "clipping": 44,
+  "data": 69
  },
- "excluded_tagged": 69,
+ "excluded_tagged": 71,
  "excluded_other": 51,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130337079376715862",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి; image:masthead:ఆంధ్రజ్యోతి; table-digits:23; image:masthead:editionname; image:dense-text:420c/10l; image:masthead:editionname; image:masthead:editionname; image:masthead:editionname",
+   "mentions": [],
+   "text": "ఆంధ్రా రోడ్ల దుస్తితి చూడండి\n\n12/08/2026 #ApMirrorRoads"
+  },
+  {
+   "id": "2130335022414487597",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "muralitollywood"
+   ],
+   "text": "100 గుడ్లను తిన్న రాబందు ఒక్క గాలి వానకు  అట ఆ గాలి వాన కు పోవడం అంటే ఇదే 😂\n@muralitollywood"
+  },
+  {
+   "id": "2130334411920941070",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి",
+   "mentions": [],
+   "text": "MY DREAM city A లో కూడా ప్రజలు తీర్గబడుతున్నారు అంటే ఇక సర్దుకోవడమే!"
+  },
+  {
+   "id": "2130334236267745578",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి; ocr-stats:60 %",
+   "mentions": [],
+   "text": "బాబు పాలనలో నిత్యావసర ధరలు పైపైకి\nబాబు బాదుడే బాదుడు  !\n#BadhudeBadhudu #BadudeBadudu"
+  },
+  {
+   "id": "2130309695004979309",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "apsrtc"
+   ],
+   "text": "కనీస భద్రత లేని ఇలాంటి బస్సులో మహిళలకు\nఉచిత బస్సు అంట? వారి ప్రాణాలను ప్రమాదం లో పెట్టారు RTC బస్సులపై ఉన్న నమ్మకాన్ని కోల్పోయేలా చేశారు!\n\n@apsrtc #FreeBusIsNotSafe"
+  },
   {
    "id": "2130301706919432630",
    "included": true,
