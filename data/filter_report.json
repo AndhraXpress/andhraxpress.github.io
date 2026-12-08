@@ -1,5 +1,5 @@
 {
- "posts_in_data": 268,
+ "posts_in_data": 269,
  "included": 153,
  "by_category": {
   "video": 97,
@@ -7,9 +7,17 @@
   "data": 64
  },
  "excluded_tagged": 68,
- "excluded_other": 47,
+ "excluded_other": 48,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130111312369762446",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "My inner circle ❤️❤️"
+  },
   {
    "id": "2130062766106935455",
    "included": true,
