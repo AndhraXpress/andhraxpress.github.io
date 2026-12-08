@@ -2139,5 +2139,83 @@
    "avg_confidence": 43.2
   },
   "preview": "_ <> జో ప్‌ = అలీ క్ర జీ . జీ = ( NS Yer | 1 el టీ. ఛి es a త |"
+ },
+ "https://pbs.twimg.com/media/HZBaHMTWQAAUxq-.jpg": {
+  "url": "https://pbs.twimg.com/media/HZBaHMTWQAAUxq-.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "document:government of andhra pradesh; ocr-stats:5.93 acres,345 Crores,INR 345",
+  "metrics": {
+   "width": 1206,
+   "height": 391,
+   "good_chars": 425,
+   "good_lines": 7,
+   "telugu_chars": 0,
+   "digits": 30,
+   "long_telugu_words": 0,
+   "avg_confidence": 94.6
+  },
+  "preview": "GOVERNMENT OF ANDHRA PRADESH ABSTRACT IT, E & C Dept - Promotions Wing — Allotment of 5.93 acres of land to M/s MTX Infra Pvt. Ltd at Plot No. 8 & 9, Kapuluppada, Visakhapatnam for setting up a Strategic Global Innovation & IT Delivery Cent"
+ },
+ "https://pbs.twimg.com/media/HZBaHMUXAAE3nTS.jpg": {
+  "url": "https://pbs.twimg.com/media/HZBaHMUXAAE3nTS.jpg",
+  "ok": true,
+  "categories": [
+   "data"
+  ],
+  "reason": "ocr-stats:345 Crores,5.93 acres,Rs. 345",
+  "metrics": {
+   "width": 1206,
+   "height": 299,
+   "good_chars": 397,
+   "good_lines": 4,
+   "telugu_chars": 0,
+   "digits": 21,
+   "long_telugu_words": 0,
+   "avg_confidence": 94.9
+  },
+  "preview": "a) Approval accorded for the proposal of M/s MTX Infra Pvt. Ltd for setting up a Strategic Global Innovation & IT Delivery Centre at Kapuluppada, Visakhapatnam with an investment of Rs. 345 Crores and generation of employment for 3,201 pers"
+ },
+ "https://pbs.twimg.com/media/HZBaHMUXIAAZ-tm.jpg": {
+  "url": "https://pbs.twimg.com/media/HZBaHMUXIAAZ-tm.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "document:government of andhra pradesh; table-digits:30",
+  "metrics": {
+   "width": 1206,
+   "height": 468,
+   "good_chars": 484,
+   "good_lines": 11,
+   "telugu_chars": 0,
+   "digits": 30,
+   "long_telugu_words": 0,
+   "avg_confidence": 93.1
+  },
+  "preview": "GOVERNMENT OF ANDHRA PRADESH ABSTRACT IT, E & C Dept - Promotions Wing - M/s Visakha Realty Private Limited, Visakhapatnam — Failure to commence construction works within a reasonable period and non-fulfilment of commitments made before the"
+ },
+ "https://pbs.twimg.com/media/HZBaHMoWQAAGdl3.jpg": {
+  "url": "https://pbs.twimg.com/media/HZBaHMoWQAAGdl3.jpg",
+  "ok": true,
+  "categories": [
+   "data"
+  ],
+  "reason": "ocr-stats:2,200 Crores,INR 2,200,2,200,30,000",
+  "metrics": {
+   "width": 1206,
+   "height": 180,
+   "good_chars": 148,
+   "good_lines": 3,
+   "telugu_chars": 0,
+   "digits": 10,
+   "long_telugu_words": 0,
+   "avg_confidence": 95.5
+  },
+  "preview": "owned by the company, behind IT Hill No.3, Rushikonda, Madhurawada, Visakhapatnam, with a proposed investment of INR 2,200 Crores and an employment potential of 30,000 jobs."
  }
 }
