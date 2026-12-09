@@ -1,15 +1,43 @@
 {
- "posts_in_data": 301,
- "included": 170,
+ "posts_in_data": 304,
+ "included": 171,
  "by_category": {
   "video": 109,
   "clipping": 44,
-  "data": 69
+  "data": 70
  },
- "excluded_tagged": 75,
- "excluded_other": 56,
+ "excluded_tagged": 76,
+ "excluded_other": 57,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130733432477233380",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "MuralimohanMP"
+   ],
+   "text": "అయ్యప్ప మాలలో ఉండి పాదరక్షలు ధరించమని\nకమ్మ బ్రహ్మలు ఎవరైనా చెప్పరా\n@MuralimohanMP"
+  },
+  {
+   "id": "2130727295207752123",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:65 కోట్ల,130 కోట్ల,285 కోట్లు,98 కోట్లు,471.76 ఎకరాలు,83.11 ఎకరాల",
+   "mentions": [],
+   "text": "#TDPIsAgainstBrahmins ఇవిగో ఆధారాలు\n\nNTR హయాం లో\n\nగ్రామ కరణాలుగా ఎక్కువగా పనిచేసిన నియోగి బ్రాహ్మణుల వారసత్వ గ్రామాధికార పదవులను తొలగించారు\n\nదేవాలయాల్లో అర్చకులు కానుకల రూపంలో పొంద"
+  },
+  {
+   "id": "2130716399639073035",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఒకప్పుడు తమ కులానికి ఉన్నత హోదా కావాలని క్షత్రియులమని గుర్తించాలని,  ఉద్యమాలు చేసిన చరిత్ర మీ కుల నాయకులది కాదా?\n\nతమ కులానికి ఉన్నత సామాజిక హోదా కల్పించుకోవడానికి క్షత్రియులమని గుర"
+  },
   {
    "id": "2130712173148020775",
    "included": false,
