@@ -1,5 +1,5 @@
 {
- "posts_in_data": 288,
+ "posts_in_data": 289,
  "included": 163,
  "by_category": {
   "video": 102,
@@ -7,9 +7,17 @@
   "data": 69
  },
  "excluded_tagged": 72,
- "excluded_other": 53,
+ "excluded_other": 54,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130485227310944283",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Viza G\n          U\n          N\n          D\n          U\n\nIn Vizag G Means Gundu\n#SaveAPfromTDP"
+  },
   {
    "id": "2130403174850912448",
    "included": false,
