@@ -1,15 +1,61 @@
 {
- "posts_in_data": 327,
- "included": 184,
+ "posts_in_data": 332,
+ "included": 185,
  "by_category": {
-  "video": 119,
+  "video": 120,
   "clipping": 47,
   "data": 72
  },
- "excluded_tagged": 80,
- "excluded_other": 63,
+ "excluded_tagged": 82,
+ "excluded_other": 65,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131030570293735519",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "revanth_anumula"
+   ],
+   "text": "ప్రపంచ పటం లో హైదరాబాద్ ని ఇరికించిన సిపాయి పేరు మర్చిపోయావ్ ఏంటి బ్రో ?\n\nఓహో ప్రచారం కోసం వాడుకునే మనిషి పేరు చెప్పి నవ్వులపాలు కాకూడదు అనుకున్నావా నైస్ వర్డ్స్\n@revanth_anumula భ"
+  },
+  {
+   "id": "2131029747291599100",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PJRaghuRanjith"
+   ],
+   "text": "ఇంకా నయం 2 నాటుకోళ్లు 4 మేక కాళ్ళు తిని\n\nబ్రేవ్ అని 12 సోడాలు తాగి వీడిలా ఉండడం అని చెప్పలేదు @PJRaghuRanjith 🤣"
+  },
+  {
+   "id": "2131026061400170922",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ప్రేమించి పెళ్లి చేసుకున్న వారిని చంపుతున్నారు🤦🏻‍♂️💔\n\n#AndhraPradesh  #SaveApSisters"
+  },
+  {
+   "id": "2131024942598955037",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "బ్రహ్మ ➔ వశిష్ఠ ➔ అగస్త్య ➔ కౌండిన్య అనే ప్రత్యక్ష వంశపరంపరను నిరూపించు MR దుర్గా!\n\nగణం వేరు, గోత్రం వేరు, ప్రవర వేరు, వంశపరంపర వేరు. వీటన్నింటినీ కలిపి ఒకే చరిత్రగా చెప్పడం అంటే అ"
+  },
+  {
+   "id": "2131020942432141348",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "వశిష్ఠ మహర్షి వశిష్ఠ గోత్ర గణం\nఅగస్త్య మహర్షి అగస్త్య గోత్ర గణం\nకౌండిన్య మహర్షి కుండిన (Kundina) శాఖకు సంబంధించినది నోటికి వచ్చింది వాగి పరువు తీసుకోకు దుర్గా"
+  },
   {
    "id": "2130966914893488187",
    "included": true,
