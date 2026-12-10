@@ -1,15 +1,112 @@
 {
- "posts_in_data": 317,
- "included": 180,
+ "posts_in_data": 327,
+ "included": 184,
  "by_category": {
-  "video": 117,
-  "clipping": 45,
+  "video": 119,
+  "clipping": 47,
   "data": 72
  },
- "excluded_tagged": 77,
- "excluded_other": 60,
+ "excluded_tagged": 80,
+ "excluded_other": 63,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130966914893488187",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి; image:short-telugu-clip:688te",
+   "mentions": [],
+   "text": "మనల్నెవడ్రా ఆపేదంటూ బైక్ రేసెస్ చేసుకుంటూ\nమహిళల్ని టార్గెట్ చేసి గొలుసులు కొట్టేస్తున్న తెలుగు దొంగలు !\n\nపోలీసులకే సవాలు విసురుతున్నారట ఈ తెంపరి  తెలుగు దొంగలు 😅 #aprobberies"
+  },
+  {
+   "id": "2130966169590874356",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila"
+   ],
+   "text": "నిన్ను చూసి ఊసరవెల్లి కూడా సిగ్గుపడుద్ది @realyssharmila"
+  },
+  {
+   "id": "2130965463278690551",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏ రామాయణంలోనూ రావణుడు శివ ధనుస్సు ఎత్తలేదు, రాముడికి ఆశీస్సులు ఇవ్వలేదు! 🤢🥴\nనిర్మాత, స్క్రీన్‌ప్లే, దర్శకుడు, హీరో అంతా ఒక్కరే కావడంతో... తన పాత్రకు ఎలివేషన్ ఇచ్చుకోవడానికి ఏకంగా ర"
+  },
+  {
+   "id": "2130962495913255038",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:833c/28l; image:dense-text:820c/24l",
+   "mentions": [],
+   "text": "కమ్మ బ్రాహ్మణులు పెళ్లి చేశారా ?\n\nఅసలు సంప్రదాయ పౌరోహిత్యాన్ని వ్యతిరేకిస్తూ మీ\n\n'కవిరాజు' ( tripura ) వివాహ విధి అని ఓ పుస్తకమే\n\nరాశారు! అలాంటిది మళ్లీ సంప్రదాయ బ్రాహ్మణుల హోదా కో"
+  },
+  {
+   "id": "2130960977923305848",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila",
+    "INCIndia"
+   ],
+   "text": "చాలా ఎండగా ఉంది ప్రజా సమస్యలు నాకు అవసరం లేదు @realyssharmila 🤣\n\n@INCIndia ఇంకెవ్వరూ దొరకలేదా నీకు PCC కోసం"
+  },
+  {
+   "id": "2130953357812482501",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తాతను బుక్ చేశాడు 😂😂"
+  },
+  {
+   "id": "2130951499802915067",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila",
+    "DrPradeepChinta",
+    "YSRCPAmerica"
+   ],
+   "text": "ఆగస్టు 2011 నాటి CBI FIRలోనే (R.C. No. 19(A)/2011) జగన్ గారితో పాటు YSR గారి పేరు ఉంది.\n\nఅప్పుడు కేంద్రం, రాష్ట్రం రెండింటిలోనూ కాంగ్రెస్ పాలనే నడుస్తోంది.\n\nఇది పొన్నవోలు పిటిషన్ల "
+  },
+  {
+   "id": "2130947844953584055",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "వ్యాసుడు, వాల్మీకి, గౌతమ మహర్షుల పేర్లు ప్రస్తావించే ముందు కనీసం శాస్త్రప్రమాణాలు తెలుసుకోండి!\n\nవ్యాసుడి తల్లి మత్స్యకారుల కుటుంబంలో పెరిగిందన్నది మహాభారతంలో ఉంది. కానీ వాల్మీకి కి"
+  },
+  {
+   "id": "2130947231016776035",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "I witnessed one of Them ❤️"
+  },
+  {
+   "id": "2130942322569306253",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🚨 అంబేద్కర్ గారి పరువు తీయకు 🚨\n\nకుల కంపుతో నిండిపోయిన తమరి బుర్రకు మళ్లీ గుర్తు చేయాల్సిన అంశం ఏంటంటే...\n\nరాజకీయ స్వార్థం కోసం అంబేద్కర్ గారి పేరు వాడుకుంటూ \"బ్రాహ్మణులు, ఫ్యూడల్ ర"
+  },
   {
    "id": "2130936299028676955",
    "included": true,
