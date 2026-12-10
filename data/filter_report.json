@@ -1,5 +1,5 @@
 {
- "posts_in_data": 343,
+ "posts_in_data": 344,
  "included": 191,
  "by_category": {
   "video": 125,
@@ -7,9 +7,17 @@
   "data": 73
  },
  "excluded_tagged": 83,
- "excluded_other": 69,
+ "excluded_other": 70,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131117854603001940",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "బాపట్ల దుర్గా వేదవ్యాసుడి తండ్రి పరాశర మహర్షి బ్రాహ్మణుడు అనే విషయం మర్చిపోయావా?\n\nముందు సగం తెలిసిన మురళి మొహన్ లాగా వాదించకు తుడుపీ పసుపు రోతక్ 🤡"
+  },
   {
    "id": "2131049315204305319",
    "included": true,
