@@ -1,7 +1,71 @@
 {
  "account": "AndhraXpress",
- "post_count": 305,
+ "post_count": 308,
  "posts": [
+  {
+   "id": "2130883903711756337",
+   "created_at": "2026-12-10T04:34:47.000Z",
+   "text": "",
+   "lang": null,
+   "media": [],
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "views": 210,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2130883903711756337"
+  },
+  {
+   "id": "2130880279686348819",
+   "created_at": "2026-12-10T04:20:23.000Z",
+   "text": "పురీషోత్సర్గా నంతరం జలశుద్ధి చేసుకోవడం తెలియని వారు అసలు ఈ ధర్మాల గురించి మాట్లాడడమే సిగ్గు చేటు !\n\nతట్టెడు బజ్జీలు బుట్టెడు గారెలు పశువత్ భక్షణమ్ చేసే వాడిని నెత్తిన పెట్టుకునే వారికి అడిగే నైతిక హక్కు లేదు !\nబ్రాహ్మనుల జోలికి వస్తె కరణం వ్యవస్త రద్దుకు కారణాలు తెలిసేదాకా",
+   "lang": null,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130880204230754304/img/t7Wa3vStEX7maRgY.jpg",
+     "width": 1920,
+     "height": 1080,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "views": 414,
+    "bookmarks": 2
+   },
+   "url": "https://x.com/AndhraXpress/status/2130880279686348819"
+  },
+  {
+   "id": "2130876408444424359",
+   "created_at": "2026-12-10T04:05:00.000Z",
+   "text": "నాడు 2009 మేనిఫెస్టోలో చంద్రబాబు పెట్టిన \"ఆల్ ఫ్రీ\" పథకాలను చూసి YSR గారు అసెంబ్లీలో వేసిన సెటైర్ ఇదే. 9 ఏళ్ల పాలనలో ₹75 పెన్షన్ కూడా సరిగ్గా ఇవ్వని వాళ్లు, నేడు సంక్షేమం, ఆర్థిక క్రమశిక్షణ గురించి మాట్లాడటం విడ్డూరం!\n#AndhraNowArchives #YSRLivesOn\n#AndhraPradesh",
+   "lang": null,
+   "media": [
+    {
+     "type": "video",
+     "url": "https://pbs.twimg.com/amplify_video_thumb/2130875426973097984/img/xJixbRShOSZUZRLt.jpg",
+     "width": 3840,
+     "height": 2160,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 35,
+    "reposts": 11,
+    "replies": 1,
+    "quotes": 0,
+    "views": 523,
+    "bookmarks": 6
+   },
+   "url": "https://x.com/AndhraXpress/status/2130876408444424359"
+  },
   {
    "id": "2130820525849207007",
    "created_at": "2026-12-10T00:22:56.000Z",
