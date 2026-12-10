@@ -2407,5 +2407,44 @@
    "avg_confidence": 38.3
   },
   "preview": "my STORY OF KAMMAS eli bse స్‌ అ"
+ },
+ "https://pbs.twimg.com/media/HZKbRRoW4AAuDFT.jpg": {
+  "url": "https://pbs.twimg.com/media/HZKbRRoW4AAuDFT.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:477c/26l; ocr-stats:12 ఎకరాల",
+  "metrics": {
+   "width": 753,
+   "height": 757,
+   "good_chars": 477,
+   "good_lines": 26,
+   "telugu_chars": 389,
+   "digits": 17,
+   "long_telugu_words": 37,
+   "avg_confidence": 33.8
+  },
+  "preview": "POC pes ఛమాంమి పాపం అన్న కొంచయ్య గైటిపరన పెట్టుకొని జం ఇం కా [Soo మరో రెండు మైంది. అ, దేవుడి తీ fg రూపాయం లాగా\" వద్శనాటం on వ్యవ కంద సంతో PB sof తున్నారు స్వారి Gers Bem, ఉన్నాయి. ఇవి ప అల SHH కుంకుమం ర ఇంకా more కంద. మరో 12 ఎకరాల పీరారీవిమ"
+ },
+ "https://pbs.twimg.com/media/HZKbRRrXoAABGhf.jpg": {
+  "url": "https://pbs.twimg.com/media/HZKbRRrXoAABGhf.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:775c/32l",
+  "metrics": {
+   "width": 760,
+   "height": 826,
+   "good_chars": 775,
+   "good_lines": 32,
+   "telugu_chars": 660,
+   "digits": 13,
+   "long_telugu_words": 71,
+   "avg_confidence": 40.7
+  },
+  "preview": "గ ఇ క ల శ | || కీ) ete నే a దాతలు | దాని మంగలంపీద (50 wh ee | Me ఆలయా | అనుగుణ్యంగా | ty నిర్వహణలకు ఈర్గాయితీలర్యమవుతుంది. | దేవాలయాలు ఆయా సెక్షన్‌ 19కంద పొండవంచిన | 1960 ai |. ఈ | car |. భత్యం. ఉదాహరణకు కోరు| ఆరో ండ | కలగ కము [Stange లేడు."
  }
 }

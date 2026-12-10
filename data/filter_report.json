@@ -1,15 +1,102 @@
 {
- "posts_in_data": 308,
- "included": 174,
+ "posts_in_data": 317,
+ "included": 180,
  "by_category": {
-  "video": 112,
-  "clipping": 44,
-  "data": 71
+  "video": 117,
+  "clipping": 45,
+  "data": 72
  },
- "excluded_tagged": 76,
- "excluded_other": 58,
+ "excluded_tagged": 77,
+ "excluded_other": 60,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130936299028676955",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:477c/26l; ocr-stats:12 ఎకరాల; image:dense-text:775c/32l; text-stats:1,100 ఎకరాల,రూ. 228",
+   "mentions": [],
+   "text": "ఆలయాల పరిరక్షణ, నైతికత గురించి నేడు నీతులు చెబుతున్న వాళ్లు ఒకసారి పాత చరిత్ర తిరగేయాలి.\nదశాబ్దాల క్రితమే నాటి పత్రికల్లో వచ్చిన \"స్వార్థం సుడిగాలిలో గుడిగోపురాలు\", \"చట్టాలు ఉరుముర"
+  },
+  {
+   "id": "2130933285194694893",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#ApEducationMafia https://twitter.com/telugufeedsite/status/2130891967362138265"
+  },
+  {
+   "id": "2130932439652642852",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నేడు తిరుపతిలో నిర్వహించిన చంద్రగిరి వైఎస్సార్‌సీపీ సైనికుల ఆత్మీయ సమావేశంలో పాల్గొన్న టీటీడీ మాజీ చైర్మన్ భూమన కరుణాకర రెడ్డి గారు.\n\n#BhumanaKarunakarReddy #Tirupati #YSJaganMohan"
+  },
+  {
+   "id": "2130930851529531668",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "జనసేనకు మ‌ళ్లీ షాక్ ఇచ్చిన టీడీపీ\n\nన‌ర్సీప‌ట్నం మున్సిప‌ల్‌ వైస్‌ చైర్మన్ ఎన్నికలో జ‌న‌సేన‌కు స‌హ‌క‌రించ‌ని టీడీపీ.. స‌మావేశానికి దూరం\n\nకోరం లేకపోవడంతో మున్సిపల్‌ వైఎస్‌ చైర్మన్ ఎన"
+  },
+  {
+   "id": "2130922660297416738",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "చంద్రబాబు కూడా దళితుల్లో ఎవడన్నా పుట్టాలీ\n\nఅనుకుంటాడా అన్నాక క్షమాపణ చెప్పలేదు\n\nఆయన అప్పుడు రాజ్యంగం అన్నాడు\n\nఅప్పుడు మీ వంతు ఇపుడు మా వంతు !\n\nసో ఈ దేశ రాజ్యాంగాన్ని తిరిగి రాయాల్స"
+  },
+  {
+   "id": "2130920674499727811",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "MuralimohanMP"
+   ],
+   "text": "కమ్మ బ్రాహ్మణ ప్రవర\n\nరామోజీ రస, రామారావుస్పత్య, చంద్రబాబు త్రయార్షేయ ప్రవరాన్విత, మాగంటి గోత్రః, అహం భోః కమ్మబ్రాహ్మణః అభివాదయే!\n\n@MuralimohanMP"
+  },
+  {
+   "id": "2130919864709546363",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "32,000 దేవాలయాల్లో దీపాలు ఆరిపోయేలా చేసి, గుడులు మూతపడే పరిస్థితులు సృష్టించి, అలంపూర్‌లో భీమసేనాచారి వంటి అర్చకులు ఆత్మహత్యలకు పాల్పడే దుస్థితి కల్పించి, లక్షల ఎకరాల దేవాలయ మాన్యా"
+  },
+  {
+   "id": "2130919548069007527",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పొద్దున లేవగానే ఒక కోడి మొత్తం తినేసే వ్యక్తి…\n\nబ్రహ్మ/ఋత్విక్కు  స్థానంలో కూర్చుని పెళ్లి\n\nచేయించాడా 🙏🏼🙏🏼🙏🏼 ఎంత దారుణం ఇది 🤐\n\nఅందుకే నిన్నటి నుంచి నేను ఒకటే ప్రశ్న వేస్తున్నా, అసల"
+  },
+  {
+   "id": "2130916077420880253",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "భృగు, వశిష్ఠ, అత్రి, భారద్వాజ మహర్షుల తపోబలం… పరశురాముని పరాక్రమం… వేదవ్యాసుని మహాభారతం… వాల్మీకి రామాయణం… పాణిని వ్యాకరణ శాస్త్రం… చాణక్యుని రాజనీతి… పతంజలి యోగదర్శనం… ఆది శంకరాచా"
+  },
   {
    "id": "2130883903711756337",
    "included": false,
