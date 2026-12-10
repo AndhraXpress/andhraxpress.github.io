@@ -1,8 +1,8 @@
 {
- "posts_in_data": 304,
- "included": 171,
+ "posts_in_data": 305,
+ "included": 172,
  "by_category": {
-  "video": 109,
+  "video": 110,
   "clipping": 44,
   "data": 70
  },
@@ -10,6 +10,16 @@
  "excluded_other": 57,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130820525849207007",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "A Vision Beyond Politics!\n\nHow YS Jagan Inspired Welfare Policies Across India!\n\n#YSJaganMark"
+  },
   {
    "id": "2130733432477233380",
    "included": false,
