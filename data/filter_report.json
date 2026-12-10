@@ -1,15 +1,44 @@
 {
- "posts_in_data": 305,
- "included": 172,
+ "posts_in_data": 308,
+ "included": 174,
  "by_category": {
-  "video": 110,
+  "video": 112,
   "clipping": 44,
-  "data": 70
+  "data": 71
  },
  "excluded_tagged": 76,
- "excluded_other": 57,
+ "excluded_other": 58,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2130883903711756337",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": ""
+  },
+  {
+   "id": "2130880279686348819",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పురీషోత్సర్గా నంతరం జలశుద్ధి చేసుకోవడం తెలియని వారు అసలు ఈ ధర్మాల గురించి మాట్లాడడమే సిగ్గు చేటు !\n\nతట్టెడు బజ్జీలు బుట్టెడు గారెలు పశువత్ భక్షణమ్ చేసే వాడిని నెత్తిన పెట్టుకునే వా"
+  },
+  {
+   "id": "2130876408444424359",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:₹75",
+   "mentions": [],
+   "text": "నాడు 2009 మేనిఫెస్టోలో చంద్రబాబు పెట్టిన \"ఆల్ ఫ్రీ\" పథకాలను చూసి YSR గారు అసెంబ్లీలో వేసిన సెటైర్ ఇదే. 9 ఏళ్ల పాలనలో ₹75 పెన్షన్ కూడా సరిగ్గా ఇవ్వని వాళ్లు, నేడు సంక్షేమం, ఆర్థిక క"
+  },
   {
    "id": "2130820525849207007",
    "included": true,
