@@ -1,15 +1,118 @@
 {
- "posts_in_data": 332,
- "included": 185,
+ "posts_in_data": 343,
+ "included": 191,
  "by_category": {
-  "video": 120,
-  "clipping": 47,
-  "data": 72
+  "video": 125,
+  "clipping": 48,
+  "data": 73
  },
- "excluded_tagged": 82,
- "excluded_other": 65,
+ "excluded_tagged": 83,
+ "excluded_other": 69,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131049315204305319",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "🤣🤣  https://twitter.com/beastofysrcp/status/2130951208512987139"
+  },
+  {
+   "id": "2131048973293011392",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పొద్దున్నే ఒక కోడి , బిందెడు పాలు\nఐదారుగురు తినేటటువంటి భోజనం...\n#NTR"
+  },
+  {
+   "id": "2131048601878933570",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "4 వ సారి ముఖ్య మంత్రి కనీసం వ్యవసాయం గురించి తేలేదు 🤡"
+  },
+  {
+   "id": "2131047556599644181",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "జాతి కులం 🤣 ఇవన్నీ కపితే కమ్మలం\n\nనువ్వు ఫస్ట్ పాలు ఇచ్చిరా ఈలోపాల నేను స్నానం చెయ్యాలి 🤡  https://twitter.com/ckreddy0001/status/2131046575246098724"
+  },
+  {
+   "id": "2131046206180835363",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఇలా పాపం తమ్ముళ్ళకి స్పేసుల్లో పాలు పట్టే\n\nఒకా అక్రమ సంతానం 🤣 ముందు\n\nని తండ్రి ఎవరు అనే పుస్తకాన్ని చదువుకుని రా రా\n\nఅలాగా 🤣🤣🤣  https://twitter.com/ckreddy0001/status/2131045205856"
+  },
+  {
+   "id": "2131045510362325437",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఇతని ఇప్పటి నుంచో ఉన్న కమ్మ #Paytm ఆ 🤣🤣  https://twitter.com/balaarka5/status/2130908208990507431"
+  },
+  {
+   "id": "2131044909801160947",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఒరేయ్ అక్రమ సంతాన టోనీ అది రాసింది కూడా ఒక బ్రాహ్మణుడే వారి పుస్తక రాతలను అడ్డుపెట్టుకుని ఎదిగిన కరణం దాకా వెళ్తా  జాగ్రత్త నాతో https://twitter.com/ckreddy0001/status/213103958411"
+  },
+  {
+   "id": "2131042289921499563",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1329c/41l; table-digits:47",
+   "mentions": [],
+   "text": "30 నెలలు. 54 మంది నేతన్నలు. 54 కుటుంబాలు చీకట్లో.\n\nకూటమి ప్రభుత్వం వచ్చిన ఈ 30 నెలల్లో, ధర్మవరంలో అప్పుల బాధ తట్టుకోలేక 54 మంది చేనేత కార్మికులు ప్రాణాలు తీసుకున్నారు.\n\nఅంటే సగటున "
+  },
+  {
+   "id": "2131036734645551146",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తెరమీద వేషాలు వేసి దేవుడిగా ఫోజులివ్వడం వేరు, నిజజీవితంలో కుల రాజకీయాలకు, కుటుంబ ఆధిపత్యానికి తెరలేపడం వేరు!\n\"తెలుగు జాతి ఆత్మగౌరవం\" అని మొదలుపెట్టి… చివరికి ఆత్మగౌరవాన్ని ఒకే కులా"
+  },
+  {
+   "id": "2131034620095234431",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కాంటెక్స్ట్ తెలియదు ప్రైవేట్ గ్యాదరింగ్ అంటూ కవర్ డ్రైవ్‌లు ఆపండి!\n\nమీ కుల అహంకారపు అసలు రంగు బయటపడటానికి నాలుగు గోడల మధ్య మాటలే అక్కర్లేదు కారంచేడు వంటి చీకటి అధ్యాయాలు, భూస్వామ్య"
+  },
+  {
+   "id": "2131033456364683277",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PJRaghuRanjith"
+   ],
+   "text": "పేరుకే దీక్షలు... లోపల మాత్రం కుంభాలు, కోళ్లు ఉండాల్సిందే! ఈ కొత్త తరహా 'కామ దీక్షల'కు నాడే బ్రాండ్ అంబాసిడర్‌గా నిలిచిన కారణజన్ముడు మన బజ్జీ తాత అని తేలేదు అనుకుంటా 🤣🤣\n\n@PJRaghuRa"
+  },
   {
    "id": "2131030570293735519",
    "included": false,

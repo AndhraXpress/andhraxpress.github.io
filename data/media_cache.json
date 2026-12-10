@@ -2539,5 +2539,59 @@
    "avg_confidence": 37.1
   },
   "preview": "STORY OF KAMMAS “తజ 1"
+ },
+ "https://pbs.twimg.com/media/HZMAdTxXAAA-_ua.jpg": {
+  "url": "https://pbs.twimg.com/media/HZMAdTxXAAA-_ua.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1050,
+   "height": 1139,
+   "good_chars": 13,
+   "good_lines": 5,
+   "telugu_chars": 3,
+   "digits": 2,
+   "long_telugu_words": 0,
+   "avg_confidence": 38.0
+  },
+  "preview": "Y ౮7 పే Sy _ © Se Wa"
+ },
+ "https://pbs.twimg.com/media/HZL_OrtXAAAmOJH.jpg": {
+  "url": "https://pbs.twimg.com/media/HZL_OrtXAAAmOJH.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1050,
+   "height": 1139,
+   "good_chars": 13,
+   "good_lines": 5,
+   "telugu_chars": 3,
+   "digits": 2,
+   "long_telugu_words": 0,
+   "avg_confidence": 38.0
+  },
+  "preview": "Y ౮7 పే Sy _ © Se Wa"
+ },
+ "https://pbs.twimg.com/media/HZL7qpgWgAAZtq3.jpg": {
+  "url": "https://pbs.twimg.com/media/HZL7qpgWgAAZtq3.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:1329c/41l; table-digits:47",
+  "metrics": {
+   "width": 1199,
+   "height": 1312,
+   "good_chars": 1329,
+   "good_lines": 41,
+   "telugu_chars": 1081,
+   "digits": 47,
+   "long_telugu_words": 127,
+   "avg_confidence": 57.2
+  },
+  "preview": "| చేనేత బలవన్నరణం లో © By Andhra Pradesh Dist. Desk న్న బాధ Bos te Published : 22 Oct 2026 03:51 IST ధర్యవరం, న్యూస్‌టుడే: పట్టుబంలోని కొత్తపేటలో బుధవారం ఇబ్బందులతో చేనేత కార్మికుడు | చేనేత SOW మురళీకృష్ణ (38) ఉరి వేసుకొని బలవన్వరణం చెందాడు"
  }
 }
