@@ -1,5 +1,5 @@
 {
- "posts_in_data": 347,
+ "posts_in_data": 349,
  "included": 193,
  "by_category": {
   "video": 126,
@@ -7,9 +7,25 @@
   "data": 74
  },
  "excluded_tagged": 84,
- "excluded_other": 70,
+ "excluded_other": 72,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131253410166927640",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "నోరు చేసే పని నవ రంధ్రం చెయ్యాలి అనుకుంది\nకానీ  దాని లోపం దానికి తేలేదు\n\nముందు వ్యాసుడి జన్మవృత్తాంతాన్ని సరిగ్గా తెలుసుకో!\n\nసత్యవతి మత్స్యకన్యగా పెరిగిందన్న కారణంతో ఆమె సంతానానికి"
+  },
+  {
+   "id": "2131227707081986510",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కమ్మ బ్రాహ్మణ చంద్రన్న నామాలు 🩷\n\nశిలాఫలకాల శిల్పి చంద్రన్న!\n\nఅప్పుల అభివృద్ధి చంద్రన్న!\n\nగ్రాఫిక్స్ గజిని చంద్రన్న!\n\nహామీల హిమాలయం చంద్రన్న!\n\nసెల్ఫీల సామ్రాట్ చంద్రన్న!\n\nకటింగుల కి"
+  },
   {
    "id": "2131199759893377099",
    "included": true,
