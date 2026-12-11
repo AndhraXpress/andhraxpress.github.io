@@ -1,15 +1,145 @@
 {
- "posts_in_data": 353,
- "included": 194,
+ "posts_in_data": 367,
+ "included": 200,
  "by_category": {
-  "video": 127,
-  "clipping": 48,
-  "data": 74
+  "video": 130,
+  "clipping": 50,
+  "data": 76
  },
- "excluded_tagged": 84,
- "excluded_other": 75,
+ "excluded_tagged": 86,
+ "excluded_other": 81,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131433629049917456",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అందరికీ తెరిచి పెట్టడానికి ఇది మీ ఇంటి తలుపు\nకాదు రా\n\nనా  TL only intellectuals కోసం మాత్రమే 🔥\n\nనీ లాగ తండ్రిని వెతుక్కో డానికి వచ్చిన వాళ్ళకి ప్రవేశం లేదు దబాంగ్"
+  },
+  {
+   "id": "2131430849954390221",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "AndhraXpress",
+    "CKReddy0001"
+   ],
+   "text": "@AndhraXpress fore Father when they\n\nVisited @CKReddy0001 home 😂😂"
+  },
+  {
+   "id": "2131426080464773365",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "CKReddy0001"
+   ],
+   "text": "Special show Every night in itdp Office\n\n@CKReddy0001"
+  },
+  {
+   "id": "2131421226015105507",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైశాఖి బిల్డర్స్ డెవలపర్‌పై చర్యలేవి? బాధితురాలికి రక్షణ కల్పించరా?\n\nరాజకీయ అవసరాలకు సుధాకర్ పేరు వాడుకున్నవారు.. నేడు ఆయన తల్లికి న్యాయం చేయడానికి ఎందుకు ముందుకు రావడం లేదు?"
+  },
+  {
+   "id": "2131419816489615705",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:687c/13l; ocr-stats:10 కోట్ల,10 కోట్లు,రూ.10",
+   "mentions": [],
+   "text": "దళిత డాక్టర్  స్థలాన్ని కబ్జా చేయడానికి ప్రయత్నిస్తున్న టీడీపీ కమ్మ సామాజికవర్గం లోని ఒక\nడెవలపర్ కంపెనీ !\n\nగతం లో డబ్బులేక పోతే దళితుల్లో ఎవరన్న పుట్టచ్చా అన్నారు ఇప్పుడు డబ్బు సంప"
+  },
+  {
+   "id": "2131415408636768274",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:33 శాతం",
+   "mentions": [],
+   "text": "ఇదేనా మహిళా సాధికారత?\n- మహిళా బిల్లు, 33 శాతం రిజర్వేషన్ల గురించి గొప్పలు చెప్పుకుంటున్న టీడీపీ\n\n- క్షేత్రస్థాయిలో మాత్రం మహిళలకు స్వేచ్ఛ, స్వతంత్రం శూన్యం\n\n- విజయనగరం జడ్పీ సమీక్ష"
+  },
+  {
+   "id": "2131404492063048028",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:1376c/22l",
+   "mentions": [],
+   "text": "మీ గత పాలన ఆయున ఇప్పటి పాలన అయునా\n\nమీ బ్రతుకు మాకు తెలుసు తప్పు అలా కమ్మ బ్రాహ్మణ అనగానే నువ్వే వారిని వర్ణ సంకరం అంటున్నావ్ 🤡"
+  },
+  {
+   "id": "2131368876071866519",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#బాపట్లపిడకలదుర్గా\n\nమహాభారతం చదివి వాదించాలి కానీ, మనకు నచ్చిన కల్పిత డైలాగులు కామారావు లాగా రాసుకుని మహాభారతం మీదకు నెట్టకూడదు! 😂\n\nఆదిపర్వం 63వ అధ్యాయంలో దాశరాజు “మేము దాశులం, మీ "
+  },
+  {
+   "id": "2131364226853675223",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తండ్రి  తెలియని టోనీ నేను మీ తండ్రిని కాదు కాబట్టి కలవారి సతీష్ లాగా కలవరించకు\n\nఇంతకీ కలవారి సతీష్ కూడా కన్వర్టెడ్ ఏ\n\nఏ కాస్ట్ నుంచి రా ??"
+  },
+  {
+   "id": "2131362806414905531",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "మనుస్మృతి 2.168 శ్లోకాన్ని సత్యవతికి ఆపాదించే ముందు సంస్కృతం అర్థం చేసుకో!\n\n“योऽनधीत्य द्विजो वेदम्” అని శ్లోకం ప్రారంభమవుతోంది.\n\nఅంటే ఇప్పటికే ద్విజుడిగా ఉన్న వ్యక్తి వేదాధ్యయనం చ"
+  },
+  {
+   "id": "2131362110554706114",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏంటి రా హిందూ మత ద్రోహి\n\nపట్టు పట్టి ఆలయాలు కూల్చి వేసి\n\nవాటి భూములను దోచేసి ఇప్పుడు మేము\n\nహిందూ మతం లో ఉన్నాము అంటే 🤣\n\nఒప్పుకోడానికి మేము ఎమ్మా సైనిక్స్ అనుకున్నావా\n\nతొక్క తీస్తా "
+  },
+  {
+   "id": "2131361463117775014",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఒరేయ్ బాపట్ల దుర్గా చెప్పుల జాతి కుక్క\n\nముందు నేను అడిగిన దానికి సమాధానం చెప్పు\n\nఆమె అసలు మస్త్యకార కుటుంబం లో పెంచబడ్డది కానీ ఆమె శూద్రురాలిగా పేర్కొనబడలేదు\n\nనీ చాట్ జీపీటీ తీసుకె"
+  },
+  {
+   "id": "2131359871626854529",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పేడకళ్లు ఎత్తుకునే బాపట్ల దుర్గా!\nకొల్లితో చేయాల్సిన విరోచనాలు నోటితో మొదలెట్టావా!\n\nకామం అన్నాననే కంగారుపడి,\nపనికిమాలిన నువ్వు కులం పేరు ఎత్తి కులగజ్జి చల్లుకున్నావా!\n\nకులం బురదను "
+  },
+  {
+   "id": "2131359149388947536",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "మన స్మృతి ప్రకారం మీరు ఏం చేయాలి రా?"
+  },
   {
    "id": "2131265140183990369",
    "included": false,
