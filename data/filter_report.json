@@ -1,15 +1,49 @@
 {
- "posts_in_data": 349,
- "included": 193,
+ "posts_in_data": 353,
+ "included": 194,
  "by_category": {
-  "video": 126,
+  "video": 127,
   "clipping": 48,
   "data": 74
  },
  "excluded_tagged": 84,
- "excluded_other": 72,
+ "excluded_other": 75,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131265140183990369",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కమ్మ బ్రాహ్మణులు అంటే  కామం తరగతులు చెప్పేవారా ? 😂😂\n\nఅయ్యో అయ్యో అయ్యయ్యో 🙈🙈"
+  },
+  {
+   "id": "2131264312912028033",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఈ ఉత్తుత్తి పుత్రుడు వెధవ\n\nలాజిక్ ప్రకారం  లోకేష్ ను నారా అని కాకుండా\n\nతల్లి ఇంటి పేరు అయిన నందమూరి లోకేష్ అనరు రా పిచ్చి సన్నాసి 😂😂😂\n\nతండ్రి వంశం తండ్రి పేరే బిడ్డకు చెందుతుంది!"
+  },
+  {
+   "id": "2131261187530657888",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వయస్సు పెరిగింది కానీ బుద్ది మారలేదు 🤦‍♂️\n\n నీకు స్వామి మాల నియమ నిబంధనలు తెలియవా? డబ్బు మదం పెరిగిపోయిందా?\n\nఅయ్యప్ప స్వామి ఇలాంటి దరిద్రులకు ఈ సమాజం లో చోటు ఉందా?"
+  },
+  {
+   "id": "2131257441631305788",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "మళ్ళీ చెప్తున్న కొల్లి అని అదే అపాన రంధ్రం పేరును ఇంటి పేరుగా ధరించిన బాపట్ల దుర్గా\n\nసత్యవతి శూద్రురాలని నిర్ధారించే శాస్త్ర ప్రమాణం ఏమిటి?\n\nమహాభారతం సత్యవతిని అప్సరస అయిన అద్రికకు"
+  },
   {
    "id": "2131253410166927640",
    "included": false,
