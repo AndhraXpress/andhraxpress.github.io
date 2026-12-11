@@ -1,15 +1,25 @@
 {
- "posts_in_data": 346,
- "included": 192,
+ "posts_in_data": 347,
+ "included": 193,
  "by_category": {
   "video": 126,
   "clipping": 48,
-  "data": 73
+  "data": 74
  },
  "excluded_tagged": 84,
  "excluded_other": 70,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131199759893377099",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "image:ocr-stats:11%",
+   "mentions": [],
+   "text": "అరెరే తండ్రి లేని  టోనీ కమ్మ బ్రాహ్మలు కూడా 🤣\n\nఅదే చేస్తున్నారా చెప్పుల బయట విప్పి 🤣"
+  },
   {
    "id": "2131149973450297642",
    "included": true,
