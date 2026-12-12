@@ -2770,5 +2770,39 @@
    "avg_confidence": 66.0
   },
   "preview": "ర్‌"
+ },
+ "https://pbs.twimg.com/media/HZVaBCnXIAA4Iij.jpg": {
+  "url": "https://pbs.twimg.com/media/HZVaBCnXIAA4Iij.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 1348,
+   "good_chars": 286,
+   "good_lines": 13,
+   "telugu_chars": 236,
+   "digits": 0,
+   "long_telugu_words": 25,
+   "avg_confidence": 88.9
+  },
+  "preview": "Jr.Periyar @ @JrPeriyar X.com J Show translation సార్‌ మత్రం తో ఈ దేశం లో పేదరికాన్ని పొగట్టండి సామాజిక అసమానతలు పొగట్టండి సార్‌ ముస్లిం ,బ్రటిష్‌ పాలకులు ఈ దేశాన్ని చెరబట్టినప్పుడు మీ మంత్రాలూ, తంత్రాలు వారి అదినం లోకి పోయాయా ఈ మాటలు అమ్ము"
+ },
+ "https://pbs.twimg.com/media/HZVVvNrXMAAyXfo.jpg": {
+  "url": "https://pbs.twimg.com/media/HZVVvNrXMAAyXfo.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1280,
+   "height": 720,
+   "good_chars": 1,
+   "good_lines": 1,
+   "telugu_chars": 0,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 49.5
+  },
+  "preview": "7"
  }
 }

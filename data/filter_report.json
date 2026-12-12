@@ -1,15 +1,59 @@
 {
- "posts_in_data": 370,
+ "posts_in_data": 375,
  "included": 200,
  "by_category": {
   "video": 130,
   "clipping": 50,
   "data": 76
  },
- "excluded_tagged": 89,
- "excluded_other": 81,
+ "excluded_tagged": 91,
+ "excluded_other": 84,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131708976098087051",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "నిజంగా గానా అయితే మళ్లీ నువ్వు రాసింది నువ్వే చదువు బ్రో 😂  https://twitter.com/jrperiyar/status/2131708427064025144"
+  },
+  {
+   "id": "2131707935252455586",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila"
+   ],
+   "text": "Now listen to your own party leader,\nGhulam Nabi Azad: “If Jagan remained in Congress, the CBI cases would never have been filed against him.”\n\nఅసలు నువ్వు ఆ పార్టీ లో చేరినందుకు స"
+  },
+  {
+   "id": "2131707303363834085",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అవన్నీ పోవాలని రాసిన రాజ్యాంగం వల్ల ఉపయోగం లేదని ఒప్పుకుంటున్నావ్ నువ్వే!! https://twitter.com/jrperiyar/status/2131653878445727827"
+  },
+  {
+   "id": "2131706617938821193",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realysshaarmila"
+   ],
+   "text": "విలువలు విశ్వసనీయత ఉన్న కుటుంబంలో పుట్టావ్, డబ్బుకోసం, పదవుల కోసం, చంద్రబాబు మాయలో పడి నీ తండ్రిని, అన్నని, నీ కుటుంబాన్ని రో్డుపై నిలబెట్టిన పార్టీలో చేరి నువ్ చేస్తున్న రాజకీయంతో"
+  },
+  {
+   "id": "2131704271720640734",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఇతను చేస్తుంది అదే రా దోమ సారి సోమా  https://twitter.com/goodsainik/status/2131627661667524773"
+  },
   {
    "id": "2131516219219915175",
    "included": false,
