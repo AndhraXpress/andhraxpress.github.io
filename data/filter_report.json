@@ -1,15 +1,75 @@
 {
- "posts_in_data": 375,
- "included": 200,
+ "posts_in_data": 381,
+ "included": 202,
  "by_category": {
-  "video": 130,
+  "video": 132,
   "clipping": 50,
   "data": 76
  },
- "excluded_tagged": 91,
- "excluded_other": 84,
+ "excluded_tagged": 93,
+ "excluded_other": 86,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131755653207109791",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "వేదాలను విభజించిన వేదవ్యాసుడు ఎవరు?\n\nరామాయణ రచయిత వాల్మీకి ఎవరు? ఇతిహాసాలు, పురాణాల సంప్రదాయంలో ఎన్నో వర్గాల నేపథ్యాలున్న మహర్షులు కనిపించరా?\n\n😂🤣🤣🤣🤣🤣 మళ్లీ ట్రాప్ లో పడకు బ్రో !! h"
+  },
+  {
+   "id": "2131750034433540171",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "datapelter",
+    "SaffronAdvocate",
+    "PottiPotato95",
+    "leo_0I8",
+    "APKurodu"
+   ],
+   "text": "ఈ నాస్తిక కమ్మ బ్రాహ్మణ మేధావుల ద్వంద్వ వైఖరి ఎలా ఉంటుందో చూడండి! 👇\n\nజీవిత చరిత్ర మొదట్లో: భగవద్గీత శ్లోకాన్ని ఉటంకిస్తూ త్రిపురనేని రామస్వామి చౌదరిని క్రీస్తు, మహమ్మద్, బుద్ధుడి వ"
+  },
+  {
+   "id": "2131729784057233746",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కుల వివక్ష చూపించడం లో మిగతావారు భాగ స్వామ్యులు కాదు అని మీ అభిప్రాయమా ?? https://twitter.com/deadpool4andhra/status/2131719297823334551"
+  },
+  {
+   "id": "2131719136690716880",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అప్పుడు నామినేషన్ పత్రాలు ఇప్పుడు ఆస్తి పత్రాలు ఎప్పుడైనా లాగేసుకోవడం కామన్"
+  },
+  {
+   "id": "2131712602845970675",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "realyssharmila"
+   ],
+   "text": "ఇంకెన్నాళ్లు చంద్రబాబు కోసం జగనన్నపై తప్పుడు ప్రచారం చేస్తావు, షర్మిలమ్మా?\n\n@realyssharmila"
+  },
+  {
+   "id": "2131711267047977138",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఈ సంవత్సరం ఎల్ నినో తుఫాను వచ్చింది.\n\nఎల్ నినో తుఫాన్ రాలేదు కానీ సీఎం గారికి\n\nమందులు వాడాల్సిన సమయం అయితే వచ్చింది 💔"
+  },
   {
    "id": "2131708976098087051",
    "included": false,
