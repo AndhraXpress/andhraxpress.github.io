@@ -1,5 +1,5 @@
 {
- "posts_in_data": 388,
+ "posts_in_data": 389,
  "included": 205,
  "by_category": {
   "video": 135,
@@ -7,9 +7,17 @@
   "data": 76
  },
  "excluded_tagged": 96,
- "excluded_other": 87,
+ "excluded_other": 88,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131806922307441081",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#ApLandMafia #ApLandGrabbers"
+  },
   {
    "id": "2131797267803779311",
    "included": true,
