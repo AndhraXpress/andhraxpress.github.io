@@ -1,15 +1,83 @@
 {
- "posts_in_data": 381,
- "included": 202,
+ "posts_in_data": 388,
+ "included": 205,
  "by_category": {
-  "video": 132,
+  "video": 135,
   "clipping": 50,
   "data": 76
  },
- "excluded_tagged": 93,
- "excluded_other": 86,
+ "excluded_tagged": 96,
+ "excluded_other": 87,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131797267803779311",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చివరికి అక్రమంగా సంపాదించిన ఆస్తులను కాపాడుకోవడానికి ఫేక్ విడాకుల డ్రామాలా?\n\nఏంట్రా ఈ జెండా కూలి రాజకీయం!\n\nముందు మీ ఆస్తుల లెక్కలు కోటల ఆస్తుల దానాలు\n\nచెప్పండి!   https://twitter.c"
+  },
+  {
+   "id": "2131788192101896593",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "చూసావా ఒరిజినల్ DNA ఇది అని నిరూపించడానికి నాకు ఎక్కువ సమయం పట్టదు\n\nనువ్వే దొరికిపోతావ్ తమ్ములు 😂😂జోకర్స్ రా 🤡  https://twitter.com/goodsainik/status/2131785783459614927"
+  },
+  {
+   "id": "2131782982428237885",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "JaiTDP"
+   ],
+   "text": "సగటు @JaiTDP  మద్దతు దారుల తీరు ఎంటో\n\nప్రపంచం అంతా చూస్తుంది దోమ సారి సోమా !!\n\nఎక్కువ లాక్కోకు మీకు దెబ్బలు తగులుతాయి 🤡  https://twitter.com/goodsainik/status/2131735324103462988"
+  },
+  {
+   "id": "2131762900771508651",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "నేను బ్రాహ్మణుడిని నా ఆత్మగౌరవం  నా కులంలో కాదు.. నా ఆలోచనలో ఉంది!\n\nఅందుకే  @ysjagan  మద్దతు ఇస్తున్నాను.\n\nఎందుకంటే ఆయన పాలనలో సంక్షేమానికి కులం, మతం, ప్రాంతం అనే బేధాలు లేవు.\n\nనవ "
+  },
+  {
+   "id": "2131761177130889331",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "PraveenreddyBK"
+   ],
+   "text": "Happy birthday @PraveenreddyBK 🤍"
+  },
+  {
+   "id": "2131760544122044713",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "జగనన్న ప్రభుత్వంలో అర్హులైన వృద్ధులకు ఇంటివద్దకే వచ్చి పెన్షన్ అందించేవారు.\n\nనేడు అదే అర్హులైన వృద్ధులు తమకు పెన్షన్ అందించాలని సోషల్ మీడియాలో వేడుకునే దుస్థితి!\n\nవృద్ధాప్యంలో ఉన్న"
+  },
+  {
+   "id": "2131756883463520542",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "కర్నూలు జిల్లాలో సోలార్ కంపెనీ సిబ్బందిపై టీడీపీ నేతల దౌర్జన్యం!\n\nఆస్పరి సబ్‌రిజిస్ట్రార్ కార్యాలయంలో టాటా పవర్ కంపెనీ సిబ్బందిపై ఎంపీపీ కృష్ణ యాదవ్ వర్గీయులు బెదిరింపులకు, దాడికి "
+  },
   {
    "id": "2131755653207109791",
    "included": false,
