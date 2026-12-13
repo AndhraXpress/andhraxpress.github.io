@@ -1,5 +1,5 @@
 {
- "posts_in_data": 398,
+ "posts_in_data": 399,
  "included": 212,
  "by_category": {
   "video": 140,
@@ -7,9 +7,17 @@
   "data": 78
  },
  "excluded_tagged": 96,
- "excluded_other": 90,
+ "excluded_other": 91,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132025691239592355",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": ""
+  },
   {
    "id": "2131973078175637925",
    "included": true,
