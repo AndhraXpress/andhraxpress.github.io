@@ -1,5 +1,5 @@
 {
- "posts_in_data": 403,
+ "posts_in_data": 404,
  "included": 214,
  "by_category": {
   "video": 140,
@@ -7,9 +7,17 @@
   "data": 80
  },
  "excluded_tagged": 96,
- "excluded_other": 93,
+ "excluded_other": 94,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132187161415803099",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Eee joker gallaki kammaga Undhaa idhi 🤡"
+  },
   {
    "id": "2132070570556522579",
    "included": true,
