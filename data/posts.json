@@ -1,7 +1,54 @@
 {
  "account": "AndhraXpress",
- "post_count": 404,
+ "post_count": 406,
  "posts": [
+  {
+   "id": "2132223227086647660",
+   "created_at": "2026-12-13T21:16:46.000Z",
+   "text": "ఇప్పటివరకు పురుషుల ఆధిపత్యంలో ఉన్న రాతి శిల్పకళలో మహిళ కూడా జాతీయ స్థాయిలో గుర్తింపు పొందగలదని నిరూపించిన ఘనత ద్రౌపది గెడి సొంతం.",
+   "lang": "te",
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZctuSJXUAAQo3-.jpg",
+     "width": 1086,
+     "height": 864,
+     "alt": ""
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZctuR_WIAAq_gu.jpg",
+     "width": 2048,
+     "height": 1363,
+     "alt": ""
+    }
+   ],
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "views": 230,
+    "bookmarks": 0
+   },
+   "url": "https://x.com/AndhraXpress/status/2132223227086647660"
+  },
+  {
+   "id": "2132213989002162532",
+   "created_at": "2026-12-13T20:40:04.000Z",
+   "text": "ముందు 100 రూపాయలకు కర్రీ కట్టురా !!\nకర్రి పాయింట్ https://twitter.com/pratihimsa/status/2131981100528681117",
+   "lang": "te",
+   "media": [],
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "views": 334,
+    "bookmarks": 1
+   },
+   "url": "https://x.com/AndhraXpress/status/2132213989002162532"
+  },
   {
    "id": "2132187161415803099",
    "created_at": "2026-12-13T18:53:28.000Z",
