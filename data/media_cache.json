@@ -2821,5 +2821,24 @@
    "avg_confidence": 38.0
   },
   "preview": ""
+ },
+ "https://pbs.twimg.com/media/HZYROHzXwAAULSd.jpg": {
+  "url": "https://pbs.twimg.com/media/HZYROHzXwAAULSd.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:1108c/45l",
+  "metrics": {
+   "width": 1072,
+   "height": 1920,
+   "good_chars": 1108,
+   "good_lines": 45,
+   "telugu_chars": 28,
+   "digits": 19,
+   "long_telugu_words": 0,
+   "avg_confidence": 52.5
+  },
+  "preview": "tn dU in Temple Trust Plans To Build One Lord Venkateswara the of only femple In Every State And Union Territory of temples. These included > ple at Tirupati among other Nine decades after its in: ception, it has already estab lished 58 tem"
  }
 }

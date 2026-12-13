@@ -1,15 +1,36 @@
 {
- "posts_in_data": 389,
- "included": 205,
+ "posts_in_data": 391,
+ "included": 207,
  "by_category": {
-  "video": 135,
-  "clipping": 50,
-  "data": 76
+  "video": 136,
+  "clipping": 51,
+  "data": 77
  },
  "excluded_tagged": 96,
  "excluded_other": 88,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2131910414220791881",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1108c/45l; text-stats:176 కోట్ల,120 కోట్ల,రూ.176,రూ.120",
+   "mentions": [],
+   "text": "హిందూ ధర్మ పరిరక్షణకు ఆలయ నిర్మాణాలు.. ధార్మిక వారసత్వానికి పునరుజ్జీవం!\n\nముఖ్యమంత్రి వైఎస్ జగన్‌మోహన్‌రెడ్డి గారి ఆదేశాలతో, అప్పటి టీటీడీ ఛైర్మన్ వై.వి. సుబ్బారెడ్డి గారి పర్యవేక్"
+  },
+  {
+   "id": "2131909991603069374",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": ".విశాఖలో శ్రీవారి దివ్యక్షేత్రం.. హిందూ ధార్మిక కార్యక్రమాలకు గత ప్రభుత్వం ఇచ్చిన ప్రాధాన్యతకు ఇవి ఉదాహరణలు!\n\n#YSJaganMark #TTDTemples"
+  },
   {
    "id": "2131806922307441081",
    "included": false,
