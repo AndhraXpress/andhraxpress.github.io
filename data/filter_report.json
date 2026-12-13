@@ -1,15 +1,53 @@
 {
- "posts_in_data": 399,
- "included": 212,
+ "posts_in_data": 403,
+ "included": 214,
  "by_category": {
   "video": 140,
-  "clipping": 52,
-  "data": 78
+  "clipping": 54,
+  "data": 80
  },
  "excluded_tagged": 96,
- "excluded_other": 91,
+ "excluded_other": 93,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132070570556522579",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:474c/14l; table-digits:52; text-stats:1000 కోట్ల,1000 కోట్లు,రూ.1000",
+   "mentions": [],
+   "text": "వచ్చే మంగళవారం రూ.1000 కోట్ల\n\nఅప్పు సేకరణకు ఏపీ ప్రభుత్వం ఇండెంట్\n\nవచ్చే మంగళవారం రూ.1000 కోట్లు అప్పు తేనున్న ప్రభుత్వం\n\nరిజర్వ్ బ్యాంకు సెక్యూరిటీల వేలం ద్వారా అప్పు సమీకరణ"
+  },
+  {
+   "id": "2132069677115326482",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Erukunna tdp vallu chepparu g3 garu https://twitter.com/gayatri008_16/status/2132067582035566878"
+  },
+  {
+   "id": "2132066172510023961",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "NTR మీద holland చెప్పులు వేసి నప్పుడే తెలిసింది నాకు !! https://twitter.com/gayatri008_16/status/2132064992468078720"
+  },
+  {
+   "id": "2132065294939996527",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2065c/35l; ocr-stats:2,122 కోట్లు,రూ.2,122; image:masthead:eenadu; ocr-stats:5441 TMC; image:masthead:ఆంధ్రజ్యోతి; table-digits:111; text-stats:1,900 కోట్లు,250 కోట్లు,773.15 కోట్లు,₹1,900,₹250,₹773.15",
+   "mentions": [],
+   "text": "🚨పట్టిసీమ ప్రాజెక్టు వ్యయం, విద్యుత్ బిల్లులు మరియు నీటి నిల్వపై క్షేత్రస్థాయి విశ్లేషణ 🚨\n\n💰 ప్రాజెక్టు ఖర్చులు & విద్యుత్ వ్యయం;-\n\n పట్టిసీమ నిర్మాణ వ్యయం: ₹1,900 కోట్లు\n చెల్లించ"
+  },
   {
    "id": "2132025691239592355",
    "included": false,
