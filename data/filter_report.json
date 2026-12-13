@@ -1,15 +1,33 @@
 {
- "posts_in_data": 404,
- "included": 214,
+ "posts_in_data": 406,
+ "included": 215,
  "by_category": {
   "video": 140,
   "clipping": 54,
-  "data": 80
+  "data": 81
  },
  "excluded_tagged": 96,
- "excluded_other": 94,
+ "excluded_other": 95,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132223227086647660",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఇప్పటివరకు పురుషుల ఆధిపత్యంలో ఉన్న రాతి శిల్పకళలో మహిళ కూడా జాతీయ స్థాయిలో గుర్తింపు పొందగలదని నిరూపించిన ఘనత ద్రౌపది గెడి సొంతం."
+  },
+  {
+   "id": "2132213989002162532",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:100 రూపాయల",
+   "mentions": [],
+   "text": "ముందు 100 రూపాయలకు కర్రీ కట్టురా !!\nకర్రి పాయింట్ https://twitter.com/pratihimsa/status/2131981100528681117"
+  },
   {
    "id": "2132187161415803099",
    "included": false,
