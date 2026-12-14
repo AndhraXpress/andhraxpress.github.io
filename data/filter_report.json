@@ -1,5 +1,5 @@
 {
- "posts_in_data": 412,
+ "posts_in_data": 413,
  "included": 217,
  "by_category": {
   "video": 141,
@@ -7,9 +7,17 @@
   "data": 81
  },
  "excluded_tagged": 97,
- "excluded_other": 98,
+ "excluded_other": 99,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132351379096097244",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "☀️ ఏపీ మార్నింగ్ న్యూస్ బులెటిన్ | డిసెంబర్ 14\n\n✈️ మైక్రోసాఫ్ట్ అజ్యూర్ సర్వర్ సమస్యతో మళ్లీ ఇండిగో సేవలకు అంతరాయం, 260కి పైగా విమానాలు రద్దయినట్లు సమాచారం\n\n🔥 అరసవిల్లి సూర్యనారాయణ"
+  },
   {
    "id": "2132330061374304266",
    "included": false,
