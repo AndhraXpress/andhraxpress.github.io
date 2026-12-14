@@ -1,15 +1,36 @@
 {
- "posts_in_data": 422,
- "included": 224,
+ "posts_in_data": 424,
+ "included": 226,
  "by_category": {
   "video": 145,
-  "clipping": 58,
-  "data": 84
+  "clipping": 60,
+  "data": 85
  },
  "excluded_tagged": 97,
  "excluded_other": 101,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132585840820036071",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:84te",
+   "mentions": [],
+   "text": "వైసీపీ ప్రభుత్వం లో పిల్లలు - ఐక్య రాజ్య సమితి లో\n\nటీడీపీ ప్రభుత్వం లో పిల్లలు - బియ్యం బస్తాలు మోస్తూ\n\nఎలా ఉండే రాష్ట్రాన్ని ఎలా చేశారు రా 🥲"
+  },
+  {
+   "id": "2132584864389947708",
+   "included": true,
+   "categories": [
+    "data",
+    "clipping"
+   ],
+   "reason": "image:ocr-stats:6%,% 81; image:dense-text:854c/21l",
+   "mentions": [],
+   "text": "ఇద్దరు  ఒకటే\n\n                   రాము                                  సోము"
+  },
   {
    "id": "2132551184606978130",
    "included": true,
