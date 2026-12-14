@@ -3009,5 +3009,22 @@
    "avg_confidence": 93.4
   },
   "preview": "In Pakistan, the title is given to members of landowning tribes such as the Gujjars and Jatts."
+ },
+ "https://pbs.twimg.com/media/HZeO47PWMAAbU0q.jpg": {
+  "url": "https://pbs.twimg.com/media/HZeO47PWMAAbU0q.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 562,
+   "good_chars": 89,
+   "good_lines": 4,
+   "telugu_chars": 0,
+   "digits": 18,
+   "long_telugu_words": 0,
+   "avg_confidence": 72.0
+  },
+  "preview": "Phani 605212 +, Xcom Dabbulu lekunda naaku amravati lo land isthaara gaaru.. 1:46 PM - 12/13/26 - 158 Views"
  }
 }

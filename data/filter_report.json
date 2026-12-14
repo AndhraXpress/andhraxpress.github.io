@@ -1,5 +1,5 @@
 {
- "posts_in_data": 410,
+ "posts_in_data": 412,
  "included": 217,
  "by_category": {
   "video": 141,
@@ -7,9 +7,25 @@
   "data": 81
  },
  "excluded_tagged": 97,
- "excluded_other": 96,
+ "excluded_other": 98,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132330061374304266",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కర్రి పాయింట్ టాప్ లేపాడు 🤣🤣🤣"
+  },
+  {
+   "id": "2132317349533696411",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "యుద్ధం అంటే అర్థం , అవగాహన లేని తోతాపురికి, అజ్ఞానంతో నిండిన బుర్ర.. చదువుకున్నా విచక్షణ నేర్చుకోని నిరుపయోగమైన వ్యక్తిత్వం! ChatGPT చదవడం కాదు, చదివిన విషయాన్ని అర్థం చేసుకునే బుద"
+  },
   {
    "id": "2132293556899545199",
    "included": false,
