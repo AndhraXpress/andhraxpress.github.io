@@ -2973,5 +2973,41 @@
    "avg_confidence": 49.6
   },
   "preview": "Friday, 11th December 2026, DR. AMBEDKAR INTERNATIONAL CENTRE NEW DELHI a 4 | ౨ & — SSS = J Ne"
+ },
+ "https://pbs.twimg.com/media/HZdPGAXXwAA6tJd.jpg": {
+  "url": "https://pbs.twimg.com/media/HZdPGAXXwAA6tJd.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:251c/8l",
+  "metrics": {
+   "width": 1179,
+   "height": 691,
+   "good_chars": 251,
+   "good_lines": 8,
+   "telugu_chars": 0,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 94.4
+  },
+  "preview": "In Bengal, Chaudhary—more commonly spelled Chowdhury or Chaudhuri—is a hereditary title and surname used by both Hindu and Muslim families across West Bengal and Bangladesh. It traces back toa Sanskrit root meaning someone who bears all-rou"
+ },
+ "https://pbs.twimg.com/media/HZdPGQsXIAAKINh.jpg": {
+  "url": "https://pbs.twimg.com/media/HZdPGQsXIAAKINh.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1239,
+   "height": 232,
+   "good_chars": 78,
+   "good_lines": 2,
+   "telugu_chars": 0,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 93.4
+  },
+  "preview": "In Pakistan, the title is given to members of landowning tribes such as the Gujjars and Jatts."
  }
 }

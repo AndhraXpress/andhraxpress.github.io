@@ -1,15 +1,53 @@
 {
- "posts_in_data": 406,
- "included": 215,
+ "posts_in_data": 410,
+ "included": 217,
  "by_category": {
-  "video": 140,
-  "clipping": 54,
+  "video": 141,
+  "clipping": 55,
   "data": 81
  },
- "excluded_tagged": 96,
- "excluded_other": 95,
+ "excluded_tagged": 97,
+ "excluded_other": 96,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132293556899545199",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "datapelter"
+   ],
+   "text": "చారిత్రకంగా గౌతమ బుద్ధుడు బ్రాహ్మణులపై గానీ, ఏదైనా కులంపై గానీ  యుద్ధం ప్రకటించినట్లు ఆధారాలు లేవు.\n\nయుద్ధం కి అర్థం తెలియని ఈ కర్రీ పాయింట్ 🤣తో\n\nఆర్గ్యూ చేస్తున్నారా @datapelter గ"
+  },
+  {
+   "id": "2132271658014572549",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Long before microscopes and ultrasound, ancient Indian texts like the Garbha Upanishad described fetal development, while temple carvings depicted its stages month by month. Ancien"
+  },
+  {
+   "id": "2132259920384778484",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:251c/8l",
+   "mentions": [],
+   "text": "Fake data ruddaku bro\n\nGo back to Pakistan and bangaladesh  https://twitter.com/hopekolli_babu/status/2132192449980481844"
+  },
+  {
+   "id": "2132258430366687739",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#TDPAntiHindhu #TDPAntiBramhin\n\nఇంతలా భూదోపిడి చేస్తూ ఇంకా సిగ్గు లేకుండా ఎవడి మీదో ఏడుస్తున్నారు ఏంట్రా తుడిపి తమ్ముళ్ళు! https://twitter.com/lawinforce/status/2131992380022694123"
+  },
   {
    "id": "2132223227086647660",
    "included": false,
