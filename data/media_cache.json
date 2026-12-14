@@ -3026,5 +3026,41 @@
    "avg_confidence": 72.0
   },
   "preview": "Phani 605212 +, Xcom Dabbulu lekunda naaku amravati lo land isthaara gaaru.. 1:46 PM - 12/13/26 - 158 Views"
+ },
+ "https://pbs.twimg.com/media/HZgZuQPXUAAm9I_.jpg": {
+  "url": "https://pbs.twimg.com/media/HZgZuQPXUAAm9I_.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 855,
+   "good_chars": 184,
+   "good_lines": 5,
+   "telugu_chars": 0,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 92.6
+  },
+  "preview": "ADANI AND GOOGLE PARTNER TO BUILD LARGEST DATA CENTRE CAMPUS IN VISAKHAPATNAM Partnership includes next-generation data centre campus development and green energy infrastructure to power India’s Al-driven future"
+ },
+ "https://pbs.twimg.com/media/HZgZuQMXEAA8SWz.jpg": {
+  "url": "https://pbs.twimg.com/media/HZgZuQMXEAA8SWz.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:495c/12l",
+  "metrics": {
+   "width": 1320,
+   "height": 885,
+   "good_chars": 495,
+   "good_lines": 12,
+   "telugu_chars": 0,
+   "digits": 5,
+   "long_telugu_words": 0,
+   "avg_confidence": 93.8
+  },
+  "preview": "About AdaniConnex AdaniConnex, a 50:50 JV between Adani Enterprises and EdgeConnex, was founded with a vision to redefine the data center landscape in India. AdaniConnexX envisions to build an environmentally and socially conscious 1GW data"
  }
 }

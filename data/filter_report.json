@@ -1,15 +1,75 @@
 {
- "posts_in_data": 413,
- "included": 217,
+ "posts_in_data": 419,
+ "included": 222,
  "by_category": {
-  "video": 141,
-  "clipping": 55,
-  "data": 81
+  "video": 145,
+  "clipping": 56,
+  "data": 83
  },
  "excluded_tagged": 97,
- "excluded_other": 99,
+ "excluded_other": 100,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132497474925518985",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఉచితంగా ఎవడికైనా ఒక పాల ప్యాకెట్ ఇస్తారా??\nపోని ఎవడికైనా ఒక పెరుగు ప్యాకెట్ ఇస్తారా?\nఎందుకు రా మీకు https://twitter.com/prasana_kumar/status/2132175079719244251"
+  },
+  {
+   "id": "2132494080273785143",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విజయవాడలో టీడీపీ నేతల కోసం పేదలను రోడ్డున పడేసిన అధికారులు\n\n JNNURMలో స్థానిక టీడీపీ నేతలు, ఎమ్మెల్యే అనుచరులు దాదాపు 450 మంది పేదల ఇళ్ల స్థలాలను కబ్జా\n\nపేదలకు వైయస్ జగన్ గారు కేటా"
+  },
+  {
+   "id": "2132490463961645499",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1 లక్ష,రూ.1,రూ.20",
+   "mentions": [],
+   "text": "నెలవారీ మామూళ్లు ఇవ్వవా? రూ.1 లక్ష విలువైన మద్యం బాటిళ్లను తీసుకెళ్లిన కందుకూరు పోలీసులు\n\nనెలకు రూ.20 వేలు మామూళ్లు ఇవ్వాలని స్థానిక ఎస్‌ఐ బెదిరింపులు. షాపు యజమాని నిరాకరించడంతో బె"
+  },
+  {
+   "id": "2132489962473890191",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:13 లక్షల,లక్షల 50",
+   "mentions": [],
+   "text": "వైయస్ఆర్ కాంగ్రెస్ పార్టీ అధికారం నుంచి దిగిపోయే నాటికి 66,35,000 పెన్షన్లు ఇచ్చాం. కూటమి ప్రభుత్వం వచ్చాక ఏడున్నర లక్షల పెన్షన్లలో కోత పెట్టడమే కాదు, ఒక్క కొత్త పెన్షన్ కూడా ఇవ్వల"
+  },
+  {
+   "id": "2132486029462458876",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చంద్రబాబు పాలనలో సాధారణ ప్రజలు బతికేలా లేదు. అన్ని వస్తువుల ధరలూ పెరిగాయి. బియ్యం పప్పులు నూనెలు అన్నీ జనానికి అందనంత ఎత్తులో ఉన్నాయి. మాలాంటివాళ్ళు  ఇక ఏం కొనాల... ఏం తినాలో*\n\n-సా"
+  },
+  {
+   "id": "2132482711768211920",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:495c/12l",
+   "mentions": [],
+   "text": "The Truth is 👇\nTDP's propaganda machine never takes a break.\n\n#AdaniDataCenter #Vizag  https://twitter.com/sidforall2021/status/2132454267902464509"
+  },
   {
    "id": "2132351379096097244",
    "included": false,
