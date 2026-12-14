@@ -1,15 +1,44 @@
 {
- "posts_in_data": 419,
- "included": 222,
+ "posts_in_data": 422,
+ "included": 224,
  "by_category": {
   "video": 145,
-  "clipping": 56,
-  "data": 83
+  "clipping": 58,
+  "data": 84
  },
  "excluded_tagged": 97,
- "excluded_other": 100,
+ "excluded_other": 101,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132551184606978130",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:short-telugu-clip:256te; text-stats:20 TMC",
+   "mentions": [],
+   "text": "🚨 కరువు బాబు..కవల పిల్లలు 🚨\n\nరాయలసీమ కు 20 TMC నీళ్ళను ఇచ్చే ప్రాజెక్ట్ ను ఆపేసి ఇలా ఇబ్బంది పెడుతున్నారు"
+  },
+  {
+   "id": "2132549006287098106",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:87te",
+   "mentions": [],
+   "text": "\"బాబు\" గారి రెడ్ బుక్ రాజ్యాంగంలో ఇంతేనా?\n\nప్రమాణ స్వీకారం లేకుండా బాధ్యతలు ఎలా?\n\nముక్కా శ్రావణి బాధ్యతలు స్వీకరించకుండానే అధికారిక సమావేశా లకు హాజరవుతున్నారు.\n\nడిసెంబరు 4వ తేదీన ప"
+  },
+  {
+   "id": "2132547993811525760",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "మీరు చేస్తే ఒకలాగా\n\nఇంకొకరు చేస్తే  ఇంకో లాగా\n\nఏం దిక్కు మాలిన పాలన సాగుతుంది ఏపీ లో 🤮\n\n#thuglaqcbn #SadistChandraBabu"
+  },
   {
    "id": "2132497474925518985",
    "included": false,
