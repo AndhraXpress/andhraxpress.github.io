@@ -1,15 +1,80 @@
 {
- "posts_in_data": 447,
- "included": 241,
+ "posts_in_data": 454,
+ "included": 244,
  "by_category": {
-  "video": 158,
+  "video": 161,
   "clipping": 63,
-  "data": 87
+  "data": 88
  },
- "excluded_tagged": 99,
- "excluded_other": 107,
+ "excluded_tagged": 100,
+ "excluded_other": 110,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132879012070297924",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Thank you వాళ్ళ స్థాయి ఆ వ్యక్తి స్థాయి ఒకటే అని 😂 ఒప్పుకున్నారు ఆన్సర్ నువ్వే చెప్పేశావ్"
+  },
+  {
+   "id": "2132874541261111734",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రిపోర్టర్): మీరు ఏ పదవిలో ఉన్నారు?\n\nఏమీ లేదు మాయావతి గారి కోసం నేను కరపత్రాలు/పోస్టర్లు (బార్చా/పర్చా) పంచాను,\n\n15-20 ఏళ్లుగా చాలా సేవ చేశాను.\n\nకానీ ఈరోజు ఆమె కూడా (మమ్మల్ని వదిలి)"
+  },
+  {
+   "id": "2132873396119916640",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కులం ఎందుకువచ్చింది రా బెప్పం 😂\n\n20 ఏళ్ళు ఊడిగం చేశాను అని ఆయనే చెప్తుంటే\n\nదాన్ని వదిలేసి గుడ్డు మీద ఈకలు పీకకు 😂😂\n\nపాపం ఈ ఫ్రస్టేషన్ బాగుంది 🤣"
+  },
+  {
+   "id": "2132866003369365924",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పవన్ కళ్యాణ్ మాజీ పీఏ అంజిబాబు అరెస్ట్ 🚨\n\nగుంటూరు జిల్లా, మంగళగిరిలోని మంగళవారం జనసేన పార్టీ కార్యాలయంలోకి అనుమతి లేకుండా కారులో వేగంగా ప్రవేశించిన పవన్ కల్యాణ్ మాజీ పీఏ అంజిబాబును"
+  },
+  {
+   "id": "2132864751000580130",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "గోడి మీడియా కాదు సొంత bSP ఓటర్లు ఏం చెప్తున్నారు అనేది చూసుకో బ్రో 🤣!!\n\nపేదలు, అణగారిన వర్గాల సాధికారతే లక్ష్యంగా కాన్షీరాం స్థాపించిన బహుజన్ ఉద్యమం.. అధికారంలోకి వచ్చాక పెత్తందారీ"
+  },
+  {
+   "id": "2132860302471373055",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:3%",
+   "mentions": [],
+   "text": "Wake up To Reality 😂.\n\nNidra lechi titte pani pettuko 13 to 3% vastadhi"
+  },
+  {
+   "id": "2132848885865324846",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "JrPeriyar"
+   ],
+   "text": "అధికారం కావాలి అన్నప్పుడు ఓట్లు అడగాలి\n\n@JrPeriyar తిట్టి కూడదు!\n\nచూడు 10 ఏళ్లలో 17% నుంచి 3% వచ్చేశాం!!\n\nఇంకా ఈ ఏడుపు ఇలాగే ఉంది అనుకో యూపీ లో\n\nఒకప్పుడు BSP ఉండేది అని చెప్పుకుంటా"
+  },
   {
    "id": "2132837407602934190",
    "included": true,

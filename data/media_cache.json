@@ -3323,5 +3323,22 @@
    "avg_confidence": 92.3
   },
   "preview": "మునగపాక, తేదీ: 12.12.2026. గౌరవనీయులైన, మహారాజశ్రీ మునగపాక తహశీల్దార్‌ వారికి, మునగపాక మండలం, మునగపాక గ్రామం ప్రజలు మరియు యువకులు కలిసి రాసుకున్న విన్నపము. అమ్మ/ అయ్యా, విషయం: మునగపాక జిల్లా పరిషత్‌ హై స్కూల్‌ ఆనుకుని ఉన్న ఖాతా నంబర్‌: 2000"
+ },
+ "https://pbs.twimg.com/media/HZl2U54XAAAgMsK.jpg": {
+  "url": "https://pbs.twimg.com/media/HZl2U54XAAAgMsK.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 640,
+   "height": 559,
+   "good_chars": 3,
+   "good_lines": 3,
+   "telugu_chars": 0,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 38.1
+  },
+  "preview": "a < >"
  }
 }
