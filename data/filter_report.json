@@ -1,15 +1,131 @@
 {
- "posts_in_data": 430,
- "included": 227,
+ "posts_in_data": 442,
+ "included": 236,
  "by_category": {
-  "video": 146,
-  "clipping": 60,
+  "video": 153,
+  "clipping": 62,
   "data": 85
  },
- "excluded_tagged": 98,
- "excluded_other": 105,
+ "excluded_tagged": 99,
+ "excluded_other": 107,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132797154070598101",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Polavaram ❌ ATM ప్రాజెక్ట్ ✅"
+  },
+  {
+   "id": "2132796748049289490",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఇచ్చేయండి  సార్  ఇచ్చేయండి 😂"
+  },
+  {
+   "id": "2132794953617100825",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "AndhraTelugodu"
+   ],
+   "text": "అందరికీ ఒకే స్క్రిప్ట్ ఇచ్చి రుద్దమన్నారేమో.\n\nరవిశంకర్ కరెక్ట్ గానే 2013 లో కూడా నంది వచ్చింది కానీ పిలవలేదని వెళ్ళిపోయారు. \"అత్తారింటికి దారేది\" కి వచ్చింది.\n\nరేసుగుర్రం (2014) అవ"
+  },
+  {
+   "id": "2132794281387590063",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "సింహాచలంలో క్షుద్ర‌పూజ‌లు\n\nశ్రీవరాహ లక్ష్మీ నరసింహ స్వామి వారి పుష్కరిణి వద్ద క్షుద్ర పూజలు\n\nక్షుద్ర పూజలకు నిలయంగా మారిన వరాహ పుష్కరిణి.\n\nక్షుద్ర పూజల కోసం మూగజీవాలను బలి ఇచ్చిన ఆ"
+  },
+  {
+   "id": "2132785150404513899",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రేయ్ లం..కొడకా.. రాజీనామా చేసి వెళ్లిపో\n\nప్రభుత్వ కార్యాలయంలో టీడీపీ నేతల వీరంగం.. సబ్‌ రిజిస్ట్రార్‌పై దాడి!\nశ్రీసత్యసాయి జిల్లా చిలమత్తూరులోని సబ్‌ రిజిస్ట్రార్ కార్యాలయంలో అధికా"
+  },
+  {
+   "id": "2132783763541098980",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఒక మైనారిటీ వ్యక్తి పై ఈ దాడి ఏంటి ?\n\nకనీస గౌరవం లేకుండా ప్రవర్తించడం హేయం !\n\nఇందుకే ఒక్క పెద్ద హీరో కూడా రాలేదు 🤡"
+  },
+  {
+   "id": "2132782806959026617",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి",
+   "mentions": [],
+   "text": "రిజిస్ట్రేషన్ సేవల్లోకి ప్రైవేటు సంస్థలు..\n\n🚨 ప్రజలారా.. మేల్కొండి! తిరగబడండి!\n\nలేకపోతే మీ ఆస్తులు మీకు కాకుండా పోతాయి. టీడీపీ గూండాలు లాగేసుకుంటారు.. అక్రమంగా రిజిస్ట్రేషన్లు చేయి"
+  },
+  {
+   "id": "2132781447371276491",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "నంది అవార్డులు కేవలం మీ వాళ్లకేనా నారా లోకేష్?"
+  },
+  {
+   "id": "2132779997047750871",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "AP people ante respect undhi govt ante ledhu 😂😂😂😂"
+  },
+  {
+   "id": "2132779873588359214",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Guntur Brodipet Temple Destruction 😭\n\n#TDPAntiHindhu #AndhraPradesh"
+  },
+  {
+   "id": "2132768931551084730",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి",
+   "mentions": [],
+   "text": "Mahaa News ఎండీ సూట్ వంశీ\n\nBrahma Naidu మీద కేస్ పెట్టించాడు.. 😂🤣"
+  },
+  {
+   "id": "2132767342501441960",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నంది అవార్డులు కేవలం మీ వాళ్లకేనా నారా లోకేష్? రవిశంకర్ కంటే బెస్ట్ డబ్బింగ్ ఆర్టిస్ట్ ఉన్నారా?"
+  },
   {
    "id": "2132704217521422660",
    "included": false,
