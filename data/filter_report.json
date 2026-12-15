@@ -1,5 +1,5 @@
 {
- "posts_in_data": 424,
+ "posts_in_data": 425,
  "included": 226,
  "by_category": {
   "video": 145,
@@ -7,9 +7,17 @@
   "data": 85
  },
  "excluded_tagged": 97,
- "excluded_other": 101,
+ "excluded_other": 102,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132659588134813777",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Why AP government encouraging pocso accused guy and giving nandi award what are they trying to prove"
+  },
   {
    "id": "2132585840820036071",
    "included": true,
