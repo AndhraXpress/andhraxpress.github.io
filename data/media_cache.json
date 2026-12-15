@@ -3191,5 +3191,22 @@
    "avg_confidence": 37.9
   },
   "preview": "Z 5 నోట్‌ — . | | జ్‌ =¥ ౪ Es ష్‌ a} f / | | శల? | 1 — క క —"
+ },
+ "https://pbs.twimg.com/media/HZjjLwVXYAAXnC_.jpg": {
+  "url": "https://pbs.twimg.com/media/HZjjLwVXYAAXnC_.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 447,
+   "height": 353,
+   "good_chars": 36,
+   "good_lines": 3,
+   "telugu_chars": 18,
+   "digits": 0,
+   "long_telugu_words": 1,
+   "avg_confidence": 74.5
+  },
+  "preview": "BHASKAR AWARD అంటే ఏంటో మీకు తెలుసా |] \\ ‘ay"
  }
 }
