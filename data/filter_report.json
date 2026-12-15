@@ -1,15 +1,68 @@
 {
- "posts_in_data": 442,
- "included": 236,
+ "posts_in_data": 447,
+ "included": 241,
  "by_category": {
-  "video": 153,
-  "clipping": 62,
-  "data": 85
+  "video": 158,
+  "clipping": 63,
+  "data": 87
  },
  "excluded_tagged": 99,
  "excluded_other": 107,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132837407602934190",
+   "included": true,
+   "categories": [
+    "video",
+    "clipping",
+    "data"
+   ],
+   "reason": "native-video; image:dense-text:2835c/47l; table-digits:33; image:dense-text:513c/28l; table-digits:24; image:dense-text:1721c/29l; ocr-stats:1.597 ఎకరాల",
+   "mentions": [],
+   "text": "అనకాపల్లిలో టిడిపి నేతల భూకబ్జాలు !\n\nఅనకాపల్లి జిల్లా మునగపాక లో 75 ఏళ్ల చరిత్ర కలిగిన చెరువును కబ్జా చేస్తున్న టిడిపి నేతలు\n\n#ApLandMafia"
+  },
+  {
+   "id": "2132835520459809111",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:75 కోట్లు,16,000 కోట్లు,1,500 కోట్ల,16,000 కోట్ల,రూ.75,రూ.16,000",
+   "mentions": [],
+   "text": "రూ.75 కోట్లు vs రూ.16,000 కోట్లు!\n\nబడుల అభివృద్ధి అంటే కేవలం రంగులు వేయడం కాదు.. భావితరాల భవిష్యత్తుకు పునాది వేయడం!\n\nమనబడి నాడు–నేడు కార్యక్రమం తొలుత రూ.1,500 కోట్ల అంచనాతో ప్రారం"
+  },
+  {
+   "id": "2132834886591344662",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నంది అవార్డులకు రాజసం జోడించి.. తెలుగు సినీ పరిశ్రమకు పండగ కళ తీసుకొచ్చిన ఘనత!\n\nతెలుగు సినిమా కళాకారులను గౌరవించి, సినీ పరిశ్రమ అభివృద్ధికి ప్రోత్సాహం అందించిన నాయకుడు డాక్టర్ వైఎస"
+  },
+  {
+   "id": "2132804218259972359",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నంది అవార్డుల పరువు తీశారు 🥲"
+  },
+  {
+   "id": "2132797565787942985",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తిరుపతి జిల్లా నారాయణవనం మండలం సింగిరికోనలో కొలువై ఉన్న శ్రీ లక్ష్మి నరసింహాస్వామి ఆలయం సమీపంలో రాజంపేట MP పెద్దిరెడ్డి మిథున్ రెడ్డి గారి సొంత నిధులతో నూతనంగా నిర్మించిన అతిధి గృహ"
+  },
   {
    "id": "2132797154070598101",
    "included": true,
