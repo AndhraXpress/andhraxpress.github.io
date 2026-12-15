@@ -1,15 +1,44 @@
 {
- "posts_in_data": 454,
+ "posts_in_data": 457,
  "included": 244,
  "by_category": {
   "video": 161,
   "clipping": 63,
   "data": 88
  },
- "excluded_tagged": 100,
- "excluded_other": 110,
+ "excluded_tagged": 102,
+ "excluded_other": 111,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2132924913141055538",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ncbn",
+    "iTDP_Official"
+   ],
+   "text": "పాపం రెండేళ్ల అసమర్ధ @ncbn పాలన తర్వాత\n\nతెలుగు తమ్ముళ్ళు వైసీపీ పార్టీ గా\n\nఅభివర్ణిచుకుంటున్నారు అంటే మీ పశుపతి పాలన\n\nఅంత నీచంగా హేయంగా ఉంది అని అర్థంరా !!\n\n@iTDP_Official payment "
+  },
+  {
+   "id": "2132892724219056424",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "abntelugutv"
+   ],
+   "text": "నీకు అండగా ఉన్నవారికి నరకం చూసేలా చేస్తాడని నీ అల్లుడే చెబుతుండు @abntelugutv 😂✅\n\nయముండ అంటే ఎవరో ప్రత్యేకంగా చెప్పాల్సిన పనే లేదు!!"
+  },
+  {
+   "id": "2132889222461706291",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "👍 కులమే మన బలం 😂"
+  },
   {
    "id": "2132879012070297924",
    "included": false,

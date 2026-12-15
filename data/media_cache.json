@@ -3340,5 +3340,22 @@
    "avg_confidence": 38.1
   },
   "preview": "a < >"
+ },
+ "https://pbs.twimg.com/media/HZmLcatWUAAOqm5.jpg": {
+  "url": "https://pbs.twimg.com/media/HZmLcatWUAAOqm5.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 600,
+   "height": 450,
+   "good_chars": 4,
+   "good_lines": 1,
+   "telugu_chars": 0,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 47.7
+  },
+  "preview": "1. Or"
  }
 }
