@@ -1,15 +1,43 @@
 {
- "posts_in_data": 457,
- "included": 244,
+ "posts_in_data": 460,
+ "included": 246,
  "by_category": {
   "video": 161,
   "clipping": 63,
-  "data": 88
+  "data": 90
  },
  "excluded_tagged": 102,
- "excluded_other": 111,
+ "excluded_other": 112,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133020971602715091",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అమరజీవి పొట్టి శ్రీరాములు చరిత్రను పాఠ్యపుస్తకాల నుంచి తొలగించారని, రాష్ట్ర అవతరణ దినోత్సవాన్ని నవంబర్ 1 నుంచి జూన్ 2కి మార్చి ఆయనను అవమానిస్తున్నారని కూటమి ప్రభుత్వంపై YSRCP నేతల "
+  },
+  {
+   "id": "2133020585336668488",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:12.72%",
+   "mentions": [],
+   "text": "నిత్యావసరాల ధరలు మండిపోతున్నాయి! ఆహార ద్రవ్యోల్బణంలో ఏపీ దేశంలోనే 3వ స్థానంలో (12.72%) ఉందని YSRCP ప్రతినిధి నాగమల్లీశ్వరి విమర్శ. ధరల కట్టడికి కనీసం ఒక కమిటీ కూడా వేయలేదని కూటమి ప"
+  },
+  {
+   "id": "2133020081835659587",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:19.5 TMC,7 TMC",
+   "mentions": [],
+   "text": "నెల్లూరు రైతుల పంటలు ఎండిపోవాలా? సోమశిలలో 19.5 TMC నీళ్లున్నా సాగునీరు ఇవ్వడం లేదంటూ YSRCP నేత కాకాణి గోవర్ధన్ రెడ్డి ఆధ్వర్యంలో రైతులతో ఇరిగేషన్ SE ఆఫీసు వద్ద నిరసన. 6–7 TMC వెంటన"
+  },
   {
    "id": "2132924913141055538",
    "included": false,
