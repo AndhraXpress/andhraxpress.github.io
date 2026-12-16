@@ -3472,5 +3472,22 @@
    "avg_confidence": 89.2
   },
   "preview": "ఈటీవీకి నందుల పంట ఈనాడు, అమరావతి: ఆంధ్రప్రదేశ్‌ ప్రభుత్వం 2012-2016 సంవత్సరాలకు సంబంధించి అందజేసిన టెలివిజన్‌ రంగ నంది అవార్డుల్లో ఈటీవీ నెట్‌వ GS వార్తలు, వినోదం సహా అన్ని కార్యక్రమాలకు కలిపి వివిధ విభాగాల్లో మొత్తం 91 పురస్కారాలు దక్కాయి."
+ },
+ "https://pbs.twimg.com/media/HZqITxjWwAASyXT.jpg": {
+  "url": "https://pbs.twimg.com/media/HZqITxjWwAASyXT.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 880,
+   "height": 660,
+   "good_chars": 11,
+   "good_lines": 2,
+   "telugu_chars": 1,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 30.9
+  },
+  "preview": "స... FES Ppa,"
  }
 }

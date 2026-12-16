@@ -1,15 +1,71 @@
 {
- "posts_in_data": 466,
- "included": 252,
+ "posts_in_data": 472,
+ "included": 254,
  "by_category": {
-  "video": 164,
+  "video": 165,
   "clipping": 66,
-  "data": 92
+  "data": 93
  },
- "excluded_tagged": 102,
- "excluded_other": 112,
+ "excluded_tagged": 103,
+ "excluded_other": 115,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133174660900507669",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "లీకేజ్ మ్యాన్"
+  },
+  {
+   "id": "2133172341425213862",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:12.72%",
+   "mentions": [],
+   "text": "నిత్యావసరాల ధరలు మండిపోతున్నాయి! ఆహార ద్రవ్యోల్బణంలో ఏపీ దేశంలోనే 3వ స్థానంలో (12.72%) ఉందని YSRCP ప్రతినిధి నాగమల్లీశ్వరి విమర్శ. ధరల కట్టడికి కనీసం ఒక కమిటీ కూడా వేయలేదని కూటమి ప"
+  },
+  {
+   "id": "2133172096448487729",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "TheBongChh",
+    "JanaSenaParty",
+    "JSPShatagniTeam"
+   ],
+   "text": "\"Discipline party\" lo show-cause season 😂\n\nKakinada MP Uday Srinivas, P.Gannavaram MLA Giddi Satyanarayana ki JSP notices. Party candidates kakunda sontha vaallaki B-forms ichharu."
+  },
+  {
+   "id": "2133170062647308425",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "జనసేనలో షోకాజ్‌ల సీజన్! 😂\n\nకాకినాడ ఎంపీ ఉదయ్ శ్రీనివాస్, పి.గన్నవరం ఎమ్మెల్యే గిడ్డి సత్యనారాయణకు జనసేన షోకాజ్ నోటీసులు!\n\nపార్టీ ఎంపిక చేసిన అభ్యర్థులను పక్కనపెట్టి, తమకు నచ్చిన వా"
+  },
+  {
+   "id": "2133169780139900980",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "క్రమశిక్షణకు కేరాఫ్ అడ్రస్ అంటారు… కానీ సొంత పార్టీ నేతలకే క్లాస్ పీకాల్సిన పరిస్థితి! 😂\n\nకాకినాడ ఎంపీ ఉదయ్ శ్రీనివాస్, పి.గన్నవరం ఎమ్మెల్యే గిడ్డి సత్యనారాయణకు జనసేన షోకాజ్ నోటీసు"
+  },
+  {
+   "id": "2133167249917669776",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పోలవరంలో వరుస తనిఖీలు.. వరుస సంతృప్తి ప్రకటనలు! మరి డిసెంబర్ 14న ట్రైనింగ్ వాల్ కూలిన ఘటన ఏం చెబుతోంది?\n\nనవంబర్‌లో తనిఖీలు చేసిన సంస్థలు, అధికారులు నాణ్యతపై సంతృప్తి వ్యక్తం చేశారు"
+  },
   {
    "id": "2133069939682558073",
    "included": true,
