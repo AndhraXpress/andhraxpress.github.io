@@ -1,15 +1,77 @@
 {
- "posts_in_data": 460,
- "included": 246,
+ "posts_in_data": 466,
+ "included": 252,
  "by_category": {
-  "video": 161,
-  "clipping": 63,
-  "data": 90
+  "video": 164,
+  "clipping": 66,
+  "data": 92
  },
  "excluded_tagged": 102,
  "excluded_other": 112,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133069939682558073",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:298c/11l; image:dense-text:464c/18l; table-digits:88; image:document:government of andhra pradesh; table-digits:77",
+   "mentions": [],
+   "text": "Today's Recognition,Yesterday's Water Conservation Initiatives!\n\nYS Jagan's government (2019–24) introduced YSR Jala Kala, free borewells for farmers, watershed development, check "
+  },
+  {
+   "id": "2133058543326482620",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2802c/17l; ocr-stats:2 %",
+   "mentions": [],
+   "text": "Then: YS Jagan’s government established a Fee Regulatory Commission in 2019 and introduced fee ceilings in 2021 to protect parents from arbitrary hikes.\n\nNow: Under Chandrababu, th"
+  },
+  {
+   "id": "2133056949122187391",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నాడు: కొత్తగా రోడ్డు డాక్టర్ విధానం తీసుకొచ్చాం. ఎక్కడ గుంత పడితే అక్కడ రోడ్డు డాక్టర్ ఉండాలి.\n\nనేడు: రోడ్లు బాగాలేవని అంటే మీ మీదకే వస్తుంది. రోడ్ల మీద ఇంకా కంప్లయింట్స్ ఉన్నాయా?\n"
+  },
+  {
+   "id": "2133052222556811371",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "సీఎం గారు తానే ఏర్పాటు చేసిన సమావేశంలో రాయలసీమలో భూగర్భ జలాలు పడిపోతున్నాయని చెబుతున్నారు!\n\nమరి వాటర్ మ్యాన్ అనేది అబద్ధం ఏ కదా ??"
+  },
+  {
+   "id": "2133050843624522220",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "కళాకారులకు దక్కిన అసలైన గౌరవం అంటే ఇదే 📈❤️‍🩹"
+  },
+  {
+   "id": "2133050291125989820",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:ఈనాడు",
+   "mentions": [],
+   "text": "నంది అవార్డుల్లో విచిత్రాలు !\n\nTDP ఆస్థాన మీడియా ETVకి ఏకంగా 91 నంది అవార్డులు ప్రకటించిన కూటమి ప్రభుత్వం"
+  },
   {
    "id": "2133020971602715091",
    "included": false,

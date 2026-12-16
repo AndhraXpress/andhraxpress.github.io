@@ -3357,5 +3357,120 @@
    "avg_confidence": 47.7
   },
   "preview": "1. Or"
+ },
+ "https://pbs.twimg.com/media/HZovy2CWcAAnHg_.jpg": {
+  "url": "https://pbs.twimg.com/media/HZovy2CWcAAnHg_.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:298c/11l",
+  "metrics": {
+   "width": 1005,
+   "height": 724,
+   "good_chars": 298,
+   "good_lines": 11,
+   "telugu_chars": 13,
+   "digits": 4,
+   "long_telugu_words": 0,
+   "avg_confidence": 44.1
+  },
+  "preview": "ANNEXURE REFERRED TO IN REPLY TO PARTS (C) OF UNSTARRED QUESTION NO. 2484 TO BE ANSWERED IN RAJYA SABHA ON REGARDING “IMPLEMENTATION OF JSA”. ఇన Name] Completed oF | Water Conservation and” | Renovation Reuse and | Training Ongoing. | Rain "
+ },
+ "https://pbs.twimg.com/media/HZovzE_XkAEiEyx.jpg": {
+  "url": "https://pbs.twimg.com/media/HZovzE_XkAEiEyx.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:464c/18l; table-digits:88",
+  "metrics": {
+   "width": 1003,
+   "height": 711,
+   "good_chars": 464,
+   "good_lines": 18,
+   "telugu_chars": 0,
+   "digits": 88,
+   "long_telugu_words": 0,
+   "avg_confidence": 67.7
+  },
+  "preview": "ANNEXURE:1 ANNEXURE REFERRED TO IN REPLY TO PARTS (C) OF UNSTARRED QUESTION NO. 2484 TO BE ANSWERED IN RAJYA SABHA ON 20.12.2021 REGARDING “IMPLEMENTATION OF Jal Shakti Abhiyan: The Rain Intervention Wise Progress Report 17-12-2021 Water Co"
+ },
+ "https://pbs.twimg.com/media/HZovzSeXoAI46Kv.jpg": {
+  "url": "https://pbs.twimg.com/media/HZovzSeXoAI46Kv.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "document:government of andhra pradesh; table-digits:77",
+  "metrics": {
+   "width": 1080,
+   "height": 1093,
+   "good_chars": 1267,
+   "good_lines": 15,
+   "telugu_chars": 0,
+   "digits": 77,
+   "long_telugu_words": 0,
+   "avg_confidence": 93.3
+  },
+  "preview": "GOVERNMENT OF ANDHRA PRADESH ABSTRACT PR&RD Department - NAVARATNALU - Drilling of borewells free of cost to needy and eligible farmers under “YSR Jala Kala” Programme - Modified Guidelines for implementation of the Programme - Orders - PAN"
+ },
+ "https://pbs.twimg.com/media/HZovzg3WsAAJvdu.jpg": {
+  "url": "https://pbs.twimg.com/media/HZovzg3WsAAJvdu.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1080,
+   "height": 1626,
+   "good_chars": 269,
+   "good_lines": 3,
+   "telugu_chars": 4,
+   "digits": 8,
+   "long_telugu_words": 0,
+   "avg_confidence": 76.8
+  },
+  "preview": "= సత... గ yA A water pump being set up to irrigate farm lands in Kadapa district | File photo Kadapa bags second spot in National water awards It is not the first time that Kadapa has bagged a national-level award for optimum conservation a"
+ },
+ "https://pbs.twimg.com/media/HZolcJmXgAExW0x.jpg": {
+  "url": "https://pbs.twimg.com/media/HZolcJmXgAExW0x.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:2802c/17l; ocr-stats:2 %",
+  "metrics": {
+   "width": 982,
+   "height": 1432,
+   "good_chars": 2802,
+   "good_lines": 17,
+   "telugu_chars": 18,
+   "digits": 81,
+   "long_telugu_words": 0,
+   "avg_confidence": 79.3
+  },
+  "preview": "Private school fee regulation remains in limbo in State APSERMC lies virtually defunct amid prolonged litigation, leaving parents vulnerable to arbitrary fee hikes and additional charges without an effective grievance redressal mechanism P."
+ },
+ "https://pbs.twimg.com/media/HZod7yEW4AAcp32.jpg": {
+  "url": "https://pbs.twimg.com/media/HZod7yEW4AAcp32.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "masthead:ఈనాడు",
+  "metrics": {
+   "width": 1110,
+   "height": 937,
+   "good_chars": 648,
+   "good_lines": 12,
+   "telugu_chars": 597,
+   "digits": 17,
+   "long_telugu_words": 71,
+   "avg_confidence": 89.2
+  },
+  "preview": "ఈటీవీకి నందుల పంట ఈనాడు, అమరావతి: ఆంధ్రప్రదేశ్‌ ప్రభుత్వం 2012-2016 సంవత్సరాలకు సంబంధించి అందజేసిన టెలివిజన్‌ రంగ నంది అవార్డుల్లో ఈటీవీ నెట్‌వ GS వార్తలు, వినోదం సహా అన్ని కార్యక్రమాలకు కలిపి వివిధ విభాగాల్లో మొత్తం 91 పురస్కారాలు దక్కాయి."
  }
 }
