@@ -3489,5 +3489,22 @@
    "avg_confidence": 30.9
   },
   "preview": "స... FES Ppa,"
+ },
+ "https://pbs.twimg.com/media/HZraBriWcAAeKRo.jpg": {
+  "url": "https://pbs.twimg.com/media/HZraBriWcAAeKRo.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 777,
+   "good_chars": 25,
+   "good_lines": 6,
+   "telugu_chars": 8,
+   "digits": 1,
+   "long_telugu_words": 0,
+   "avg_confidence": 40.5
+  },
+  "preview": "॥ ry : శకి | నో. 4 / (| — గ _ AS Ti అక —"
  }
 }
