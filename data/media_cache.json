@@ -3601,5 +3601,44 @@
    "avg_confidence": 61.1
   },
   "preview": "ఖా త్‌ తే x కలి yA = జయకీతన జగనన్న జన్మదిన సంబరం! . BIRTHDAY SPECIAL X మ @ysjagan"
+ },
+ "https://pbs.twimg.com/media/HZwC3FEXgAANSBs.jpg": {
+  "url": "https://pbs.twimg.com/media/HZwC3FEXgAANSBs.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:458c/15l; ocr-stats:13,07,976,14,23,900",
+  "metrics": {
+   "width": 1080,
+   "height": 615,
+   "good_chars": 458,
+   "good_lines": 15,
+   "telugu_chars": 11,
+   "digits": 137,
+   "long_telugu_words": 1,
+   "avg_confidence": 69.3
+  },
+  "preview": "Growth rates earlier claimed by the State Government. SOCIO ECONOMIC SURVEY 2024-25 Annexure 2.3 AP Sector-wise Growth Rates of GVA at Current Prices from 2012-13 to 2024-25 (FAE) Note economic survey, the ee wn | during నో FY 2024-25 over "
+ },
+ "https://pbs.twimg.com/media/HZwC3hrWEAE1n5E.jpg": {
+  "url": "https://pbs.twimg.com/media/HZwC3hrWEAE1n5E.jpg",
+  "ok": true,
+  "categories": [
+   "data"
+  ],
+  "reason": "ocr-stats:12.94%,16 lakh,%16",
+  "metrics": {
+   "width": 1069,
+   "height": 622,
+   "good_chars": 193,
+   "good_lines": 10,
+   "telugu_chars": 15,
+   "digits": 26,
+   "long_telugu_words": 1,
+   "avg_confidence": 58.2
+  },
+  "preview": "Propaganda that growth rate is 12.94% oF AP's GSDP expected to witness 12.94% growth in businessline. 2024-25: Socio-economic survey ఆ AP’s GSDP up 12.94% at %16 lakh cr in 2024-25: Socio- G he Economic Survey =] a ఉందిలేమంచికాలం!"
  }
 }

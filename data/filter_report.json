@@ -1,15 +1,26 @@
 {
- "posts_in_data": 498,
- "included": 271,
+ "posts_in_data": 499,
+ "included": 272,
  "by_category": {
   "video": 176,
-  "clipping": 69,
-  "data": 100
+  "clipping": 70,
+  "data": 101
  },
  "excluded_tagged": 103,
  "excluded_other": 124,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133583483121340672",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:458c/15l; ocr-stats:13,07,976,14,23,900; image:ocr-stats:12.94%,16 lakh,%16; text-stats:12.94%,11.75%,1.19%,10.75%,3.79%,5.11%",
+   "mentions": [],
+   "text": "AP GSDP Growth: 12.94% PR vs Reality\nSurvey 2024-25 (FAE): 12.94%\nAP Budget 2026-27:\n• FY24-25: 11.75% (-1.19%)\n• FY25-26 RE: 10.75%\nFY24-25 Deficits rose too\n Revenue: 3.79%, Fisc"
+  },
   {
    "id": "2133566305642967209",
    "included": true,
