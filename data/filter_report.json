@@ -1,15 +1,63 @@
 {
- "posts_in_data": 479,
- "included": 257,
+ "posts_in_data": 484,
+ "included": 260,
  "by_category": {
   "video": 166,
-  "clipping": 66,
-  "data": 95
+  "clipping": 69,
+  "data": 97
  },
  "excluded_tagged": 103,
- "excluded_other": 119,
+ "excluded_other": 121,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133430797558297018",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:124te; image:dense-text:237c/10l",
+   "mentions": [],
+   "text": "రుక్మిణి విషయంలో స్పందించిన జనసేన ప్రజాప్రతినిధులు ఇద్దరేనా? వారిద్దరూ ఆమెకు సన్నిహితులనే కారణంతోనే స్పందించారా? ఎన్నికల సమయంలో రుక్మిణికి ఇచ్చిన ప్రాధాన్యత పార్టీ అభ్యర్థుల విషయంల"
+  },
+  {
+   "id": "2133421845512851501",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1445c/33l; ocr-stats:13.5 శాతం,13.8 శాతం,11.7శాతం,12.8 శాతం; text-stats:11.7%,73.5%",
+   "mentions": [],
+   "text": "🚨 కూటమి ప్రభుత్వంపై ప్రజల్లో సానుకూలత\n      కేవలం11.7% మాత్రమే 🚨\n\nకేవలం 11.7% మందే ప్రభుత్వ పనితీరుపై సానుకూల అభిప్రాయం వ్యక్తం చేశారు.\n73.5% మంది తటస్థ వైఖరితో ఉన్నారు.\n\nప్రజాభిప్"
+  },
+  {
+   "id": "2133413583048351837",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:922c/23l; ocr-stats:రూ.68.0,రూ.8.85,రూ.20,రూ.1.50; text-stats:3,152.80 కోట్ల,రూ.1.50,రూ.3,152.80",
+   "mentions": [],
+   "text": "మరొకసారి విద్యుత్ చార్జీలు భారీగా పెంచబోతున్న కూటమి ప్రభుత్వం !\n\nపీక్‌ అవర్స్‌లో విద్యుత్ వాడితే “బాదుడే బాదుడు”\n\nపీక్‌ అవర్స్‌లో యూనిట్‌కు రూ.1.50 అదనపు వాత\n\nప్రజలపై రూ.3,152.80 క"
+  },
+  {
+   "id": "2133411761231450544",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🔔 Set your reminder &amp; join us!\nLink :-\n\n🎂 జనహృదయాల జయకేతనం… జగనన్న జన్మదిన సంబరం! 💙 ప్రజలతో జగన్… జగన్‌తో ప్రజలు! 💚\n\nమహానేత వైఎస్సార్ గారి ఆశయాలు, జగనన్న ప్రజాసేవా ప్రస్థానం, ఆ"
+  },
+  {
+   "id": "2133405677926138031",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🚨 BREAKING: ధరణికృష్ణ అరెస్ట్!\n\nఉత్తరాఖండ్‌లో ఉన్నట్లు గుర్తించి అదుపులోకి తీసుకున్న ఏపీ సీఐడీ. అక్కడి కోర్టులో హాజరుపరిచిన అధికారులు, నేడు రాష్ట్రానికి తీసుకొచ్చే అవకాశం.\n\nవందల మం"
+  },
   {
    "id": "2133375411371307404",
    "included": false,
