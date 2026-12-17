@@ -1,5 +1,5 @@
 {
- "posts_in_data": 484,
+ "posts_in_data": 486,
  "included": 260,
  "by_category": {
   "video": 166,
@@ -7,9 +7,25 @@
   "data": 97
  },
  "excluded_tagged": 103,
- "excluded_other": 121,
+ "excluded_other": 123,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133438292452409739",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🚨 BREAKING: పోలీస్ ఉద్యోగార్థులకు ఊరట. నియామకాల్లో గరిష్ఠ వయోపరిమితిని 2 ఏళ్లు పెంచి, దరఖాస్తు గడువును మరో 10 రోజులు పొడిగిస్తున్నట్లు మంత్రి లోకేష్ ప్రకటించారు. అభ్యర్థులు కోరిన త"
+  },
+  {
+   "id": "2133435755678613621",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🚨 పోలవరం జిల్లా ఎర్రంపేట గిరిజన గురుకుల పాఠశాలలో విద్యార్థుల ముందే ఉపాధ్యాయుడిని బెత్తంతో కొట్టిన ITDA PO. CCTV వీడియో వైరల్. విద్యార్థిపై టీచర్ దాడి, PO దాడి రెండింటిపైనా విచారణకు"
+  },
   {
    "id": "2133430797558297018",
    "included": true,
