@@ -1,5 +1,5 @@
 {
- "posts_in_data": 478,
+ "posts_in_data": 479,
  "included": 257,
  "by_category": {
   "video": 166,
@@ -7,9 +7,17 @@
   "data": 95
  },
  "excluded_tagged": 103,
- "excluded_other": 118,
+ "excluded_other": 119,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2133375411371307404",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "సచివాలయాల్లో రిజిస్ట్రేషన్లను ప్రైవేట్ పరం చేయాలని కూటమి ప్రభుత్వం చూస్తోందని మాజీ మంత్రి ధర్మాన ప్రసాదరావు ఆరోపణ. ఎవరి ప్రయోజనం కోసం? #AndhraPradesh"
+  },
   {
    "id": "2133259663881740304",
    "included": false,
