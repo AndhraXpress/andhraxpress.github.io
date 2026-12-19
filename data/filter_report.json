@@ -1,13 +1,13 @@
 {
  "posts_in_data": 517,
- "included": 281,
+ "included": 285,
  "by_category": {
   "video": 181,
-  "clipping": 70,
-  "data": 106
+  "clipping": 76,
+  "data": 109
  },
  "excluded_tagged": 103,
- "excluded_other": 133,
+ "excluded_other": 129,
  "excluded_failed_image_only": 0,
  "posts": [
   {
@@ -4881,9 +4881,10 @@
    "id": "2133989048267964859",
    "included": true,
    "categories": [
+    "clipping",
     "data"
    ],
-   "reason": "text-stats:89,765 Cr,45,217 Cr,50,680 Cr.,70%,₹89,765,₹45,217",
+   "reason": "image:dense-text:760c/32l; table-digits:446; image:dense-text:704c/32l; ocr-stats:109%; text-stats:89,765 Cr,45,217 Cr,50,680 Cr.,70%,₹89,765,₹45,217",
    "mentions": [],
    "text": "🚨  ITDP paytm  batch Chaduvu Radhu 🚨\n\nLet’s stick to official DPIIT Annual Report 2025–26 facts not spin.\n\n1️⃣ Part B ≠ 18 months of execution.\n\nYou admitted it yourself that IEM P"
   },
@@ -4899,17 +4900,23 @@
   },
   {
    "id": "2133947493561844192",
-   "included": false,
-   "categories": [],
-   "reason": "not-video-clipping-or-data",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:750c/13l; ocr-stats:6962 crore,₹ 6962",
    "mentions": [],
    "text": "పార్లమెంటు డేటా చూసాక నీకేంటి మీ ఓనర్ కే ఏం చెప్పాలో అర్ధం కాక మా డేటా వేరు అంటున్నాడు 😂🤣🤣🤣🤣  https://twitter.com/ItsMeBalaji0408/status/2133936269487177860"
   },
   {
    "id": "2133931224653520950",
-   "included": false,
-   "categories": [],
-   "reason": "not-video-clipping-or-data",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:సాక్షి; ocr-stats:6,962 కోట్ల,రూ.6,962,6,962,22,167; image:dense-text:1703c/13l; table-digits:24",
    "mentions": [],
    "text": "Orey VP sorry VIP\n\nMundhu meru fekuu brathukulu aapi\n\nReality Loki Randi 😂😂  https://twitter.com/ItsMeBalaji0408/status/2133925295552131101"
   },
@@ -4951,17 +4958,22 @@
   },
   {
    "id": "2133819952830517616",
-   "included": false,
-   "categories": [],
-   "reason": "not-video-clipping-or-data",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:472c/10l",
    "mentions": [],
    "text": "Polavaram tunnel wall lining Collapsed\n\n#Polavaram"
   },
   {
    "id": "2133807741437120973",
-   "included": false,
-   "categories": [],
-   "reason": "not-video-clipping-or-data",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:712c/9l; ocr-stats:10%,2,57,510 crore,33,804 crore,₹ 2,57,510",
    "mentions": [],
    "text": "ఆవకాయ అనంతపురం, రాంజీ బాబా యోగా, రామోజీ స్మరణ సభ, మోదీ భజన సభల కోసం ఖర్చు చేసే డబ్బులు ప్రజలకు ఖర్చు చేయండి!\n\nజగన్ అప్పులు కడుతున్నామనే ప్రచారం కాదు.. మీ అప్పులకు ఎంత కడుతున్నారు? "
   },
@@ -5006,9 +5018,10 @@
    "id": "2133723812327727409",
    "included": true,
    "categories": [
+    "clipping",
     "data"
    ],
-   "reason": "text-stats:54%,లక్ష 3",
+   "reason": "image:dense-text:712c/9l; ocr-stats:10%,2,57,510 crore,33,804 crore,₹ 2,57,510; text-stats:54%,లక్ష 3",
    "mentions": [],
    "text": "ఈ పాయింట్ #3 ని అర్ధం చేసుకొని గుర్తుంచుకోండి. త్వరలో ఒక వీడియో వేస్తా.\n\nమార్చ్ 31 2019 నాటికి డెట్ మెచ్యూరిటీ ప్రొఫైల్ ప్రకారం, రాష్ట్ర అప్పుల్లో 54% అప్పులను 7 ఏళ్ళల్లో చెల్లించా"
   },

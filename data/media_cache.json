@@ -3643,50 +3643,161 @@
  },
  "https://pbs.twimg.com/media/HZ1zhoHWYAANRY4.jpg": {
   "url": "https://pbs.twimg.com/media/HZ1zhoHWYAANRY4.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:760c/32l; table-digits:446",
+  "metrics": {
+   "width": 1320,
+   "height": 1517,
+   "good_chars": 760,
+   "good_lines": 32,
+   "telugu_chars": 112,
+   "digits": 446,
+   "long_telugu_words": 0,
+   "avg_confidence": 52.8
+  },
+  "preview": "APPENDIA Ill గ్‌ 202 2022 2023 2024 | Up to Dec 2025 | £ = = = $2 Bag 2? గ్‌ Nicobar | Pradesh | 47 16137 51 12238 35 29 958089, larunachal Pradesh | | 12 18502 9 1324 11 2169 5 కలు అణు అల అల కారా అల అరా అల అలా అరు అలా అల అలా అల అలు అం అయా "
  },
  "https://pbs.twimg.com/media/HZ1zhoPWwAA-c6Y.jpg": {
   "url": "https://pbs.twimg.com/media/HZ1zhoPWwAA-c6Y.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:704c/32l; ocr-stats:109%",
+  "metrics": {
+   "width": 1320,
+   "height": 1602,
+   "good_chars": 704,
+   "good_lines": 32,
+   "telugu_chars": 63,
+   "digits": 350,
+   "long_telugu_words": 2,
+   "avg_confidence": 55.5
+  },
+  "preview": "202 (2022 2023 | Up to Dec 2025 | Name of the State / ర వో £ క్‌ £ £ Jandamananicobar | o | | o | o | o | o [| o o | o | | 47 | 10350 | a6 | asai7_| 49 | 10536 | | | | | | o | o | o |i | | 6 | we | | seve | ie | 1229 | క 2 1 | 2307 | 1 | 10"
  },
  "https://pbs.twimg.com/media/HZ1N73-WsAAtJq3.jpg": {
   "url": "https://pbs.twimg.com/media/HZ1N73-WsAAtJq3.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:750c/13l; ocr-stats:6962 crore,₹ 6962",
+  "metrics": {
+   "width": 532,
+   "height": 262,
+   "good_chars": 750,
+   "good_lines": 13,
+   "telugu_chars": 1,
+   "digits": 17,
+   "long_telugu_words": 0,
+   "avg_confidence": 83.3
+  },
+  "preview": "the last two 2 total of 10 investment proposals, racked by DPIIT and Invest india, have been grounded in Andhra Pradesh. Of these, 2 projects completed the construction of their manufacturing facilties, while 8 projects are presently under "
  },
  "https://pbs.twimg.com/media/HZ0_ITXWUAAnBzF.jpg": {
   "url": "https://pbs.twimg.com/media/HZ0_ITXWUAAnBzF.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "masthead:సాక్షి; ocr-stats:6,962 కోట్ల,రూ.6,962,6,962,22,167",
+  "metrics": {
+   "width": 2048,
+   "height": 1056,
+   "good_chars": 345,
+   "good_lines": 10,
+   "telugu_chars": 312,
+   "digits": 13,
+   "long_telugu_words": 39,
+   "avg_confidence": 75.6
+  },
+  "preview": "ly _ వచ్చింది రూ.6,962 కోట్లే GW on పార్లమెంట్‌ సాక్షిగా చంద్రబాబు అబద్ధాలు బట్టబయలు క్‌ | ఏపీలో పెట్టుబడులపై అసలు విషయిం తేల్చేసిన కేంద్రం 1 రెండేళ్లలో రాష్ట్రంలోకి వచ్చిన ప్రాజెక్టుల సంఖ్య కేవలం 10 J ఇ! ఇందులో నిర్మాణ పనులు పూర్తి చేసుకున"
  },
  "https://pbs.twimg.com/media/HZ0_I62XMAA2zXV.jpg": {
   "url": "https://pbs.twimg.com/media/HZ0_I62XMAA2zXV.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:1703c/13l; table-digits:24",
+  "metrics": {
+   "width": 537,
+   "height": 760,
+   "good_chars": 1703,
+   "good_lines": 13,
+   "telugu_chars": 0,
+   "digits": 24,
+   "long_telugu_words": 0,
+   "avg_confidence": 80.8
+  },
+  "preview": "GOVERNMENT OF INDIA MINISTRY OF COMMERCE & INDUSTRY DEPARTMENT FOR PROMOTION OF INDUSTRY AND INTERNAL TRADE LOK SABHA UNSTARRED QUESTION NO. 275. ‘TO BE ANSWERED ON TUESDAY, THE JULY, 2026. INVESTMENT REALISATION AND EMPLOYMENT GENERATION 2"
  },
  "https://pbs.twimg.com/media/HZzZ7_FWcAAET60.jpg": {
   "url": "https://pbs.twimg.com/media/HZzZ7_FWcAAET60.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:472c/10l",
+  "metrics": {
+   "width": 757,
+   "height": 1280,
+   "good_chars": 472,
+   "good_lines": 10,
+   "telugu_chars": 4,
+   "digits": 8,
+   "long_telugu_words": 0,
+   "avg_confidence": 78.3
+  },
+  "preview": "( క వ Friday, December 18, 2026 | HYDERABAD | | | | INBRIEF ॥ ళా i Portion of Polavaram twin tunnel’ lining wall collapses of the concrete lining wall of the twin tunnels of the Polavaram irrigation project collapsed during late October and"
  },
  "https://pbs.twimg.com/media/HZzO1QNXAAAdiuQ.jpg": {
   "url": "https://pbs.twimg.com/media/HZzO1QNXAAAdiuQ.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:712c/9l; ocr-stats:10%,2,57,510 crore,33,804 crore,₹ 2,57,510",
+  "metrics": {
+   "width": 826,
+   "height": 434,
+   "good_chars": 712,
+   "good_lines": 9,
+   "telugu_chars": 0,
+   "digits": 54,
+   "long_telugu_words": 0,
+   "avg_confidence": 89.1
+  },
+  "preview": "FULL State Finances audit 10 /108 — 10% + os Debt Management The Outstanding debt to the end of the fear (₹ 2,57,510 crore) has been increasing every year to increased borrowings. the year 2018-19, the outstanding debt increased by % 33,804"
  },
  "https://pbs.twimg.com/media/HZyCf8tWYAEzTVk.jpg": {
   "url": "https://pbs.twimg.com/media/HZyCf8tWYAEzTVk.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:712c/9l; ocr-stats:10%,2,57,510 crore,33,804 crore,₹ 2,57,510",
+  "metrics": {
+   "width": 826,
+   "height": 434,
+   "good_chars": 712,
+   "good_lines": 9,
+   "telugu_chars": 0,
+   "digits": 54,
+   "long_telugu_words": 0,
+   "avg_confidence": 89.1
+  },
+  "preview": "FULL State Finances audit 10 /108 — 10% + os Debt Management The Outstanding debt to the end of the fear (₹ 2,57,510 crore) has been increasing every year to increased borrowings. the year 2018-19, the outstanding debt increased by % 33,804"
  }
 }
