@@ -1,15 +1,99 @@
 {
- "posts_in_data": 517,
- "included": 285,
+ "posts_in_data": 526,
+ "included": 287,
  "by_category": {
-  "video": 181,
+  "video": 183,
   "clipping": 76,
   "data": 109
  },
- "excluded_tagged": 103,
- "excluded_other": 129,
+ "excluded_tagged": 107,
+ "excluded_other": 132,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2134262038943941031",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మెదడు వాపు , పిచ్చి వల్ల వచ్చే సైడ్ ఎఫెక్ట్ \n\nపిచ్చి ఆసుపత్రులు చాలవ్"
+  },
+  {
+   "id": "2134259374155542765",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "అమరావతి లంక భూములు: 69వ సీఆర్డీఏ భేటీలో ఇప్పటికే సమీకరించిన భూములకు రిటర్నబుల్ ప్లాట్లు, మిగిలిన భూముల సేకరణపై సమీక్ష.\n\nఎన్‌జీటీ నిబంధనలకు లోబడి పరిష్కరించాలని సీఎం ఆదేశించినట్లు మ"
+  },
+  {
+   "id": "2134251122562875560",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "Advance Happy Birthday People's Leader @ysjagan \n\n#YSJaganBdayMonth #YSJagan"
+  },
+  {
+   "id": "2134248934889468378",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "జాతస్య హి ధ్రువో మృత్యుః ధ్రువం జన్మ మృతస్య చ \n\nతస్మాదపరిహార్యేఽర్థే న త్వం శోచితుమర్హసి."
+  },
+  {
+   "id": "2134165478067097983",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "abntelugutv"
+   ],
+   "text": "తామే అద్దాలు పగలగొట్టుకున్న వేలా విషం లో \n\nప్రజల రియాక్షన్ ఇలా ఉంది 🤣😂🤣🤣\n\nఎరా పనికిమాలిన టీవీ భూతు కిట్టు @abntelugutv"
+  },
+  {
+   "id": "2134162200117883205",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "BRSparty"
+   ],
+   "text": "దగ్గరుండి దాడి చేయించుకున్న రాధా కృష్ణా !! \n\nచక్కగా @BRSparty పై నెట్టే ప్రయత్నం చేస్తున్నారు \n\nమీ ఆస్తి తగాదాలు మీ ఇంట్లో చూసుకోండి !!!"
+  },
+  {
+   "id": "2134158793877709277",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "RagadaTweets"
+   ],
+   "text": "ఏబీఎన్ ఆంధ్రజ్యోతి పై రాళ్లు విసిరిన \n\nరాధాకృష్ణ  అల్లుడికి మామ కు మధ్య జరిగిన ఆస్తి తగాదాలే కారణం అంటున్న జనాలు !! \n\nమా రూపోర్టర్ @RagadaTweets తో ముఖా ముకి \n\n అసలు రాధ కృష్ణ ఎందు"
+  },
+  {
+   "id": "2134123291585446132",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "సోమశిల సాగునీటి కోసం నిరాహార దీక్షకు దిగిన కాకాణి గోవర్ధన్ రెడ్డి, కాకాణి పూజిత, రైతులను నెల్లూరులో పోలీసులు అరెస్ట్ చేశారు. రైతులను సంప్రదించకుండానే IAB భేటీ పెట్టారని వైసీపీ ఆరోప"
+  },
+  {
+   "id": "2134122982054285315",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పోరాటంలో పట్టుదల  ప్రతికూల పరిస్థితుల్లోనూ చెక్కుచెదరని నిబ్బరం పాలనలో తనదైన ముద్ర.. సంక్షేమంలో ప్రత్యేక గుర్తింపు  ప్రజలతో పెనవేసుకున్న విడదీయలేని అనుబంధం \n వెరసి వైఎస్ జగన్ రాజకీ"
+  },
   {
    "id": "2133583483121340672",
    "included": true,
