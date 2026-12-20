@@ -3819,14 +3819,39 @@
  },
  "https://pbs.twimg.com/media/HaAd66vWsAAH_ce.jpg": {
   "url": "https://pbs.twimg.com/media/HaAd66vWsAAH_ce.jpg",
-  "ok": false,
-  "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:365c/24l; ocr-stats:10,778,15,004,10,032",
+  "metrics": {
+   "width": 1024,
+   "height": 1536,
+   "good_chars": 365,
+   "good_lines": 24,
+   "telugu_chars": 39,
+   "digits": 41,
+   "long_telugu_words": 2,
+   "avg_confidence": 57.0
+  },
+  "preview": "~ నా a A Visionary Leader 1 f Who Puts People First 1 | And Builds A eS గ py ‘or A Better Tomorrow. ప్రజలే బలం ప్రజలేభిివుత్తు క్‌ గా @ Wishing STRENGTH, GOOD HEALTH & CONTINUED SERVICE TO THE PEOPLE 140౮-1500 GOVERNMENT | 38.057 MEDICAL CO"
  },
  "https://pbs.twimg.com/media/HaAPbaBWUAApPCA.jpg": {
   "url": "https://pbs.twimg.com/media/HaAPbaBWUAApPCA.jpg",
-  "ok": false,
+  "ok": true,
   "categories": [],
-  "reason": "ocr-error:TesseractNotFoundError"
+  "reason": "photo",
+  "metrics": {
+   "width": 1280,
+   "height": 1600,
+   "good_chars": 20,
+   "good_lines": 7,
+   "telugu_chars": 1,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 58.5
+  },
+  "preview": "ass ( oF / గ | u a Jagananna"
  }
 }

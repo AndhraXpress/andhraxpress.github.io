@@ -1,13 +1,13 @@
 {
  "posts_in_data": 545,
- "included": 295,
+ "included": 296,
  "by_category": {
   "video": 191,
-  "clipping": 76,
-  "data": 109
+  "clipping": 77,
+  "data": 110
  },
  "excluded_tagged": 112,
- "excluded_other": 138,
+ "excluded_other": 137,
  "excluded_failed_image_only": 0,
  "posts": [
   {
@@ -22,9 +22,12 @@
   },
   {
    "id": "2134739125685326229",
-   "included": false,
-   "categories": [],
-   "reason": "not-video-clipping-or-data",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:365c/24l; ocr-stats:10,778,15,004,10,032",
    "mentions": [],
    "text": "ఒక అడుగుతో మొదలైన ప్రస్థానం\nకోట్లాది హృదయాల్లో నిలిచిన అభిమానం\nఅడ్డంకులెన్ని ఎదురైనా చెక్కుచెదరని సంకల్పం\nప్రజలే బలంగా కొనసాగాలి మీ ప్రస్థానం!\n\nజన్మదిన శుభాకాంక్షలు జగనన్న! ❤️\n\n#HB"
   },
