@@ -3816,5 +3816,17 @@
    "avg_confidence": 47.3
   },
   "preview": "HAPPY BIRT . NY, > | | YS JAGAN MOHAN REDDY GARU THE ARCHITECT OF FIGHTING SPIRIT"
+ },
+ "https://pbs.twimg.com/media/HaAd66vWsAAH_ce.jpg": {
+  "url": "https://pbs.twimg.com/media/HaAd66vWsAAH_ce.jpg",
+  "ok": false,
+  "categories": [],
+  "reason": "ocr-error:TesseractNotFoundError"
+ },
+ "https://pbs.twimg.com/media/HaAPbaBWUAApPCA.jpg": {
+  "url": "https://pbs.twimg.com/media/HaAPbaBWUAApPCA.jpg",
+  "ok": false,
+  "categories": [],
+  "reason": "ocr-error:TesseractNotFoundError"
  }
 }
