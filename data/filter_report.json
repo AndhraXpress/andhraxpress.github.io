@@ -1,15 +1,99 @@
 {
- "posts_in_data": 526,
- "included": 287,
+ "posts_in_data": 535,
+ "included": 290,
  "by_category": {
-  "video": 183,
+  "video": 186,
   "clipping": 76,
   "data": 109
  },
- "excluded_tagged": 107,
- "excluded_other": 132,
+ "excluded_tagged": 109,
+ "excluded_other": 136,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2134540166668636515",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "#YSJaganForQualityEducation\n\nEvery government school transformed under @ysjagan stands as proof of his commitment to education.\n\nEvery dream given wings through Mana Badi Nadu-Nedu"
+  },
+  {
+   "id": "2134480757808562468",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "రైతుల కష్టాలపై వచ్చే 15–20 రోజులు రైతు సంఘాలతో కలిసి రాష్ట్రవ్యాప్త పోరాటాలు, పేదలకు జగన్ హయాంలో ఇచ్చిన ఇళ్ల స్థలాలను వెనక్కి తీసుకునే జీవోలపై న్యాయపోరాటం చేస్తామని వైఎస్సార్సీపీ న"
+  },
+  {
+   "id": "2134480654473531534",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "భీమవరం సమీపంలో బీఆర్ఎస్ నేత చిర్రా రవీందర్ యాదవ్ ఆధ్వర్యంలో గడ్డితో 100 అడుగుల భారీ వైఎస్ జగన్ చిత్రం రూపకల్పన.. కేసీఆర్, కేటీఆర్ చిత్రాలు కూడా ప్రత్యేక ఆకర్షణగా నిలిచాయి.\n\n“తెలంగా"
+  },
+  {
+   "id": "2134479517796143232",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "గడ్డితో 100 అడుగుల వైఎస్ జగన్ భారీ చిత్రం.. భీమవరంలో వినూత్న జన్మదిన వేడుకలు!\n\nగ్రాస్ ఆర్ట్‌లో జగన్, కేసీఆర్, కేటీఆర్ చిత్రాలు.. “OUR FIGHTERS – KCR &amp; YS JAGAN” నినాదం ప్రత్యేక"
+  },
+  {
+   "id": "2134478582382485728",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రంగంపేటలో 35 ఏళ్ల చరిత్ర కలిగిన ఆంజనేయ స్వామి విగ్రహం కూల్చివేత!\n\nకాకినాడ పోర్టు నుంచి రాజమండ్రి వెళ్లే ADB రహదారిపై, రంగంపేటలో సుమారు 35 ఏళ్లుగా భక్తుల పూజలందుకుంటున్న ఆంజనేయ స్వా"
+  },
+  {
+   "id": "2134353001204547685",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "బెంగాల్ మైన్ ప్రమాదంలో ప్రాణాలు కోల్పోయిన వారికి హృదయపూర్వక నివాళులు. 🙏\n\nమృతుల కుటుంబాలకు ఈ తీరని కష్టకాలంలో భగవంతుడు మనోధైర్యాన్ని ప్రసాదించాలని, వారికి అండగా నిలవాలని ప్రార్థిస్త"
+  },
+  {
+   "id": "2134343692315947135",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Set a reminder for my upcoming Space!"
+  },
+  {
+   "id": "2134308640173560133",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan",
+    "YSRCParty",
+    "YSRCPAmerica"
+   ],
+   "text": "🌍 Exclusively for all @ysjagan Garu’s admirers, @YSRCParty leaders, cadres and supporters across the globe!\n\nఈసారి మైక్ మీదే… మీ అభిమానాన్ని, మీ అనుభవాలను, జగనన్నతో మీకున్న అనుబంధా"
+  },
+  {
+   "id": "2134306256764514514",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Apologies for the inconvenience!\n\nDue to a technical glitch, our scheduled Space crashed. Please join us using the new link below👇🏻👇🏻\n\n#YSRCPAmerica space Link"
+  },
   {
    "id": "2134262038943941031",
    "included": true,
