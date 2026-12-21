@@ -3853,5 +3853,42 @@
    "avg_confidence": 58.5
   },
   "preview": "ass ( oF / గ | u a Jagananna"
+ },
+ "https://pbs.twimg.com/media/HaD0-7RX0AA9gmI.jpg": {
+  "url": "https://pbs.twimg.com/media/HaD0-7RX0AA9gmI.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "masthead:ఆంధ్రజ్యోతి; ocr-stats:రూ.3500",
+  "metrics": {
+   "width": 1073,
+   "height": 1171,
+   "good_chars": 1937,
+   "good_lines": 33,
+   "telugu_chars": 1772,
+   "digits": 24,
+   "long_telugu_words": 188,
+   "avg_confidence": 72.9
+  },
+  "preview": "౧ ఆంధ్రజ్యోతి | ఆంధ్రజ్యోతి హెందూపురం౦ | అ పెనుకొండ @ మదకశిర అ సెద్దమంతూరు నుంచి నిత్యం వందలాది ate క FREE సోమందేపల్లికి తరలిస్తున్న అక్రమార్కులు ca © (ట్రాక్టర్‌ ఇసుక ధర రూ.3500 అ అనుమతులున్నాయో... లేదో ? Ta jm కొరవడిన అధికారుల నిఘా ఇ సోమం"
+ },
+ "https://pbs.twimg.com/media/HaDBVLPWIAEAVdx.jpg": {
+  "url": "https://pbs.twimg.com/media/HaDBVLPWIAEAVdx.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1861,
+   "height": 2048,
+   "good_chars": 1,
+   "good_lines": 1,
+   "telugu_chars": 0,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 26.4
+  },
+  "preview": "|"
  }
 }

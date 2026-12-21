@@ -1,15 +1,161 @@
 {
- "posts_in_data": 545,
- "included": 296,
+ "posts_in_data": 560,
+ "included": 306,
  "by_category": {
-  "video": 191,
-  "clipping": 77,
-  "data": 110
+  "video": 200,
+  "clipping": 78,
+  "data": 112
  },
- "excluded_tagged": 112,
- "excluded_other": 137,
+ "excluded_tagged": 114,
+ "excluded_other": 140,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2134982231806337295",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పవన్ కళ్యాణ్ ప్రాతినిధ్యం వహిస్తున్న పిఠాపురంలో దత్త స్వాముల నిరసన!\n\nపిఠాపురంలోని ప్రముఖ పాదగయ పుణ్యక్షేత్రంలో దత్త స్వాములు నిరసనకు దిగారు.\n\nప్రతి ఏటా సంప్రదాయంగా నిర్వహించే దత్త "
+  },
+  {
+   "id": "2134981366140018964",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "https://x.com/i/spaces/1OdNdEKBLzONnn"
+  },
+  {
+   "id": "2134975589190652274",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి; ocr-stats:రూ.3500",
+   "mentions": [],
+   "text": "ఉచిత ఇసుక అంతా బోగస్ అంటున్న కర పత్రం\n\n#ApSandMafia"
+  },
+  {
+   "id": "2134951617145295276",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "💕💕  https://twitter.com/ysjagan/status/2134947406139826274"
+  },
+  {
+   "id": "2134951311934365709",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "❤️  https://twitter.com/ysjagan/status/2134950100833374308"
+  },
+  {
+   "id": "2134937055608369357",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "UKkutami"
+   ],
+   "text": "అందుకే ఏపీ గురించి తెలుసుకోవాలి\n\nగోదావరి లో అంటే గోదావరి జిలాల్లో కాదు\n\nఅక్కాయో 🤣🤣🤣 నది లో !!\n\nపోస్ట్ వెస్ట్ అయ్��ింది @UKkutami 😂 https://twitter.com/rekha_9999/status/21348970906"
+  },
+  {
+   "id": "2134934731431334084",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "The Real Hindhu 🚩❤️\n\n#YSJaganMark"
+  },
+  {
+   "id": "2134923268159160644",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఒక తరం చూసిన పోరాటం\nమరొక తరం చూసిన నాయకత్వం\nకోట్లాది మంది పంచుకున్న అభిమానం\nఇదే ఈ నాయకుడి ప్రయాణం\n#HBDYSJagan #YSJaganBirthday2026"
+  },
+  {
+   "id": "2134919700802871653",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Happy birthday Man of the Masse's\n\n#HBDYSJagan"
+  },
+  {
+   "id": "2134918796984922215",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Thanks Dear Vijay sir ❤️  https://twitter.com/TVKVijayHQ/status/2134916250312778183"
+  },
+  {
+   "id": "2134904095513207125",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Jagananna Jamming  A gift to Jagananna on his birthday 🎂\n#HBDYSJagan"
+  },
+  {
+   "id": "2134898175332724800",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:22.26 కోట్ల,రూ.22.26",
+   "mentions": [],
+   "text": "మంత్రి ఆనం ఇలాకాలో వాహనదారులకు చుక్కలు చూపిస్తున్న రహదారులు\n\nఆత్మకూరు నియోజకవర్గంలోని\nనల్లపురెడ్డి పల్లి, కనుపూరు గ్రామాలకు రోడ్డు కోసం రూ.22.26 కోట్ల నిధులు మంజూరు.. అయినా ప్రారంభ"
+  },
+  {
+   "id": "2134881306697740435",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నా దేవర తిరిగి అధికారంలోకి రావాలి!\n\nప్రజల సొమ్ము తిరిగి ప్రజలకే చేరాలి!!\n\nవాలంటీర్లు మళ్లీ ఇంటింటికీ రావాలి!\n\nఆంధ్రప్రదేశ్ అభివృద్ధి మళ్లీ పరుగ��లు పెట్టాలి!\n\n#HBDYSJagan"
+  },
+  {
+   "id": "2134878255605829758",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "According to UDISE government data, during YS Jagan Mohan Reddy’s tenure, 57,000 schools and junior colleges in Andhra Pradesh were renovated and modernised. 🫡\n\nL\n\n@ysjagan 🫂"
+  },
+  {
+   "id": "2134859496593784893",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "పోలవరం టన్నెళ్ల వద్ద రిటైనింగ్ వాల్ నిర్మాణానికి నష్టం జరిగిందన్న వార్తలను డిసెంబర్ 15 వరకు ప్రభుత్వం ఎందుకు వెల్లడించలేదని అంబటి రాంబాబు ప్రశ్నించారు. జనవరి 18న ప్రాజెక్టు పరిశీలన"
+  },
   {
    "id": "2134740225163235634",
    "included": false,
