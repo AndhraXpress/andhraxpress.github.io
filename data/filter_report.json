@@ -1,15 +1,127 @@
 {
- "posts_in_data": 560,
- "included": 306,
+ "posts_in_data": 571,
+ "included": 315,
  "by_category": {
-  "video": 200,
+  "video": 208,
   "clipping": 78,
-  "data": 112
+  "data": 115
  },
- "excluded_tagged": 114,
+ "excluded_tagged": 116,
  "excluded_other": 140,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2135334354003865832",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "క్రెడిట్ కొట్టేసి వెంటనే దొరికిపోతాడు"
+  },
+  {
+   "id": "2135331114864496643",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ncbn"
+   ],
+   "text": "🚨 #SaveTemplesFromTDP\n\nపాణ్యంలో వినాయకుడి విగ్రహం రాత్రికి రాత్రే మాయం!\n\nనంద్యాల జిల్లా పాణ్యంలోని ఎస్‌ఆర్‌బీసీ ప్రధాన కాలువ వద్ద ఉన్న శ్రీ అగస్తీశ్వరాలయంలోని వినాయకుడి విగ్రహాన్ని"
+  },
+  {
+   "id": "2135327919115477450",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:250 కోట్ల,330 కోట్లు",
+   "mentions": [],
+   "text": "250 కోట్లతో అద్భుతమైన భవనం కడితే వృధా\n\n330 కోట్లు యోగ మ్యాటీలతో దోపిడీ చేస్తే అద్భుతం\n\n- పచ్చ బ్యాచ్ లాజిక్ ను లాగిపెట్టి కొట్టిన జగనన్న  https://twitter.com/sbsusa007/status/21351"
+  },
+  {
+   "id": "2135327226975387679",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "జయనగరంలో మెగా పీటీఎంకు ఆదరణ కరువు!\n\nకొత్తపేట స్వామి వివేకానంద స్కూల్‌లో విద్యార్థుల గైర్హాజరుపై ఎమ్మెల్యే అదితి గజపతి ఆగ్రహం.\n\n450 మంది విద్యార్థులు హాజరవుతారని పిలిచి.. తీరా తక్కు"
+  },
+  {
+   "id": "2135324308947792326",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:3 కోట్ల",
+   "mentions": [],
+   "text": "కసింకోట 3 కోట్ల బ్రిడ్జ్ నిధులు ఏమయ్యాయి?\n\nటీడీపీ ప్రభుత్వం రాష్ట్రాన్ని విధ్వంసం చేస్తుంది!"
+  },
+  {
+   "id": "2135322654529708449",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "One place, two different approaches!\n\n  JAGAN 👇                              KUTAMI  👇🏻"
+  },
+  {
+   "id": "2135321881917972980",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "యాంది రయ్య ప్లేట్ లో అన్నం ఎక్కడ ??"
+  },
+  {
+   "id": "2135028663489802323",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "VangaveetiOffl"
+   ],
+   "text": "జన్మ దిన శుభకాంక్షలు తెలిపిన వంగవీటి రంగా గారి తనయుడు @VangaveetiOffl ధన్యవాదాలు.. https://twitter.com/vangaveetioffl/status/2135004775179858323"
+  },
+  {
+   "id": "2135025481653121035",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:7 కోట్ల,రూ.7",
+   "mentions": [],
+   "text": "బ్రేకింగ్ న్యూస్\n\nజనసేన రూ.7 కోట్ల ఉద్యోగాల స్కామ్‌ కేసులో కీలక పరిణామం\n\nకోర్టులో సీబీసీఐడీకి ఎదురుదెబ్బ\n\nధరణి కృష్ణ తరఫు న్యాయవాది నాగూర్‌ బాబుతో పాటు మరో ఇద్దరికి బెయిల్‌ మంజూరు "
+  },
+  {
+   "id": "2135025424673775793",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రాయచోటిలో మాజీ సీఎం వైఎస్ జగన్ పుట్టినరోజు వేడుకలను అడ్డుకోన్న పోలీసులు\n\nరాయచోటిలోని పాత మునిసిపల్ కార్యాలయం సమీపంలో కొత్తపల్లి యువత, జగన్ ఆభిమానులు పుట్టినరోజు సంబరాలు నిర్వహించేం"
+  },
+  {
+   "id": "2135024778582909259",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మాపై దాడి చేస్తే ప్రతిదాడి తప్పదు.\n\nరాష్ట్రంలో శాంతిభద్రతలు అదుపుతప్పితే\nబాధ్యత మాది కాదు.\n\nA sweet Warning 🔥"
+  },
   {
    "id": "2134982231806337295",
    "included": true,
