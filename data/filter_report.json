@@ -1,15 +1,150 @@
 {
- "posts_in_data": 571,
- "included": 315,
+ "posts_in_data": 585,
+ "included": 323,
  "by_category": {
-  "video": 208,
-  "clipping": 78,
-  "data": 115
+  "video": 214,
+  "clipping": 80,
+  "data": 118
  },
- "excluded_tagged": 116,
- "excluded_other": 140,
+ "excluded_tagged": 118,
+ "excluded_other": 144,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2135717106935382358",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఆంధ్ర ప్రదేశ్ లో పెచ్చు మీరుతున్న కుల వివక్ష"
+  },
+  {
+   "id": "2135715999986950375",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చెమట చుక్కలనే వానజల్లుగా కురిపించి\nకష్టపు మట్టిలోనే కనకపు పైరును పండించి\nఆకలి మంటలనే పచ్చని చిరునవ్వుగా మార్చే\nకనిపించని ఆ దైవానికి ఆ నాగలికి వందనం\n#NationalFarmersDay"
+  },
+  {
+   "id": "2135709216128090144",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Set a reminder for my upcoming Space!\n\nwhy CRDA - Capital region is changing ?\n\nLet’s discuss with facts"
+  },
+  {
+   "id": "2135701177987711354",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "చెప్పు 🩴 తో కొడతారు"
+  },
+  {
+   "id": "2135701065815462040",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1455c/17l; table-digits:29; image:dense-text:371c/17l; ocr-stats:9,754,6,306; text-stats:271%,2,366,5,984,8,786,14,770",
+   "mentions": [],
+   "text": "🚨 ​ఏపీ నుచి పారిపోతున్న MSME లు\n47 వేల మంది ఉద్యోగులకు ఎసరు 🚨\n\n​➤ 2023-24 :2,366\n➤ 2024-25 :5,984\n➤ 2025-26 :8,786\n\n​రెండు సంవత్సరాల్లోనే 14,770 MSMEలు రద్దయ్యాయి.\n\nవార్షిక డి-రిజి"
+  },
+  {
+   "id": "2135695013304811677",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "2029 AP CM - YS JAGAN 💥🔥\nAP CAPITAL - MAVIGUN 🔥🥵❤️‍🔥\n\nAgenda Fixed by Our Leader @ysjagan ✊"
+  },
+  {
+   "id": "2135690453093658900",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1.50 కోట్లు,2 లక్షల,142 కోట్ల,రూ.5,రూ.1.50,రూ.30",
+   "mentions": [],
+   "text": "పాస్టర్లకు రూ.5 వేల గౌరవ వేతనం\n\nజెరూసలేం యాత్ర పథకానికి రూ.1.50 కోట్లు కేటాయింపు.\n\nపాస్టర్ల మ్యారేజ్ లైసెన్స్ కాలపరిమితి పదేళ్లకు పెంపు.\n\nజిల్లా స్థాయి క్రిస్మస్ కార్యక్రమాల బడ్జెట"
+  },
+  {
+   "id": "2135687596655423849",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఎర్ర జెండాల బ్యాచ్ ఏం చేస్తారో 😂"
+  },
+  {
+   "id": "2135686623362773078",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఎరుపు జెండాలు ఎత్తుకొచ్చారు ఎక్కడ ఇప్పుడు ??"
+  },
+  {
+   "id": "2135592624463421630",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:230c/15l; ocr-stats:12%; image:dense-text:466c/23l",
+   "mentions": [],
+   "text": "Oh my God 🤣 A YSRCP supporter beat a Stanford student"
+  },
+  {
+   "id": "2135573167838245163",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "eswarspeaks"
+   ],
+   "text": "Happy birthday Lemon Rice king @eswarspeaks"
+  },
+  {
+   "id": "2135570218961227975",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ధరణి కృష్ణ లాయర్ కేసును CBI కి ఇవ్వమని రిట్ పిటిషన్ వేశారు అని ఆయన్ని కీసర టోల్ గేట్ దెగ్గర అరెస్ట్ చేశారు అని సమాచారం వచ్చింది\n\nఈ విషయాని కవరేజ్ చేసిందనకు మీడియాను కూడా అరెస్ట్ చే"
+  },
+  {
+   "id": "2135563756721545260",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఎమ్మిగనూరులో సీఎం చంద్రబాబు కాన్వాయ్‌ను అడ్డుకుని ఏఐవైఎఫ్ కార్యకర్తలు నిరసించారు. నిరుద్యోగ భృతి, ఆర్డీఎస్ కుడి కాలువ పనులు, టెక్స్‌టైల్ పార్క్ పూర్తి చేయాలని కోరారు. వారిని పోలీసు"
+  },
+  {
+   "id": "2135382922555171236",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "మెటా సంస్థకు కేంద్రం సమన్లు! 🚨\n\nఇన్‌స్టాగ్రామ్, ఫేస్‌బుక్‌ వేదికలపై పోస్టుల తొలగింపు, బ్లాకింగ్‌ వ్యవహారాన్ని కేంద్ర ఐటీ శాఖ (MeitY) తీవ్రంగా పరిగణించింది.\n\nఈ వ్యవహారంపై వివరణ ఇవ్వ"
+  },
   {
    "id": "2135334354003865832",
    "included": true,

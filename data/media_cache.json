@@ -3890,5 +3890,84 @@
    "avg_confidence": 26.4
   },
   "preview": "|"
+ },
+ "https://pbs.twimg.com/media/HaOIzGRXkAAZvor.jpg": {
+  "url": "https://pbs.twimg.com/media/HaOIzGRXkAAZvor.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:1455c/17l; table-digits:29",
+  "metrics": {
+   "width": 1230,
+   "height": 1600,
+   "good_chars": 1455,
+   "good_lines": 17,
+   "telugu_chars": 0,
+   "digits": 29,
+   "long_telugu_words": 0,
+   "avg_confidence": 94.4
+  },
+  "preview": "GOVERNMENT OF INDIA MINISTRY OF MICRO, SMALL AND MEDIUM ENTERPRISES RAJYA SABHA UNSTARRED QUESTION NO. 121 TO BE ANSWERED ON 21.12.2026 MSME CLOSURES AND DE-REGISTRATIONS 121. SHRIMOHAMMED NADIMUL HAQUE: Will the Minister of MICRO, SMALL AN"
+ },
+ "https://pbs.twimg.com/media/HaOIzGIWsAAryc0.jpg": {
+  "url": "https://pbs.twimg.com/media/HaOIzGIWsAAryc0.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:371c/17l; ocr-stats:9,754,6,306",
+  "metrics": {
+   "width": 1228,
+   "height": 1600,
+   "good_chars": 371,
+   "good_lines": 17,
+   "telugu_chars": 4,
+   "digits": 103,
+   "long_telugu_words": 0,
+   "avg_confidence": 61.8
+  },
+  "preview": "Annexure Annexure referred to in reply to part (a) of Rajya Sabha Unstarred Question No. 121 for answer on 21.12.2026. Details of State wise Number of D-Registered MSMEs Under Udyam Registration Portal State 2023-24 | 2024-25 | 2025-26 | An"
+ },
+ "https://pbs.twimg.com/media/HaMmLI2WAAEb0LB.jpg": {
+  "url": "https://pbs.twimg.com/media/HaMmLI2WAAEb0LB.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:230c/15l; ocr-stats:12%",
+  "metrics": {
+   "width": 922,
+   "height": 2048,
+   "good_chars": 230,
+   "good_lines": 15,
+   "telugu_chars": 2,
+   "digits": 11,
+   "long_telugu_words": 0,
+   "avg_confidence": 75.6
+  },
+  "preview": "44 N@QS fer > న. i YSRCP wins! You defeated a TDP supporter X @naralokesh View ౫ YSRCP 517 — 394 TDP Match questions + CG REMATCH x smart-supporters.yu... : CS SUVO : @sunomace | made a Indian version of this website where you get matched w"
+ },
+ "https://pbs.twimg.com/media/HaMmLI2WkAALVTs.jpg": {
+  "url": "https://pbs.twimg.com/media/HaMmLI2WkAALVTs.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:466c/23l",
+  "metrics": {
+   "width": 922,
+   "height": 2048,
+   "good_chars": 466,
+   "good_lines": 23,
+   "telugu_chars": 36,
+   "digits": 18,
+   "long_telugu_words": 3,
+   "avg_confidence": 73.7
+  },
+  "preview": "9:01 » =< et స _ నో ఇ Bip య. © [ 4 S00 యూనిట్లు ఉచిత నియామకాలు పూర్తి / ( Lokesh Nara @ @naralokesh National Working President, Telugu Desam Party | MLA, Mangalagiri | Minister in Andhra Pradesh Cabinet | Stanford MBA |#TDPTwitter gs © Amar"
  }
 }
