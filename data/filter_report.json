@@ -1,15 +1,150 @@
 {
- "posts_in_data": 585,
- "included": 323,
+ "posts_in_data": 599,
+ "included": 332,
  "by_category": {
-  "video": 214,
-  "clipping": 80,
-  "data": 118
+  "video": 222,
+  "clipping": 81,
+  "data": 119
  },
- "excluded_tagged": 118,
- "excluded_other": 144,
+ "excluded_tagged": 120,
+ "excluded_other": 147,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2135978437130993920",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "గత ప్రభుత్వ హయాంలో వైకుంఠ ద్వార దర్శనాల వ్యవధిని 10 రోజులకు పెంచారు .\n\nమళ్లీ మీ ప్రభుత్వం అధికారంలోకి వచ్చాక, ప్రతి పెద్ద దేవాలయంలో ఏకాదశి వంటి ప్రత్యేక పర్వదినాల్లో VIP దర్శనాలను "
+  },
+  {
+   "id": "2135975870137254361",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#YSJaganForFarmers\nపులివెందుల నియోజకవర్గం, వేముల మండలం, గొండిపల్లిలో దెబ్బతిన్న శనగ పంటలను పరిశీలించి, రైతులతో నేరుగా మాట్లాడిన మాజీ ముఖ్యమంత్రి వైయస్ జగన్ గారు.\nపంట సాగుకు పెట్టిన"
+  },
+  {
+   "id": "2135970881663095080",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "YS Jagan brought this company to Andhra Pradesh! But now Credit Chor Babu &amp; Co. have arrived to take credit for someone else’s hard work. 😂\n\nPappu for a reason! 🤡\n\n#ATCTyres #Y"
+  },
+  {
+   "id": "2135968568013389971",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "TweetSumedha"
+   ],
+   "text": "ECI’s internal documents of 2024 Andhra Pradesh elections show that votes were rigged in two constituencies.\n\n@TweetSumedha explains our new investigation."
+  },
+  {
+   "id": "2135961825585869004",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "👇"
+  },
+  {
+   "id": "2135960634160226678",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "NLakshmiParvati"
+   ],
+   "text": "నందమూరి తారక రామారావు గారి సతీమణి, శ్రీమతి లక్ష్మీ పార్వతి నందమూరి గారు కేంద్ర మంత్రి, లోక్ జనశక్తి పార్టీ (రామ్ విలాస్) జాతీయ అధ్యక్షుడు శ్రీ చిరాగ్ పాశ్వాన్ గారిని మర్యాదపూర్వకంగ"
+  },
+  {
+   "id": "2135959659458544027",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తూర్పుగోదావరి జిల్లా రంగంపేటలో పొలిటికల్ హీట్..\n\nఛలో రంగంపేటకు వైసీపీ పిలుపు..\n\nఆంజనేయస్వామి విగ్రహం తొలగింపుపై ప్రభుత్వ తీరుపై ఆగ్రహం..\n\nఆంజనేయస్వామి విగ్రహం పునఃప్రతిష్ఠకు వైసీపీ"
+  },
+  {
+   "id": "2135943008856207383",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఆంజనేయుడి గుండెలు చీల్చుతున్న కూటమి సర్కార్..!\n\nసనాతన డిప్యూటీ సీఎంగా ఉన్న పరిపాలనలో ఈ దుస్థితి"
+  },
+  {
+   "id": "2135935901314236460",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చంద్రబాబు గత, ప్రస్తుత పాలనల్లో దేవాలయాల అపచారాలు, విగ్రహాల ధ్వంసం, భక్తుల మృతికి సంబంధించిన ఘటనలను ఆధారాలతో సహా ప్రజల ముందుంచిన మాజీ మంత్రి వెల్లంపల్లి శ్రీనివాస్ గారు.\n\n#SaveTemp"
+  },
+  {
+   "id": "2135934214813966495",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "A masked Hindu who hides intolerance behind religion is far more dangerous than a true secularist who respects every faith.\n#YSJagan"
+  },
+  {
+   "id": "2135893018234306914",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:437c/14l; ocr-stats:రూ.3,399,రూ.2,167,3,399,2,167",
+   "mentions": [],
+   "text": "భారీగా పడిపోయిన ఉల్లి ధరలు.. రైతుల ఆవేదన"
+  },
+  {
+   "id": "2135780830782107981",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "దీన్ని వ్యాపారమే దమ్ము నీలో లేనప్పుడు\n\nమిగతా వాటి గురించి మాట్లాడే అర్హత లేదు 😂"
+  },
+  {
+   "id": "2135778889888915799",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైకుంఠ ఏకాదశి పర్వదినాన VIP లకి పెద్ద పీట\n\nసామాన్య భక్తులపై కనికరం చూపని\n\nదొంగ హిందువు ప్రభుత్వం 🤮\n\n#TDPAntiHindhu"
+  },
+  {
+   "id": "2135769630371426323",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ముసుగు దొంగ హిందువు చంద్రబాబు 🤡"
+  },
   {
    "id": "2135717106935382358",
    "included": true,
