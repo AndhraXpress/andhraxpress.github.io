@@ -1,15 +1,51 @@
 {
- "posts_in_data": 610,
- "included": 338,
+ "posts_in_data": 614,
+ "included": 340,
  "by_category": {
-  "video": 227,
+  "video": 229,
   "clipping": 81,
   "data": 120
  },
  "excluded_tagged": 122,
- "excluded_other": 150,
+ "excluded_other": 152,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2136312290668400758",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "#TDPAntiHindhu\n\nHey Ram - Save Andhra 🙏\n\nమొన్న ఆంజనేయపురం.. నిన్న రంగంపేటలో భారీ ఆంజనేయస్వామి విగ్రహం ధ్వంసం.. నేడు తిరుపతి భవానీ నగర్‌లో చారిత్రక ఆలయం కూల్చివేత!\nనిత్యం భక్తుల పూజ"
+  },
+  {
+   "id": "2136308301566472525",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏపీ రోడ్ల దుస్తితి చూడండి!\n\nమైనింగ్ మాఫియా వల్ల ఊర్లలో ప్రజల\n\n ఇబ్బందులు చూడండి !!\n\n#ApMirrorRoads #ApMiningMafia"
+  },
+  {
+   "id": "2136299414431924638",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "క్రైస్తవ సోదర సోదరీమణులకు క్రిస్మస్ శుభాకాంక్షలు.."
+  },
+  {
+   "id": "2136259377141076310",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పక్కనోడిని క్రిస్టియన్ అనే స్టేజ్ నుంచి\n\nచూసావా నేను క్రిస్టియన్ అంటే నేను క్రిస్టియన్\n\nనేనే సేమి క్రిస్మస్ అనే స్టేజ్ కి తెచ్చారు అంటే\n\nwell done ✅ YSRCP  https://twitter.com/thir"
+  },
   {
    "id": "2136249789536764264",
    "included": true,
