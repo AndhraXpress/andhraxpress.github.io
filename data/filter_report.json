@@ -1,15 +1,119 @@
 {
- "posts_in_data": 599,
- "included": 332,
+ "posts_in_data": 610,
+ "included": 338,
  "by_category": {
-  "video": 222,
+  "video": 227,
   "clipping": 81,
-  "data": 119
+  "data": 120
  },
- "excluded_tagged": 120,
- "excluded_other": 147,
+ "excluded_tagged": 122,
+ "excluded_other": 150,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2136249789536764264",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నిన్ననే కొత్త గా మతం పుచ్చుకున్న\n\nకల్తీ చౌదరి చంద్రబాబు 😂\n\n2 రైస్ బ్యాగ్ లు తీసుకున్న పంతం నానాజీ\n\nరైస్ బ్యాగ్ కోసం వెళ్ళిన బీజేపీ మాధవ్ 😂"
+  },
+  {
+   "id": "2136174977820827976",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "GurorangriPadme"
+   ],
+   "text": "2015లో ACME Jaisalmerతో చేసుకున్న సోలార్\n PPAలో యూనిట్ ధర ₹5.63తో ప్రారంభించి, ఏటా 3% చొప్పున 10 ఏళ్ల పాటు పెంచేలా ఒప్పందం చేసుకున్నారు. దీంతో యూనిట్ ధర ₹7.13కు చేరి, 2040 వరకు అదే"
+  },
+  {
+   "id": "2136173425135665505",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:26 కోట్ల,రూ.2,000,రూ.26",
+   "mentions": [],
+   "text": "🚨 రిజిస్ట్రేషన్ సేవా కేంద్రాల ప్రైవేటీకరణపై లోక్‌సభలో వైసీపీ వాయిదా తీర్మానం\n\n➤ ఏపీలో 26 రిజిస్ట్రేషన్ సేవా కేంద్రాలను ప్రైవేట్ ఏజెన్సీలకు అప్పగించే ప్రతిపాదనపై ఎంపీ మద్దిల గురుమూర"
+  },
+  {
+   "id": "2136172919256420512",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "AP Registration Centres Outsourcing: YSRCP Raises Data Privacy Concerns, Seeks Centre's Intervention https://southspeaks.com/news/ap-registration-centres-outsourcing-ysrcp-raises-d"
+  },
+  {
+   "id": "2136106047807045733",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "https://x.com/i/spaces/1lgRnJlbpzRoXW"
+  },
+  {
+   "id": "2136100945708662959",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "🚨 #YSRCPForTemples\n\nఆంజనేయ స్వామి విగ్రహాన్ని చంద్రబాబు ప్రభుత్వం కూల్చివేసిన తీరుపై డాక్టర్ బీఆర్ అంబేద్కర్ కోనసీమ జిల్లాలో వైయఆర్‌సీపీ శ్రేణులు భారీ నిరసన\n\nరంగంపేటలో భక్తుల మనోభా"
+  },
+  {
+   "id": "2136090703344099422",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "IQ 0001 ,\n\nడిగ్రీ చదువుకున్నోడికి ఆటో ఇవ్వండి 🤣🤣  https://twitter.com/goodsainik/status/2135980956532064756"
+  },
+  {
+   "id": "2136089879259849159",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రాయలసీమ ప్రాంతం ఇప్పుడు కరువుకి కారణం ఈ చంద్రబాబు గారే… జగన్ గారు\n\nImpressive knowledge of irrigation projects ❤️"
+  },
+  {
+   "id": "2136088848908050439",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మోదీ చెప్పిన మాట 🤣\n\nపోలవరం ATM అని 😂  https://twitter.com/greatandhranews/status/2136060835114147921"
+  },
+  {
+   "id": "2136088163311587407",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "katchannaidu"
+   ],
+   "text": "శరీరం పంది లా పెరిగింది బుర్ర మాత్రం పెరగలేదు!!\n\nకూర్చోవడం చేత గాక పందిలా దొర్లుతున్న\n\n@katchannaidu నాయుడు  https://twitter.com/katchannaidu/status/2136000665029919182"
+  },
+  {
+   "id": "2136083666929619178",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🤣 వీడికి కర్రీ పాయింట్ లో కలెక్షన్ లేదు అనైకుంటా ఎరా పేడ ఎత్తే ప్రతిహింస\ndna తేడా రా మీకు  !!\n\nపౌడర్ డబ్బా గాడు కార్తీక మాసం సెట్ వేసి చంద్రబాబు భజన చేస్తే కమ్మగా ఉందా పిడకలు కొట్ట"
+  },
   {
    "id": "2135978437130993920",
    "included": true,
