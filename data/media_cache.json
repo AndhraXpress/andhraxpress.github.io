@@ -4227,5 +4227,39 @@
    "avg_confidence": 62.1
   },
   "preview": "CMe May your home ring with || love and laughter ] SP pte,"
+ },
+ "https://pbs.twimg.com/media/HaZqfteWUAAffsG.jpg": {
+  "url": "https://pbs.twimg.com/media/HaZqfteWUAAffsG.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 823,
+   "good_chars": 28,
+   "good_lines": 4,
+   "telugu_chars": 19,
+   "digits": 2,
+   "long_telugu_words": 2,
+   "avg_confidence": 45.3
+  },
+  "preview": "< = ay == 7 ౫వ = | వద్ద గేట్లు మూసివేత"
+ },
+ "https://pbs.twimg.com/media/HaZi6nTWMAIdm5P.jpg": {
+  "url": "https://pbs.twimg.com/media/HaZi6nTWMAIdm5P.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 728,
+   "good_chars": 16,
+   "good_lines": 5,
+   "telugu_chars": 11,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 46.3
+  },
+  "preview": "BS ey చై ఇ భో కటా న్న |"
  }
 }
