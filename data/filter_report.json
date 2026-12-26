@@ -1,15 +1,218 @@
 {
- "posts_in_data": 627,
- "included": 348,
+ "posts_in_data": 648,
+ "included": 362,
  "by_category": {
-  "video": 237,
-  "clipping": 81,
-  "data": 120
+  "video": 247,
+  "clipping": 83,
+  "data": 123
  },
- "excluded_tagged": 123,
- "excluded_other": 156,
+ "excluded_tagged": 126,
+ "excluded_other": 160,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2136774438221742377",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "రామ బాణం తగిలే సరికి విల విల లాడుతున్న\n\nపచ్చ తమ్ముళ్ళు 😂! https://twitter.com/hopekolli_babu/status/2136773607623979084"
+  },
+  {
+   "id": "2136762588209844607",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "BugganaRaja"
+   ],
+   "text": "దోమలపై దండయాత్ర 2.0\n\n@BugganaRaja 🤣\n\nఈ పిచ్చిని తగ్గించేవాడే లేడా 😭"
+  },
+  {
+   "id": "2136744210833293736",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తిరుమల VIP దర్శనాలు వల్ల ప్రజలు ఇబ్బందులు పడుతుంటే వీళ్ళేమో ఇలా ఫోటోలు అప్లోడ్ చేసుకుంటున్నారు 🥲 https://twitter.com/devineniuma/status/2136710823305507267"
+  },
+  {
+   "id": "2136738045818736945",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏం దరిద్రపు పలానా రా బాబు  🤮\n\nTTD చరిత్రలో ఎన్నడు చూడలేదు 🤯😡👎🏻\n\nసామాన్య భక్తుల దర్శన కష్టాలు మరియు భక్తులను రోడ్లపై పడుకోబెట్టిన చరిత్ర\n\nకూటమి ప్రభుత్వం సొంతం 😡👎🏻\n\nసిస్టం మొత్తాన్న"
+  },
+  {
+   "id": "2136717172294537580",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:411c/25l; table-digits:28",
+   "mentions": [],
+   "text": "టీడీపీ సభ్యత్వం తీసుకుంటేనే ఉపాధి హామీ పని\n\nఉపాధి హామీ కూలీలైనా, మైస్త్రీలైనా టీడీపీ సభ్యత్వం తీసుకుంటేనే పని కల్పిస్తామని హుకుం\n\nఅద్దంకి నియోజకవర్గం సంతమాగులూరు మండలం సజ్జాపురంలో "
+  },
+  {
+   "id": "2136714090479313267",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఫస్ట్ ఏంటంటే.. వీళ్లకు అసలు ఆసక్తే లేదు 💯 అప్పుడే వాళ్ల తీరు చూస్తే అర్థమైంది.\n\nఏదో ఉన్నాం అంటే ఉన్నాం, చేస్తున్నాం అంటే చేస్తున్నాం అన్నట్టుగా ఉంది వీళ్ల వ్యవహారం.\n\nఎప్పుడూ లేని వ"
+  },
+  {
+   "id": "2136710724466405773",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:₹300",
+   "mentions": [],
+   "text": "What a ridiculous attempt to shift accountability!\n\nA common devotee purchasing an officially issued ₹300 darshan ticket or paying for extra laddus is NOT the same as politicians, "
+  },
+  {
+   "id": "2136696809523405100",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తిరుమల పోవాలని రోడ్డు మీద పోతున్న బస్సులను ఆపి ప్రయాణం కొరకు నిలబడి నిలిపివేశారు యాత్రికులు"
+  },
+  {
+   "id": "2136695866635477491",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "#TDPAntiHindhu\nVip దర్శనాలు వల్ల 48 గంటలకు చేరిన\nతిరుమల దర్శనం సమయం!"
+  },
+  {
+   "id": "2136692742646546891",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:939c/14l",
+   "mentions": [],
+   "text": "ట్విట్టర్ స్పేస్ విత్ తలారి రంగయ్య గారు\n\nలింక్ 👇\n\nhttps://x.com/i/spaces/1WXlpgzEMMKvNM"
+  },
+  {
+   "id": "2136687785893319120",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తాడిత పీడిత బాధిత వర్గాల తరపున గర్జించిన గొంతు వంగవీటి మోహన రంగా గారికి శ్రద్ధాంజలి"
+  },
+  {
+   "id": "2136677155429916751",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "#TDPAntiHindhu\n\n🥶 చలిలోనే రాత్రంతా తిరుమలలో భక్తుల నిద్ర!\n\nకొండపై చలి తీవ్రంగా ఉన్నా భక్తులకు కనీస సౌకర్యం లేదు 🥲\n#Tirumala #TTD"
+  },
+  {
+   "id": "2136675514173517938",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "గేట్లు మూసేస్తే గవర్ననర్ ఎలా వెళ్లాడు\n\nvip ల మీద ప్రేమ సామాన్య ప్రజల పై ఎందుకు లేదు?  https://twitter.com/ians_india/status/2136671760972136534"
+  },
+  {
+   "id": "2136671944380477741",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "భక్తులు అంటే అంత చిన్నచూపు ఎందుకు ❓\n\nDistributing ❌ Throwing ✅\n\nWorst Management by TDP Govt !"
+  },
+  {
+   "id": "2136664844032196959",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "TTD టికెట్ల బుకింగ్‌లో థర్డ్‌పార్టీ ఎక్స్‌టెన్షన్లు ఉపయోగిస్తున్నారని తెలిసిన వాళ్లు ఎలాగోలా బుక్ చేసుకుంటారు. మరి వాటి గురించి తెలియని సామాన్య భక్తుల పరిస్థితి ఏంటి? వాళ్లకు ఎలా త"
+  },
+  {
+   "id": "2136663853844824276",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "iTDP_Official"
+   ],
+   "text": "మీ పాలన వల్ల ఇలా జరిగింది ఇది వాస్తవమే\n\n కదా !! ఎందుకు అంత ఇబ్బంది పెట్టారు?\n\nప్రజలను ఇలా ఇబ్బంది పెడుతూ ప్రస్నిస్తే\n\nకొరడా తీయండి అంటున్న @iTDP_Official\n\nఉద్యోగి 🥲 !  https://twit"
+  },
+  {
+   "id": "2136662494932255021",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తిరుపతిలో భారీ అగ్ని ప్రమాదం\n\nతిరుచానూరు పోలీస్ స్టేషన్ పరిధిలో జనతా ఈవెంట్స్ గోడౌన్ లో పెద్ద ఎత్తున మంటలు\n\nఈవెంట్స్ కు సంబంధించిన ఫర్నిచర్ అగ్నికి ఆహుతి\n\nవిద్యుత్ షార్ట్ సర్క్యూట్"
+  },
+  {
+   "id": "2136661431873380526",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "mprangaiah"
+   ],
+   "text": "🎙️ YSRCP AMERICA 🇺🇸 | GLOBAL X SPACE\n🎤 ప్రత్యేక అతిథి: అనంతపురం మాజీ ఎంపీ డా. తలారి రంగయ్య గారు @mprangaiah\n📅 శనివారం | డిసెంబర్ 26, 2026\n⏰ 8:30 PM IST | 7 PM GST | 3 PM GMT | 10 A"
+  },
+  {
+   "id": "2136655510078165019",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:288.80 కోట్ల,రూ.288.80",
+   "mentions": [],
+   "text": "మత్స్యకారుల కోసం రూ.288.80 కోట్ల ప్రభుత్వ నిధులతో నిర్మించిన జువ్వలదిన్నె హార్బర్‌ను ప్రైవేటీకరణ పేరుతో సన్నిహితులకు అప్పగిస్తున్నారని వైఎస్ జగన్ ఆరోపించారు. ప్రజల ఆస్తుల ప్రైవేటీక"
+  },
+  {
+   "id": "2136596942046003632",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "లక్ష మంది జనాలను సరిగా మెయింటెన్ చేతకాని దద్దమ్మ ప్రభుత్వం!\n\nహిందువులను స్వామి వారి నుంచి దూరం చెయ్యడానికే ఇలా చేస్తున్నారు !!\n\n#SaveTTDFromNDA #SaveTTDFromTDP"
+  },
+  {
+   "id": "2136593189427638538",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఎలా ఉండే తిరుమలను ఎలా చేశారు రా 🤮..\n\nVIP దర్శనాలకు ప్రాధాన్యత వల్ల ఈ పరిస్థితి 🙏"
+  },
   {
    "id": "2136521936096370755",
    "included": true,

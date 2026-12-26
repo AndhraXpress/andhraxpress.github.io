@@ -4261,5 +4261,78 @@
    "avg_confidence": 46.3
   },
   "preview": "BS ey చై ఇ భో కటా న్న |"
+ },
+ "https://pbs.twimg.com/media/Hack8dQWQAEKYXE.jpg": {
+  "url": "https://pbs.twimg.com/media/Hack8dQWQAEKYXE.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:411c/25l; table-digits:28",
+  "metrics": {
+   "width": 540,
+   "height": 1170,
+   "good_chars": 411,
+   "good_lines": 25,
+   "telugu_chars": 278,
+   "digits": 28,
+   "long_telugu_words": 31,
+   "avg_confidence": 73.2
+  },
+  "preview": "14:02 al [౧౧ ఉపాధి హామీ సజ్జ్ఞపురం A € == 2online Ck 5 pages * 120 kB PDF 06:49 Tuesday g Deva Sjp — ch narasimharao .pdf ఓ 6 pages - 130 kB * PDF 02:38 Today g Deva Sjp సజ్జాపురం గ్రామం ఉపాధి హామీ గ్రూప్‌ కూలీలకు అందరికీ క్రిస్మస్‌ శుభాకాం"
+ },
+ "https://pbs.twimg.com/media/HacSbFiWQAAwDOx.jpg": {
+  "url": "https://pbs.twimg.com/media/HacSbFiWQAAwDOx.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1600,
+   "height": 1200,
+   "good_chars": 13,
+   "good_lines": 3,
+   "telugu_chars": 0,
+   "digits": 0,
+   "long_telugu_words": 0,
+   "avg_confidence": 41.2
+  },
+  "preview": "€ | Wy i i | APS ROT"
+ },
+ "https://pbs.twimg.com/media/HacOubLXkAAlMcI.jpg": {
+  "url": "https://pbs.twimg.com/media/HacOubLXkAAlMcI.jpg",
+  "ok": true,
+  "categories": [
+   "clipping"
+  ],
+  "reason": "dense-text:939c/14l",
+  "metrics": {
+   "width": 1042,
+   "height": 520,
+   "good_chars": 939,
+   "good_lines": 14,
+   "telugu_chars": 867,
+   "digits": 15,
+   "long_telugu_words": 92,
+   "avg_confidence": 86.4
+  },
+  "preview": "A pe, 5 26 Dec 2026 - Page 13 స శ ఇ FED తమ సందేహాలను, ప్రశ్నలను నేరుగా అడగాలని నిర్వాహకులు తలారి రంగయ్యతో నేడు ప్రత్యేక ట్విట్టర్‌ స్పేస్‌. పిలుపునిచ్చారు. ప్రజా క కళ్యాణదుర్గం టౌన్‌ మేజర్‌ న్యూస్‌ : మాజీ ఎంపీ డ్నా తలారి రంగయ్యతో ఉపయోగపడుతు"
+ },
+ "https://pbs.twimg.com/media/Hab_Dj9WQAADRbe.jpg": {
+  "url": "https://pbs.twimg.com/media/Hab_Dj9WQAADRbe.jpg",
+  "ok": true,
+  "categories": [],
+  "reason": "photo",
+  "metrics": {
+   "width": 1320,
+   "height": 823,
+   "good_chars": 28,
+   "good_lines": 4,
+   "telugu_chars": 19,
+   "digits": 2,
+   "long_telugu_words": 2,
+   "avg_confidence": 45.3
+  },
+  "preview": "< = ay == 7 ౫వ = | వద్ద గేట్లు మూసివేత"
  }
 }
