@@ -1,15 +1,76 @@
 {
- "posts_in_data": 664,
- "included": 369,
+ "posts_in_data": 670,
+ "included": 372,
  "by_category": {
-  "video": 251,
-  "clipping": 84,
-  "data": 127
+  "video": 252,
+  "clipping": 86,
+  "data": 129
  },
- "excluded_tagged": 130,
- "excluded_other": 165,
+ "excluded_tagged": 132,
+ "excluded_other": 166,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2137331226901885361",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:255c/10l",
+   "mentions": [],
+   "text": "లీకేజీ VS లెగసీ\n\nఇదే నీకు జగన్ కు తేడా !!"
+  },
+  {
+   "id": "2137326405981757843",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1600 కోట్ల,230 కోట్ల",
+   "mentions": [],
+   "text": "చంద్రబాబు 1600 కోట్ల భవనాలు నీళ్ళు కారితే\n\nజగన్ 230 కోట్ల WhiteHouse Rushikonda\n\n Andhra Pradesh కు తలమానికం అయ్యింది\n\n#YSJaganMark #AndhraPradesh"
+  },
+  {
+   "id": "2137308240589263075",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:329c/18l; ocr-stats:5 కోట్ల,రూ6,980; image:short-telugu-clip:230te; ocr-stats:10 లక్షల; text-stats:500 కోట్లు,700 కోట్లు",
+   "mentions": [],
+   "text": "ఒకసారి 500 కోట్లు అంటావ్\nఇంకోసారి 700 కోట్లు అంటావ్\nముందు ఒక క్లారిటీ తెచ్చుకుని సావు\nఇంత ఏలి ముద్ర 🤣 ఏంటి బ్రో నువ్వు .  https://twitter.com/sbsusa007/status/2137288021376421956"
+  },
+  {
+   "id": "2137293837076963815",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "YSRTheLegend",
+    "LegendYSRGaru"
+   ],
+   "text": "రాజశేఖర్ రెడ్డి గారి తో ఎప్పటికీ చంద్రబాబు పోలికకు కూడా రాడు 🔥\n\n#YSRLivesOn\n@YSRTheLegend @LegendYSRGaru"
+  },
+  {
+   "id": "2137287785065353566",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ncbn"
+   ],
+   "text": "challange @ncbn\n\nఅమరావతి లో ఒక్క బిల్డింగ్ దీన్ని తలదన్నేలా\n\nకట్టి చూపించు 2.5 ఏళ్లలో !\n\nరుషికొండలో జగన్ హయాంలో నిర్మించిన భవనాలపై  ప్రశంసలు!\n\nకొండచరియలు విరిగిపడకుండా జపాన్ సాంకేత"
+  },
+  {
+   "id": "2137283935088357617",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ఒక ఊరిలో తీవ్రమైన కరువు వచ్చింది. వర్షాలు లేక ప్రజలు అల్లాడిపోయారు. చివరకు వర్షం కోసం యాగం చేయాలని ఊరి ప్రజలంతా నిర్ణయించుకున్నారు. యాగానికి కావాల్సిన ఏర్పాట్లన్నీ చేసి అందరూ అక్కడ"
+  },
   {
    "id": "2137278335868617067",
    "included": true,
