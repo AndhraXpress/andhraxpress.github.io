@@ -1,15 +1,52 @@
 {
- "posts_in_data": 648,
- "included": 362,
+ "posts_in_data": 652,
+ "included": 364,
  "by_category": {
-  "video": 247,
-  "clipping": 83,
-  "data": 123
+  "video": 248,
+  "clipping": 84,
+  "data": 124
  },
  "excluded_tagged": 126,
- "excluded_other": 160,
+ "excluded_other": 162,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2137045217987457426",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అలిపిరి మెట్ల మార్గం మూసివేత.\n\nశనివారం రాత్రి 7 గంటల నుంచి అలిపిరి మెట్ల మార్గాన్ని మూసివేసిన TTD"
+  },
+  {
+   "id": "2137028650968940642",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2580c/17l; table-digits:49",
+   "mentions": [],
+   "text": "'పోలవరం' నాణ్యత లోపాలతో\nభవిష్యత్ తరాలకు తీవ్ర నష్టం\n\nప్రాజెక్ట్ లో డయాఫ్రమ్ వాల్ అత్యంత కీలకం\n\nప్లాస్టిక్ కాంక్రీట్ మిశ్రమం టీ-5కి బదులు టీ-16 ఎందుకు వాడుతున్నారు\n\nకేంద్ర జలసంఘం ఆమ"
+  },
+  {
+   "id": "2136846158462914737",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🎙️ డా. తలారి రంగయ్య గారితో ప్రత్యేక ముఖాముఖి – ఇప్పుడే వీక్షించండి!\n\n▶️ లైవ్ చూడండి:\n\nhttps://www.youtube.com/live/VOtiWr517gk?is=5yk5_AUDXGJAU4Ne https://twitter.com/AndhraXpress/"
+  },
+  {
+   "id": "2136843043303051431",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "🔴 Live Now 👇\n\n🎙️ అనంతపురం మాజీ ఎంపీ, వైఎస్సార్‌సీపీ నాయకులు, మాజీ Group-I అధికారి డా. తలారి రంగయ్య గారితో ప్రత్యేక ముఖాముఖి!\n\n🔥 రాయలసీమ గళం – రైతు నుంచి ప్రజాతీర్పు వరకు!\n\nరైతాంగ స"
+  },
   {
    "id": "2136774438221742377",
    "included": false,

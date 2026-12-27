@@ -4334,5 +4334,25 @@
    "avg_confidence": 45.3
   },
   "preview": "< = ay == 7 ౫వ = | వద్ద గేట్లు మూసివేత"
+ },
+ "https://pbs.twimg.com/media/HahAO0MXIAAbowm.jpg": {
+  "url": "https://pbs.twimg.com/media/HahAO0MXIAAbowm.jpg",
+  "ok": true,
+  "categories": [
+   "clipping",
+   "data"
+  ],
+  "reason": "dense-text:2580c/17l; table-digits:49",
+  "metrics": {
+   "width": 1135,
+   "height": 1058,
+   "good_chars": 2580,
+   "good_lines": 17,
+   "telugu_chars": 2383,
+   "digits": 49,
+   "long_telugu_words": 262,
+   "avg_confidence": 82.9
+  },
+  "preview": "6 9 నాణ్యత లోపాలతో తరాలకు తీవ్ర నష్టం © వాల్‌ దివంగత మహానేత వైఎస్సార్‌ తీసుకొచ్చారు. 15.5 మీటర్ల నుంచి నిర్మిస్తుండడంతో కాఫర్‌ అత్యంత కీలకం ముందుగా కాఫర్‌ డ్యామ్‌, తర్వాత స్పిల్‌ వే. అనం _ డ్యామ్‌ల మధ్య లీకేజీ నీరు కిందకు వెళ్లలేని కీట్‌ తర"
  }
 }
