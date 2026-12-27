@@ -1,15 +1,148 @@
 {
- "posts_in_data": 652,
- "included": 364,
+ "posts_in_data": 664,
+ "included": 369,
  "by_category": {
-  "video": 248,
+  "video": 251,
   "clipping": 84,
-  "data": 124
+  "data": 127
  },
- "excluded_tagged": 126,
- "excluded_other": 162,
+ "excluded_tagged": 130,
+ "excluded_other": 165,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2137278335868617067",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "జగన్ అద్భుతమైన అభివృద్ధి చేశాడు 🔥\n\nవిశాఖ ప్రజలకు జగన్ చేసిన అభివృద్ధి కళ్ళకు కట్టినట్లు చూపిస్తున్నారు ❤️ ."
+  },
+  {
+   "id": "2137277647885652465",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "ysjagan"
+   ],
+   "text": "విశాఖ రుషికొండలో రూ.300 కోట్లతో #whiteHouse తో పాటు\n\nతిరుమల తిరుపతి దేవస్థానం శ్రీ వేంకటేశ్వర స్వామి ఆలయాన్ని నిర్మించిన తీరు చూడండి!\n\nనిర్మాణంలో భక్తి… ప్రతి వివరంలో వైభవం! 🙏💙\n\nTh"
+  },
+  {
+   "id": "2137276890138431596",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:300 కోట్ల,1,600 కోట్ల,రూ.300,రూ.1,600",
+   "mentions": [],
+   "text": "#WhiteHouse of #AndhraPradesh\n\nజగన్ రూ.300 కోట్లతో మానవహారం నిర్మిస్తే\nచంద్రబాబు రూ.1,600 కోట్లతో నీళ్లు కారే సెక్రటేరియట్, అసెంబ్లీ నిర్మించారు!\n\n#Vizag #YSJaganMark"
+  },
+  {
+   "id": "2137275422656111050",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "image:ocr-stats:%5,000",
+   "mentions": [],
+   "text": "only reason 👇👇👇  https://twitter.com/teluguchitraalu/status/2137210614884057145"
+  },
+  {
+   "id": "2137273534392963473",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:రూ.40,రూ.20",
+   "mentions": [],
+   "text": "నెల క్రితం కిలో రూ.40… ఇప్పుడు రూ.20!\n\nఏపీలో టమాటా ధర సగానికి పడిపోయింది. పెట్టుబడి కూడా రావడం లేదని, మధ్యవర్తులను వదిలి రైతు బజార్లో స్వయంగా అమ్ముకుంటున్నామని రైతుల ఆవేదన\n\nప్రభుత్"
+  },
+  {
+   "id": "2137253953805168926",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "hopekolli_babu",
+    "CockroachGaruX",
+    "rbommar",
+    "secular_liberal",
+    "a_r_b_tweets",
+    "Sesha4Janasena",
+    "ncbn",
+    "ysjagan",
+    "MaViGun2029",
+    "YSRCParty",
+    "datapelter",
+    "venkatNTR_YSR"
+   ],
+   "text": "My 2026 on X:\n\n🥇 @hopekolli_babu\n🥈 @CockroachGaruX @rbommar\n🥉 @secular_liberal @a_r_b_tweets @Sesha4Janasena\n✨ @ncbn @ysjagan @MaViGun2029 @YSRCParty @datapelter @venkatNTR_YSR\n\nMa"
+  },
+  {
+   "id": "2137244433833689245",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "దోమల బెడదతో బెంబేలెత్తుతున్న స్థానికులు పాలకుల నిర్లక్ష్యంపై ఆవేదన వ్యక్తం చేస్తున్నారు\nవిజయవాడ గమేళా బజార్ వాసులు!\n\n#Vijayawada #AndhraPradesh #AutoNagar"
+  },
+  {
+   "id": "2137231029039661427",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Telugu360",
+    "kkuchibhatla",
+    "datapelter",
+    "leo_0I8",
+    "sat_gollapudi"
+   ],
+   "text": "వంకాయ కూర ఇంత\nబెండకాయ కూర అంత\nఅని అన్ని కర్రీ పాయింట్లో  నిర్ణయించింది ఎవరు ?\n@Telugu360\n\nఇలాంటి లూటీ సంస్కృతి ప్రవేశ పెట్టింది ఎవరు !?\n\nకరిపాయింట్ ముసుగు లో ప్రజలను  భయపెట్టి దోచు"
+  },
+  {
+   "id": "2137229446650237086",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "గిరిజన బాలింతకు ఇదేనా అంబులెన్స్ సేవ?\n\nప్రసవమైన మరుసటి రోజే పసిబిడ్డతో ఘాట్ రోడ్డుపై 2 కి.మీ. నడిచిన రాజులమ్మ (అల్లూరి జిల్లా, అనంతగిరి)\n\nసీఎం నివేదిక కోరారు; కుటుంబమే డిశ్చార్జ్ అ"
+  },
+  {
+   "id": "2137194973481042361",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "https://x.com/i/spaces/1OdLRRqWnrEkmK"
+  },
+  {
+   "id": "2137194277885149363",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "YSRCPAmerica",
+    "IamJaganJMR",
+    "rbommar",
+    "YSRCPAmerica"
+   ],
+   "text": "ThankYou @YSRCPAmerica\n🔥 106+ SPACES.\n121 GUESTS.\n250,000+ TUNE-INS.\n500+ ACCOUNTS.\nONE PURPOSE!\n@IamJaganJMR @rbommar\nఒక ఆలోచనగా మొదలైంది…\nఒక వేదికగా ఎదిగింది…\nవేల గొంతుకలకు బలమైం"
+  },
+  {
+   "id": "2137191960775442930",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "తిరుమల దర్శనం చేసుకుని, ఇంటికి గంట దూరంలో ఘోరం…\n\nబెంగళూరు–మైసూరు హైవేపై డివైడర్‌ను ఢీకొన్న ఇన్నోవా, 10 మంది మృతి. మృతులు మైసూరు వాసులు\n\nనిద్రమత్తు, అతివేగమే కారణమని పోలీసుల అనుమానం"
+  },
   {
    "id": "2137045217987457426",
    "included": true,
