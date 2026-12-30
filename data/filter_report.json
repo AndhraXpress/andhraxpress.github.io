@@ -1,15 +1,1247 @@
 {
- "posts_in_data": 670,
- "included": 372,
+ "posts_in_data": 794,
+ "included": 468,
  "by_category": {
-  "video": 252,
-  "clipping": 86,
-  "data": 129
+  "video": 317,
+  "clipping": 110,
+  "data": 156
  },
- "excluded_tagged": 132,
- "excluded_other": 166,
+ "excluded_tagged": 144,
+ "excluded_other": 182,
  "excluded_failed_image_only": 0,
  "posts": [
+  {
+   "id": "2138243505210184077",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖపట్నం రిషికొండ భవనాల దృశ్యాలు సోషల్ మీడియాలో వైరల్ అవుతున్నాయి. ఈ భవనాలు విశాఖ ప్రజలకు ఒక వరమని, నిజాం కాలం నాటి ఫలక్‌నుమా ప్యాలెస్‌తో పోల్చదగినవని కొందరు నెటిజన్లు పోస్టులు చ"
+  },
+  {
+   "id": "2138240262501724504",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "టీడీపీ ఎమ్మెల్యే దగ్గుపాటి ప్రసాద్‌కు ఎదురుదెబ్బ\n\nతన సతీమణి శ్రీలక్ష్మి పేరుతో డీవీ ఇన్ ఫ్రా, డీవీ ప్రాజెక్ట్స్ సంస్థలు ఏర్పాటు చేసిన టీడీపీ ఎమ్మెల్యే దగ్గుపాటి ప్రసాద్.\n\n#AndhraPr"
+  },
+  {
+   "id": "2138240215936573865",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైఎస్ జగన్‌ని కలిసిన ఏపీ రెడ్డి సంఘాల సమాఖ్య ప్రతినిధులు\n\nకొత్త సంవత్సర డైరీ, క్యాలెండర్లను ఆవిష్కరించిన మాజీ సీఎం జగన్. రాష్ట్రవ్యాప్తంగా వివిధ ప్రాంతాల్లో ఉన్న రెడ్డి సంఘాల సమాచా"
+  },
+  {
+   "id": "2138236855707652572",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "TimesNow",
+    "FactCheckAPGov"
+   ],
+   "text": "#TheRealFact\nఅప్పట్లో 100 కోట్లు ఖర్చు పెట్టినట్టు నేషనల్ మీడియా @TimesNow కథనం\n\n@FactCheckAPGov అని పెట్టి అబద్ధాలు చెప్తావేంటి???\n\n#ApRealFact #AndhraPradesh  https://twitter.com"
+  },
+  {
+   "id": "2138225444679762113",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మాకు హాస్టల్లో కడుపునిండా భోజనం పెట్టట్లేదు\n\nవిజయనగరం జిల్లా బొబ్బిలి మండలం కారాడ మహాత్మా జ్యోతిరావు పూలే గురుకుల విద్యార్థుల ఆవేదన. భోజనం అడిగితే మీ బాబుగారి సొమ్ము ఇక్కడ లేదురా.."
+  },
+  {
+   "id": "2138194807902122079",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రుషికొండ భవనాలపై కూటమి నేతలు తప్పుడు ప్రచారం చేశారుపై అమర్ నాథ్ అన్నారు\n\nఈ విషయంపై అమర్ నాథ్ అన్నారు. రుషికొండ భవనాలను చూసేందుకు APTDC ద్వారా టిక్కెట్లు ఇస్తున్నారు. కూటమి ప్రభుత్వ"
+  },
+  {
+   "id": "2138194591937368320",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ప్రెస్‌మీట్‌లో ఫ్రస్ట్రేషన్‌తో ఊగిపోయిన మెడిక‌వ‌ర్ ఆస్ప‌త్రి నిర్వాహ‌కుడు\n\nరేవంత్ తో మాకు దగ్గరి సంబంధాలు ఉన్నాయి, చుట్టరికం కూడా ఉంది. దమ్ముంటే ఈడీ, సీబీఐ మా మీద విచారణ చేయండి అంట"
+  },
+  {
+   "id": "2138194567673348574",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "సీఎం రేవంత్ రెడ్డి మాకు బంధువు\n\n– మెడికవర్ ఆసుపత్రి నిర్వాహకుడు అన్నం శరత్ రెడ్డి.\n\n#Telangana"
+  },
+  {
+   "id": "2138165006193885301",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అనంతపురం అర్బన్ TDP MLA దగ్గుపాటికి ఎదురుదెబ్బ\n\nభార్య శ్రీలక్ష్మి పేరుతో సంస్థలు ఏర్పాటు చేసిన దగ్గుపాటి ప్రసాద్. అనంతపురం అర్బన్ లో కాంట్రాక్ట్లు చేస్తున్న MLA దగ్గుపాటి. MLAగా కా"
+  },
+  {
+   "id": "2138164965945291039",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "బ్రేకింగ్ న్యూస్పై విమర్శలు\n\nచిత్తూరులో మహిళా సంఘాల భారీ ర్యాలీ. మహిళలపై టీడీపీ ఎమ్మెల్యే గురజాల జగన్మోహన్ రావు అనుచిత వ్యాఖ్యలపై ఆగ్రహం. మహిళా సాధికార అంటే ఇదేనా చంద్రబాబు అంటూ ప్"
+  },
+  {
+   "id": "2138164922894930264",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "టీడీపీ ఎమ్మెల్యే క్షమాపణలు చెప్పాల్సిందే..\n\nచిత్తూరులో మహిళా సంఘాల భారీ ర్యాలీ. వైసీపీ ఆధ్వర్యంలో భారీ నిరసన చేపట్టిన మహిళలు. మహిళా సాధికారత అంటే ఇదేనా చంద్రబాబు అంటూ ప్లకార్డులు.\n"
+  },
+  {
+   "id": "2138149783718285676",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "MahaaOfficial"
+   ],
+   "text": "విశాఖ రుషికొండ భ‌వ‌నాల‌పై @MahaaOfficial త‌ప్పుడు ప్రచారం చేసినందుకు నిల‌దీసిన సంద‌ర్శ‌కులు\n\nపూర్తి వివరాలు తెలియాల్సి ఉంది.\n\n#AndhraPradesh #Visakhapatnam"
+  },
+  {
+   "id": "2138149754362380430",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "కెమెక‌ల్ ఫ్యాక్ట‌రీలో భారీ అగ్నిప్ర‌మాదం\n\nవైఎస్ఆర్ జిల్లాలోని ముద్దనూరు మండల కేంద్రం, పులివెందుల రహదారిలో ఫ్యాక్టరీలో ఘ‌ట‌న‌. పెద్ద ఎత్తున ఎగిసి మండుతున్న మంటలు.. ద‌ట్టంగా అలుముకున"
+  },
+  {
+   "id": "2138149721005007164",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "స్కూల్ పిల్ల‌ల‌తో వెళ్తున్న ఆటోను ఢీకొట్టిన లారీ\n\nమహబూబ్ నగర్ సిటీ చించొలి బైపాస్ వ‌ద్ద‌ రోడ్డు ప్రమాదం. లారీ ఢీకొని ఆటో బోల్తా.. ఆటోలో 8 మంది విద్యార్థులు.. ఇద్ద‌రికి తీవ్ర గాయాలు"
+  },
+  {
+   "id": "2138104077460422666",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తిరుపతి SV యూనివర్సిటీలో విద్యార్థుల ధర్నా\n\nఅపరిశుభ్రమైన, నాణ్యతలేని భోజనం పెడుతున్నారని ఆరోపణ. వర్సిటీ వీసీ, రిజిస్ట్రార్, చీఫ్ వార్డెన్లపై విద్యార్థుల ఆగ్రహం. నాణ్యమైన భోజనం పెట్"
+  },
+  {
+   "id": "2138089698593472666",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1.10 శాతం",
+   "mentions": [],
+   "text": "ఏపీలో హత్యలు పెరిగినట్లు పోలీస్ శాఖ వార్షిక నివేదికలో వెల్లడి\n\nఏపీలో ఈ ఏడాది 1.10 శాతం పెరిగిన హత్యలు.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089660714737930",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:3145c/35l; ocr-stats:10 లక్షల,88 శాతం,86 శాతం,రూ.10; text-stats:10 లక్షల,86 శాతం,రూ.10",
+   "mentions": [],
+   "text": "అనుమతుల మాటున ముడుపుల దందా\n\nరాష్ట్రవ్యాప్తంగా రియాల్టిలో లోపించిన పారదర్శకత. ప్లాన్‌కు మించి ఒక్కో అంతస్తు నిర్మించాలంటే రూ.10 లక్షల వరకు వసూళ్లు. నిర్మాణ అనుమతుల ఫీజులు 86 శాతం పె"
+  },
+  {
+   "id": "2138089655689990186",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:సాక్షి",
+   "mentions": [],
+   "text": "తండ్రీకొడుకులు మళ్ళీ మాయం 🤷, ఎక్కడికెళ్లారు\n\nఅర్ధరాత్రి కుటుంబంతో విదేశాలకు వెళ్లిన చంద్రబాబు, నాలుగు రోజుల ముందే వెళ్లిపోయిన లోకేశ్.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089651273375744",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:short-telugu-clip:1866te; ocr-stats:18.01 లక్షల,8.47 లక్షల,25.49 శాతం,4.07 లక్షల; text-stats:27.75 లక్షల,12.42 లక్షల",
+   "mentions": [],
+   "text": "కుదేలైన 'ఖరీఫ్\n\nలోక్ సభలో కేంద్రం స్పష్టీకరణ. రాష్ట్రంలో 27.75 లక్షల టన్నుల పంట ఆవిరి. 412 మండలాల్లో కరువు, 12.42 లక్షల హెక్టార్లలో పంట నష్టం.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089646206619872",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:4088c/42l; ocr-stats:24.5 శాతం,1.1 శాతం; text-stats:24.5 శాతం",
+   "mentions": [],
+   "text": "రెడ్ బుక్ పోలీసింగ్పై విమర్శలు\n\nప్రతిపక్ష శ్రేణులపై అక్రమ కేసులే లక్ష్యం, వేధింపులకే ప్రాధాన్యం. నేరాల నియంత్రణలో రాష్ట్ర ప్రభుత్వం ఘోర వైఫల్యం. ఈ ఏడాది 24.5 శాతం పెరిగిన అల్లర్ల క"
+  },
+  {
+   "id": "2138089641169273094",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:సాక్షి; ocr-stats:11.2 శాతం",
+   "mentions": [],
+   "text": "ఏపీలో హత్యలు, అల్లర్లు పెరిగాయిపై డీజీపీ హరీష్ గుప్తా అన్నారు\n\nఈ విషయంపై డీజీపీ హరీష్ గుప్తా అన్నారు. సైబర్ నేరాలు పెరిగాయి. వార్షిక నేర నివేదిక 2026 విడుదల.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089636308140140",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:1287c/16l",
+   "mentions": [],
+   "text": "ఈ తిండి తినలేం, ఆకలితో అలమటిస్తున్నాం\n\nఎస్వీయూలో మహిళా హాస్టల్ ఎదుట విద్యార్థినుల నిరసన.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089632197689720",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1677c/18l; ocr-stats:2 లక్షలు,రూ.50,రూ.2; text-stats:2 లక్షలు,రూ.50,రూ.2",
+   "mentions": [],
+   "text": "ధర్మవరంలో కాల్ మనీ వ్యాపారుల దౌర్జన్యం\n\nఅప్పు రూ.50 వేలు, వడ్డీ రూ.2 లక్షలు. ఇంకా చెల్లించాలంటూ హోటల్ నిర్వాహకుడి కుటుంబంపై దాడి. భార్య మెడలో బంగారు గొలుసు లాక్కెళ్లిన దుండగులు.\n\n#"
+  },
+  {
+   "id": "2138089627852386567",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:సాక్షి",
+   "mentions": [],
+   "text": "టీడీపీ ఎమ్మెల్యే దగ్గుపాటి డీవీ ఇన్ ఫ్రా పై హైకోర్టులో పిటిషన్\n\nడీవీ ఇన్ఫ్రా దక్కించుకున్న కాంట్రాక్ట్ రికార్డులను భద్రపరచాలని హైకోర్టు ఆదేశం. ఆ సంస్థకు చేసిన చెల్లింపుల రికార్డులన"
+  },
+  {
+   "id": "2138089623490338958",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:masthead:సాక్షి",
+   "mentions": [],
+   "text": "విధ్వంసం జరుగుతున్న కొండల్నీ టికెట్ పెట్టి చూపించండిపై పర్యావరణవేత్త బొలిశెట్టి సత్యనారాయణ…\n\nఈ విషయంపై పర్యావరణవేత్త బొలిశెట్టి సత్యనారాయణ అన్నారు.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2138089619228860503",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:220c/13l",
+   "mentions": [],
+   "text": "మహా అపరాధం\n\nదేవాలయాల కూల్చివేత, విగ్రహాల ధ్వంసంపై స్వామీజీల ఆగ్రహం. జేసీబీతో ఆంజనేయస్వామి విగ్రహాన్ని కూల్చి వేయడం కలచివేసింది. హిందువుల మనోభావాలను తీవ్రంగా దెబ్బ తీసింది.\n\n#Andhra"
+  },
+  {
+   "id": "2138089614980063550",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:2897c/29l; ocr-stats:44.95 లక్షల,రూ.44.95; text-stats:44.95 లక్షల,34 లక్షల,రూ.44.95,రూ.34",
+   "mentions": [],
+   "text": "అనస్థీషియా వర్క్‌ స్టేషన్‌ కొనుగోళ్లలో భారీ గోల్‌మాల్‌\n\nమిడ్‌ రేంజ్‌ పరికరం ఒక్కొక్కటి రూ.44.95 లక్షల చొప్పున కొనుగోలుకు వైద్య శాఖ నిర్ణయం. ఇదే కంపెనీ హైఎండ్‌ పరికరం గతంలో రూ.34 లక"
+  },
+  {
+   "id": "2138089609737159064",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:dense-text:809c/15l",
+   "mentions": [],
+   "text": "బాక్సైట్‌ తవ్వకాలపై మీకెందుకు అంత వ్యామోహంపై విమర్శలు\n\nచంద్రబాబు పై వైఎస్‌ జగన్‌ ఆగ్రహం. కమీషన్ల కోసం ఆదివాసీల జీవితాలను, వారి బిడ్డల భవిష్యత్తును పణంగా పెడతారా. గిరిజనుల జీవితాలను"
+  },
+  {
+   "id": "2138089604968284500",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:876c/26l; text-stats:6.35 లక్షల",
+   "mentions": [],
+   "text": "బువ్వ లేదు, కునుకు కరువు, సంక్షోభ గృహాలు\n\nసంక్షేమ హాస్టళ్లలో విద్యార్థుల హాహాకారాలు. 3,878 వసతి గృహాల్లో 6.35 లక్షల మంది పిల్లల దుర్భర జీవనం. చదువుకోవాల్సిన సమయమంతా కనీస అవసరాలు తీ"
+  },
+  {
+   "id": "2138086491062714599",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి; ocr-stats:2,005.61 కోట్లు,7500 కోట్ల,2000 కోట్లు,20.11 కోట్లు",
+   "mentions": [],
+   "text": "అప్పులు చేయకపోతే కట్టలేరు ఎలివేషన్ ఎందుకు  https://twitter.com/we4public/status/2138036203291279768"
+  },
+  {
+   "id": "2138075691010978191",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ఆంధ్రజ్యోతి; ocr-stats:62 కోట్లు,62 కోట్ల,20 కోట్ల,రూ.62; image:masthead:eenadu; ocr-stats:62 కోట్లు,20 కోట్లు,రూ.62,రూ.20; text-stats:62 కోట్లు,330 కోట్లు",
+   "mentions": [],
+   "text": "మొత్తం చూపించింది 62 కోట్లు\n\nఖర్చు పెట్టింది 330 కోట్లు 🤣  https://twitter.com/balakot67767333/status/2137828275011596508"
+  },
+  {
+   "id": "2138066991487263012",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "image:ocr-stats:11.5 CRORES; text-stats:11.50 కోట్ల,11.56 కోట్ల,₹11.50,₹11.56",
+   "mentions": [],
+   "text": "₹11.50 కోట్లతో జగన్ పరిశోధనా కేంద్రం నిర్మిస్తే\n\n₹11.56 కోట్లను ఎన్టీఆర్ విగ్రహం DPRకే ఖర్చు పెట్టే\n\nమీరు ప్రజాధనం గురించి మాట్లాడుతుంటే నవ్వాలో ఏడవాలో అర్థం కావడం లేదు! 😂"
+  },
+  {
+   "id": "2137980240005656802",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "మీ బ్రతుకు ఎప్పుడో అయిపొయింది అన్ని అబద్దాలు ని రుద్దేస్తాం అవి నమ్మడానికి నీ టీడీపి గొర్రెలు బాగా ఉన్నారు కదా !\n\nవెళ్ళి వాళ్ళకు చెప్పుకోరా !!  https://twitter.com/YOLO_Beliver/sta"
+  },
+  {
+   "id": "2137970700816171292",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:40  కోట్ల",
+   "mentions": [],
+   "text": "అంటే అన్నాం అంటారు కానీ\nవిజయవాడ నడిబొడ్డున ఈ 40  కోట్ల పిప్పర్మెంట్ బిళ్ళ వలన ఎమన్నా రూపాయ్\nఉపయోగముందా?"
+  },
+  {
+   "id": "2137968169729864073",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "YSRCPAmerica"
+   ],
+   "text": "🎙️ BEYOND POLITICS | అమరావతి ROI ఎంత? PPP, P4తో ఏపీకి ఎంత మేలు?\n\nఈసారి @YSRCPAmerica\n\nGlobal X Spaceలో  ప్రొఫెసర్లతో ప్రత్యేక చర్చ!\n\n🔔 మీ రిమైండర్ సెట్ చేసుకోండి! 👇\n\nhttps://x.com/"
+  },
+  {
+   "id": "2137968075378950301",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఖాళీ ప్లేట్లతో రోడ్డు ఎక్కిన ఎస్వీయూ విద్యార్థినులు\n\nతిరుపతి ఎస్వీ యూనివర్సిటీ మహిళా హాస్టల్ ప్రాంగణం–2లో అపరిశుభ్రత, నాణ్యతలేని భోజనంపై విద్యార్థినులు నిరసన. నాసిరకం భోజనం పెట్టడం"
+  },
+  {
+   "id": "2137939148942033400",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏజెన్సీలో బాక్సెట్ తవ్వకాలపై YS జగన్ ఆగ్రహంపై విమర్శలు\n\nఏజెన్సీలో బాక్సెట్ తవ్వకాలను వ్యతిరేకిస్తున్నాం. మీ ప్రభుత్వం ఒక్క అడుగు ముందుకేసినా ఆదివాసీలకు అండగా పోరాటం చేస్తాం. మళ్లీ "
+  },
+  {
+   "id": "2137923033272631327",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "కూటమి ప్రభుత్వం పథకాలు అమలు చెయ్యట్లేదు\n\nపార్లమెంట్ సాక్షిగా చెప్పిన కేంద్రం. పంటలబీమా విషయంలో ఏపీ ప్రభుత్వ బండారం బట్టబయలు చేసిన కేంద్రం. రాష్ట్ర ప్రభుత్వం తన వాటా ప్రీమియం చెల్లి"
+  },
+  {
+   "id": "2137918656252379629",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రుషికొండ భవనాలు ప్రభుత్వ ఆస్తులేనని ఎట్టకేలకు ఒప్పుకున్న ప్రభుత్వం\n\nజగన్ నిర్మించిన అద్భుతమైన పర్యాటక కట్టడాలకు కనీస మెయింటెనెన్స్ కూడా చేయలేదని ఒప్పుకున్న మినిస్టర్ !\n\n#Rushikonda"
+  },
+  {
+   "id": "2137914422656168083",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఆయన కు అవార్డు ఇవ్వడం తప్పు అయితే\n\nటికెట్ ఇచ్చినది PRP అంటే ఇప్పుడు రూపాంతరం చెందిన జనసేన 😭  https://twitter.com/alwayspk143/status/2137802623168528401"
+  },
+  {
+   "id": "2137913258501693506",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "What a Downfall  😭"
+  },
+  {
+   "id": "2137908685959574013",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:1.10 శాతం",
+   "mentions": [],
+   "text": "ఏపీలో పెరిగిన హత్యలు\n\nపోలీస్ శాఖ వార్షిక నివేదికలో వెల్లడి. 1.10 శాతం హత్యలు పెరిగినట్లు వెల్లడించిన డీజీపీ. మద్యం సేవించి, క్షణికావేశంలో జరిగే హత్యలు, రోడ్డు ప్రమాదాలు పెరుగుతున్న"
+  },
+  {
+   "id": "2137896443662787026",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "You keep repeating that nobody is denying his right to freedom of expression, but conveniently ignore the other side of the argument. If Kathi Padma Rao has the constitutional righ"
+  },
+  {
+   "id": "2137894921621184541",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "When someone criticises Kathi Padma Rao, you immediately invoke Article 19 and the constitutional right to freedom of expression. But when others express their disagreement with hi"
+  },
+  {
+   "id": "2137893119848771940",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "భూమన కరుణాకర్ రెడ్డిపై కేసు 🙏\n\nటీటీడీ మాజీ చైర్మన్ భూమన వ్యాఖ్యలు తిరుమల పవిత్రతకు భంగం కలిగించాయని, భక్తుల మనోభావాలను దెబ్బతీశాయని సాధు పరిషత్ ఫిర్యాదు. తిరుపతి ఈస్ట్ పోలీసులు కేస"
+  },
+  {
+   "id": "2137893095651823775",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:15.29 లక్షల",
+   "mentions": [],
+   "text": "రైతులు కరువులో.. సీఎం విదేశాల్లో! ✈️\n\n15.29 లక్షల రైతుల పంట నష్టం పరిహారం ఇంకా ఆదేశాల దశలోనే. ఈలోపే చంద్రబాబు జనవరి 2 వరకు వ్యక్తిగత విదేశీ టూర్. ఏ దేశమో కూడా గోప్యమే 🤔\n\nSource: De"
+  },
+  {
+   "id": "2137892757125681258",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పురిటి నొప్పుల్లోనూ ఆగని డోలి ప్రయాణం\n\nఆస్పత్రిలో చేర్చేందుకు 7 కిలోమీటర్ల డోలీ మోత. అల్లూరి జిల్లా చింతలపాలెంలో రోడ్డులేకపోవడం ఓ గర్భిణికి తీవ్ర వేదన. నిన్న పెండేలా కాసులమ్మ అనే గ"
+  },
+  {
+   "id": "2137892717355237565",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Reporter: మొన్న‌టి వ‌ర‌కు జగన్ ప్యాలెస్‌ అన్నారు క‌దా.. ఇప్పుడు ప్రజలకు చూపించాలన్న హడావుడి…\n\nMinister : అలా కాదు.. జగన్ సొంత భవనంలా కట్టించుకున్నాడు అనేది మేము చెప్పినటువంటి మాట.\n"
+  },
+  {
+   "id": "2137892358364524563",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "The question is whether Kathi Padma Rao's remarks are responsible, factually grounded and respectful of the religious traditions he chooses to discuss\nArticle 19(1)(a) gives him th"
+  },
+  {
+   "id": "2137888152115146795",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Article 19(1)(a) protects freedom of expression, but it is subject to reasonable restrictions under Article 19(2). Article 25 equally protects the right of individuals to practise "
+  },
+  {
+   "id": "2137882467314913565",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "ప్రభుత్వం మీదే కేసు పెట్టీ లోపల వేసే దమ్ము లేనప్పుడు ఈ సొల్లు ఎందుకు ?\n\nఅసలు ఆ విడియో ఎప్పటిదో తెలుసా? https://twitter.com/hopekolli_babu/status/2137882209491079568"
+  },
+  {
+   "id": "2137881123669606691",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "KattiPadmarao"
+   ],
+   "text": "అంబేద్కర్ పేరు చెప్పుకుంటూ వెంకటేశ్వర స్వామిపై అసభ్య వ్యాఖ్యలు _ ఇదేనా భావప్రకటన స్వేచ్ఛ!\n\n@KattiPadmarao"
+  },
+  {
+   "id": "2137877159922598052",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైయస్‌ఆర్ విద్యుత్ ఎంప్లాయీస్‌ యూనియన్ 2027 నూతన సంవత్సర క్యాలెండర్‌, డైరీలను ఆవిష్కరించిన…\n\nపూర్తి వివరాలు తెలియాల్సి ఉంది.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2137877124073877893",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రుషికొండ మొత్తం ఏపీ టూరిజం ఆస్తి\n\n- మంత్రి దుర్గేష్. మొన్నటి వరకు జగన్ ప్యాలెస్ అని ప్రచారం చేసిన కూటమి ప్రభుత్వం.. రుషికొండ నిర్మాణాలు ఏపీ ప్రభుత్వ ఆస్తి అని ఒప్పేసుకుంది.\n\n#Andhr"
+  },
+  {
+   "id": "2137877090049638563",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైయస్‌ఆర్ విద్యుత్ ఎంప్లాయీస్‌ యూనియన్ డైరీ ఆవిష్క‌ర‌ణ‌\n\nవైసీపీ కేంద్ర కార్యాలయంలో వైయస్‌ఆర్ విద్యుత్ ఎంప్లాయీస్‌ యూనియన్ 2027 నూతన సంవత్సర క్యాలెండర్‌, డైరీలను ఆవిష్కరించిన మాజీ స"
+  },
+  {
+   "id": "2137875336792551663",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:1393c/24l; ocr-stats:Rs. 1216000.00,Rs. 130000000.00; image:dense-text:2525c/42l; ocr-stats:Rs. 364684833.00,Rs. 28051667.00; image:dense-text:956c/23l; table-digits:148; text-stats:330 కోట్ల",
+   "mentions": [],
+   "text": "యోగా డే కి  ఖర్చుపెట్టిన 330 కోట్ల కు\n\n టెండర్ డాక్యుమెంట్స్ 👇  https://twitter.com/balakot67767333/status/2137828275011596508"
+  },
+  {
+   "id": "2137875029077459365",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:119te",
+   "mentions": [],
+   "text": "ఋషి కొండ బిల్డింగ్స్ ప్రతి వస్తువుకి రేట్ టాగ్ వేశారు బాగుంది\n\nఇదే మాదిరిగా అమరావతి లో చేస్తే తల ఎక్కడ పెట్టుకుంటార్రా??"
+  },
+  {
+   "id": "2137871884544819236",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రుషికొండ భవనాలపై మంత్రి కందుల దుర్గేష్ వ్యాఖ్యలు\n\nరుషికొండ భవనాలు అద్భుతంగా నిర్మించారని, అయితే నిర్వహణ చేపట్టకపోవడం వల్లే అక్కడక్కడ పెచ్చులు ఊడాయని పర్యాటక శాఖ మంత్రి కందుల దుర్గే"
+  },
+  {
+   "id": "2137867415580987476",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:351c/8l; text-stats:150 కోట్ల",
+   "mentions": [],
+   "text": "పచ్చ కుక్కలకు వాగడం తప్ప సబ్జెక్ట్ ఉండదు\nపందికొక్కుల్లాగా ప్రజల సొమ్ము 150 కోట్లను వాడుకున్నారన్న దానికి సాక్ష్యం ఇది !  https://twitter.com/farzlicioustahe/status/2137806438160601"
+  },
+  {
+   "id": "2137865401774330354",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "అల్లూరి జిల్లాలో గర్భిణికి తప్పని డోలీ ప్రయాణం\n\nఅల్లూరి సీతారామరాజు జిల్లా చింతలపాలెం గ్రామానికి రోడ్డు మార్గం లేకపోవడంతో పురిటినొప్పులతో బాధపడుతున్న పెండేల కాసులమ్మ అనే గర్భిణిని "
+  },
+  {
+   "id": "2137847226638504295",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఆహారం కోసం వెళ్లి ప్లాస్టిక్ డబ్బాలో తల ఇరుక్కుపోయిన శునకం\n\nమూడు రోజులుగా తప్పని నరకయాతన. చుక్క నీరు, మెతుకు లేక ప్రాణాలతో కొట్టుమిట్టాడుతున్న వైనం. ములుగు జిల్లా వాజేడు మండలం జగన్"
+  },
+  {
+   "id": "2137841274099212679",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తేటగుంట నుంచి రౌతులపూడి రహదారి అధ్వాన్నం\n\nభారీ క్వారీ లారీల రాకపోకలతో తేటగుంట నుంచి రౌతులపూడి వెళ్లే రహదారి పూర్తిగా గుంతలమయమైందని, నిత్యం లేస్తున్న దట్టమైన దుమ్ము ధూళితో స్థానికుల"
+  },
+  {
+   "id": "2137840600330424331",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "రాష్ట్రంలో ఆలయాల రక్షణపై మహంత్ అతిథి మహరాజ్ స్వామి వ్యాఖ్యలు\n\nఆంధ్రప్రదేశ్‌లో ఆలయాల రక్షణ విషయంలో కూటమి ప్రభుత్వంపై మధుర గిరిరాజ్ ఆశ్రమానికి చెందిన మహంత్ అతిథి మహరాజ్ స్వామి విమర్శ"
+  },
+  {
+   "id": "2137833386756673857",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఏపీలో మరోసారి కల్తీపాలు కలకలం\n\nఅంగన్‌వాడీలో పాలు తాగి చిన్నారులకు తీవ్ర అస్వస్థత. గుంటూరులోని ఫాతిమానగర్‌ అంగన్‌వాడీలో కల్తీ పాలు తాగి 8 మంది చిన్నారులకు అస్వస్థత. చిన్నారులకు వాంత"
+  },
+  {
+   "id": "2137832491780018410",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "రాష్ట్రంలో ఎన్డీయే ప్రభుత్వం ఏర్పడిన నాటి నుంచి ఇప్పటి వరకు వివిధ పత్రికల్లో ప్రచురితమైన రైతు ఆత్మహత్యల వార్తల క్లిప్పింగ్స్ ఈ థ్రెడ్‌లో ఉన్నాయి. గతంలో ప్రతిపక్షంలో ఉన్నప్పుడు కౌలు"
+  },
+  {
+   "id": "2137831487621734840",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "వైసిపి నాయకురాలు రేఖ పై అసభ్య పదజాలంతో వాఖ్యలు చేసిన చిత్తూరు ఎమ్మెల్యే గురజాల\n\nసోషల్ మీడియాలో వైరల్ గా మారిన చిత్తూరు ఎమ్మెల్యే  గురజాల జగన్ మోహన్\n\nప్రధాన అనుచరుడు ఆర్.ఎస్ నాయుడు "
+  },
+  {
+   "id": "2137827922773725390",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "నిప్పును మూటగట్టలేరు... నిజాన్ని పాతర వేయలేరు!\n#Rushikonda #YSJaganMark #AndhraNow"
+  },
+  {
+   "id": "2137819081596125304",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "టీడీపీ స‌భ్య‌త్వం కోసం మహిళల పట్ల సీఐ అనుచిత ప్రవర్తన\n\nచిత్తూరు వన్‌టౌన్ సీఐ మహిళలతో అసభ్యకరమైన భాషలో మాట్లాడారని ఆరోపిస్తూ మహిళలు తీవ్ర ఆగ్రహం.\n\n#AndhraPradesh #Chittoor"
+  },
+  {
+   "id": "2137819030442389988",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "\"ఓరోరి యోగి నన్ను కొరికెయ్ రో.. ఓరోరి యోగి నన్ను నమిలెయ్ రో..\"\n\nహోంమంత్రి అనిత‌ నియోజ‌క‌వ‌ర్గంలో పోలీసుల‌ ఆటాపాట‌. DSPని పొగుడుతూ \"ఓ శ్రీనివాస మా గుండెల్లో కొలువున్నావయ్యా నీకు రాక"
+  },
+  {
+   "id": "2137815489069924436",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "శ్రీశైలం సమీపంలో మద్యం, పొగాకు విక్రయాలపై ఆరోపణలు.. విచారణకు విజ్ఞప్తి\n\nశ్రీశైలం క్షేత్ర సమీపంలో తెలంగాణ ఎక్సైజ్ సీల్ ఉన్న మద్యం బాటిళ్లు, సిగరెట్లు అక్రమంగా విక్రయిస్తున్నారని ఓ వ"
+  },
+  {
+   "id": "2137805999356498065",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తుని డంపింగ్ యార్డ్‌లో మంటలు.. పొగతో స్థానికుల ఇబ్బందులు\n\nతుని డంపింగ్ యార్డ్‌లో చెత్తకు నిప్పు అంటుకోవడంతో పొగ వ్యాపించి సమీప కాలనీ వాసులు ఇబ్బంది పడుతున్నారని వీడియోలో పేర్కొన్నా"
+  },
+  {
+   "id": "2137799669048619362",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పార్లమెంటులో తెలుగులో మాట్లాడిన అరకు ఎంపీ డా. తనూజ రాణి\n\nగిరిజనుల భూమిని రక్షించే చట్టాలు కేవలం రికార్డులకే పరిమితం కాకుండా, ప్రతి గిరిజనుడికి తన భూమిపై భద్రత కల్పించాలని ఆమె కోరార"
+  },
+  {
+   "id": "2137798913209856170",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖపట్నం: రుషికొండ భవనాలు, విశాఖ కొండల తవ్వకాలపై కేకే రాజు ప్రెస్‌మీట్\n\nరుషికొండ భవనాలపై వాస్తవాలు, విశాఖ చుట్టూ కొండల తవ్వకాల పరిస్థితిపై విశాఖ జిల్లా వైసీపీ అధ్యక్షుడు కేకే రాజ"
+  },
+  {
+   "id": "2137795538577768561",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:20 లక్షల",
+   "mentions": [],
+   "text": "20 లక్షల ఉద్యోగాల హామీ ఏమైంది? విశాఖలో ఉద్యోగాల పేరుతో భారీ స్కామ్!\n\nకూటమి ప్రభుత్వంలో నిరుద్యోగ యువతకు ఉద్యోగాలు లేకపోగా, ఉద్యోగాల పేరుతో దళారుల చేతిలో మోసపోయే దుస్థితి నెలకొంది. "
+  },
+  {
+   "id": "2137775376764227980",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖపట్నం: గుర్రంపాలెం కొండ తవ్వకాలపై గ్రామస్తుల ఆందోళన\n\nపెందుర్తి మండలం గుర్రంపాలెం గ్రామంలో కొండను తవ్వి వేస్తున్నారని, అధికారులు స్పందించి తవ్వకాలు ఆపాలని స్థానికులు డిమాండ్ చే"
+  },
+  {
+   "id": "2137774650042036516",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Rushikonda Buildings belong to the Andhra Pradesh Government, NOT YS Jagan's personal property!\n\nYSRCP spokesperson Konda Rajiv Gandhi visited the Rushikonda buildings in Visakhapa"
+  },
+  {
+   "id": "2137755014818877601",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖపట్నంలో కొండల తవ్వకాలపై ఆందోళన\n\nవిశాఖ నగర పరిసరాల్లో కొండల తవ్వకాలకు సంబంధించిన దృశ్యాలు సోషల్ మీడియాలో వైరల్ అవుతున్నాయి.\n\n#Visakhapatnam #AndhraPradesh"
+  },
+  {
+   "id": "2137743480587731081",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "దాదాపు అన్ని మతాల్లోనూ ఉండే ఒక కామన్ నమ్మకం ఏమిటంటే… ఈ సృష్టికి, సకల జీవరాశులకు మూలం భగవంతుడే అని.\n\nఅలాంటప్పుడు దేవుడిని కూడా మనుషుల్లాగే ఆలోచించి, మీ అమ్మల దగ్గరకు దేవుడు వచ్చాడా?"
+  },
+  {
+   "id": "2137738374068752711",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "గుడి కట్టినా జగనే\nబడి కట్టినా జగనే\nమెడికల్ కాలేజ్లు కట్టినా జగనే\nఓడ రేవులు కట్టినా జగనే\nచివరికి ప్యాలెస్లు కట్టినా జగనే 🔥\n#YSJaganMark"
+  },
+  {
+   "id": "2137738329344909666",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "చిత్తూరు: జేఎల్ ఉద్యోగోన్నతుల కోసం స్కూల్ అసిస్టెంట్ల ధర్నా\n\n24 ఏళ్లుగా తమకు అన్యాయం జరుగుతోందని, జీవో 223ను తక్షణమే రద్దు చేసి జేఎల్ ప్రమోషన్లు ఇవ్వాలని ఉపాధ్యాయులు డిమాండ్ చేశారు"
+  },
+  {
+   "id": "2137723288264577201",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Humanitarian contributions deserve recognition, but they cannot become a shield against accountability. Respect must be mutual, not selective. https://twitter.com/secular_liberal/s"
+  },
+  {
+   "id": "2137720779294773559",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తమ్ముల ఆర్తనాదాలు ఉన్నాయి 😂😂  https://twitter.com/balakot67767333/status/2137402416547135713"
+  },
+  {
+   "id": "2137708946769018930",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:15.2 లక్షల",
+   "mentions": [],
+   "text": "ఇన్నాళ్లూ ఇన్‌పుట్ సబ్సిడీ ఏమైంది? 🌾\n15.2 లక్షల రైతులకు పంట నష్టం… ఇప్పుడు రివ్యూలో సబ్సిడీ ఇవ్వాలని సీఎం ఆదేశం. రెండున్నరేళ్లుగా సబ్సిడీ రాలేదని YSRCP ఆరోపణ.\nమాటలు కాదు, డబ్బులు క"
+  },
+  {
+   "id": "2137708702983454827",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "YSRCPAmerica"
+   ],
+   "text": "అమెరికాలో వైఎస్సార్సీపీ డిజిటల్ దండయాత్ర… ఎక్స్ వేదికపై సరికొత్త చరిత్ర\n\n@YSRCPAmerica https://telugu.greatandhra.com/politics/andhra-news/ysrcps-digital-offensive-in-america.html"
+  },
+  {
+   "id": "2137702445119946841",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "Oh my illiterate 😭  https://twitter.com/farzlicioustahe/status/2137537726362874156"
+  },
+  {
+   "id": "2137689782524449264",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి; ocr-stats:2,005.61 కోట్లు,7500 కోట్ల,2000 కోట్లు,20.11 కోట్లు",
+   "mentions": [],
+   "text": "రాజధానిపై అప్పుల పద్దు ఇది 👇\n\n#ApDebt"
+  },
+  {
+   "id": "2137647041719456037",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "రుషికొండలో మసాజ్ టేబుల్స్ అంటూ తప్పుడు ప్రచారం.. అసలు అది వాక్-ఇన్ క్లోసెట్ ఐలాండ్!\n\nరుషికొండలో జగన్ ప్రభుత్వ హయాంలో నిర్మించిన అద్భుతమైన ఆర్కిటెక్చర్‌తో కూడిన భవనాల స్థాయిలో చంద్ర"
+  },
+  {
+   "id": "2137634238308421661",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:4,830 కోట్ల,8.5%,1.56 కోట్లు,5 కోట్లు,114 ఎకరాలు,1140 ఎకరాలు",
+   "mentions": [],
+   "text": "వీటి అద్దాలకు ₹4,830 కోట్ల రూపాయిలు 👇\n8.5% వడ్డీకి తెచ్చిన డబ్బులు.\n\nఅద్దాలకు కట్టబోయే వడ్డీ సంవత్సరానికి ₹570.76\n\nఅమరావతి అద్దాలకు ఒక రోజు వడ్డీ = ₹1.56 కోట్లు\n\nచంద్రబాబు గారు చెప"
+  },
+  {
+   "id": "2137632057446539361",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "😂🤣🤣🤣🤣🤣🤣🤣🤣"
+  },
+  {
+   "id": "2137624561302601853",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "UttamKBRS",
+    "RagadaTweets",
+    "Nallabalu1",
+    "rootcausejhon"
+   ],
+   "text": "మురికి సంచుల డబ్బులతో దొరికిపోయి…\n\nపింకీలు తంతే కరకట్ట మీద పడ్డ పచ్చ పిగ్గీలు …\n\nఇప్పుడు నీతులు మాట్లాడుతుంటే కామెడీ\n\nకాక మరేంటి! 😂\n\n@UttamKBRS @RagadaTweets @Nallabalu1 @rootcause"
+  },
+  {
+   "id": "2137623085347917944",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "#WhiteHouseOfIndia\n\nఇంతింతై వటుడింతై అన్న చందంగా!\n\nసాగర తీరాన ఠీవీగా తలెత్తిన రుషికొండ భవనాలు విశాఖకు ఓ ప్రత్యేక ఆకర్షణగా నిలుస్తున్నాయి\n\nకొన్నేళ్ల పాలనలోనే తనదైన ముద్ర వేసి,\n“ఆంధ్"
+  },
+  {
+   "id": "2137621033481802058",
+   "included": true,
+   "categories": [
+    "clipping"
+   ],
+   "reason": "image:short-telugu-clip:134te",
+   "mentions": [],
+   "text": "విశాఖలో ప్రత్యేక ఆకర్షణగా నిలుస్తున్న అద్భుత నిర్మాణాలు! 🔥\n\nరిషికొండ హిల్ నుంచి సిరిపురం జంక్షన్ వరకు విశాఖ అందాన్ని మరింత ప్రత్యేకంగా చాటుతున్న నిర్మాణాలు ఇవిగో!\n\n📍 రిషికొండ శ్రీ "
+  },
+  {
+   "id": "2137619667870945578",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:150 కోట్ల",
+   "mentions": [],
+   "text": "చంద్రబాబు ఫ్యామిలీ తో కలిసి 6 నెలలు హయత్ హోటల్ ప్రెసిడెన్షియల్ సూట్ ఉన్న ఫ్లోర్ మొత్తం బాడక్కు తీసుకొని ఫ్యామిలీ మొత్తం అక్కడే ఉన్నారు. ఈ లెక్కన ఒక ఆంధ్ర సిఎం పక్క రాష్ట్రం లో ఉంటూ"
+  },
+  {
+   "id": "2137615968230838783",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖ కొండల తవ్వకాలపై పర్యావరణవేత్త బొలిశెట్టి సత్యనారాయణ ప్రశ్న\n\nవిశాఖపట్నంలో పలు చోట్ల కొండలను తవ్వుతున్నారని, దీనిపై స్థానిక ఎమ్మెల్యే, పర్యావరణ శాఖ మంత్రి పవన్ కళ్యాణ్ స్పందించ"
+  },
+  {
+   "id": "2137614852306936247",
+   "included": true,
+   "categories": [
+    "video",
+    "data"
+   ],
+   "reason": "native-video; text-stats:100 కోట్లు,₹100",
+   "mentions": [],
+   "text": "చంద్రబాబు సీఎం అయిన తొలి ఏడాదిలోనే ఇల్లు, గెస్ట్ హౌస్‌లు, ఆఫీసులు, హెలికాప్టర్‌ల కోసం దాదాపు ₹100 కోట్లు ఖర్చు చేసినప్పుడు నోరెత్తని పచ్చ మందకు ఇప్పుడు ప్రశ్నించే హక్కు ఎక్కడిది?\n\n"
+  },
+  {
+   "id": "2137613712618119594",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "తిరుమలలో 15,000 మంది VIPలు ఎక్కడినుంచి వచ్చారు? 🤔\n\nAP, TG ఎమ్మెల్యేలు, ఎమ్మెల్సీలు, జడ్జీలు, IASలు అందరూ కలిపినా 500 దాటరు.. మరి రోజుకు వేలాది VIPలు ఎవరు? భక్తులు అల్లాడుతుంటే ఈ పై"
+  },
+  {
+   "id": "2137613459025993782",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విశాఖలోని రుషికొండ భవనాలకు యువత పెడుతున్న పేరు  “ఆంధ్ర వైట్ హౌస్”\n\n#WhiteHouseOfIndia"
+  },
+  {
+   "id": "2137608518421074077",
+   "included": true,
+   "categories": [
+    "data",
+    "clipping"
+   ],
+   "reason": "image:ocr-stats:30 Crore,Rs 30,₹20; image:dense-text:254c/12l; table-digits:31; image:ocr-stats:45 crore,Rs 45; text-stats:50 లక్షల,150 కోట్ల",
+   "mentions": [],
+   "text": "ఇది కాకుండా కొంప పడగొట్టి కడుతున్న టైం లో ఫ్యామిలీ తో కలిసి 6 నెలలు హయత్ హోటల్ ప్రెసిడెన్షియల్ సూట్ ఉన్న ఫ్లోర్ మొత్తం బాడక్కు తీసుకొని ఫ్యామిలీ మొత్తం అక్కడే ఉన్నారు. దాని విలువ ర"
+  },
+  {
+   "id": "2137607012607271215",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "ఎవడు ఇచ్చాడు లోకేష్ గాడు ఇచ్చాడా 🤣\n\nఇది పార్టీ లో అతనికి ఉన్న గౌరవం 😂😂"
+  },
+  {
+   "id": "2137605780660457814",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "హోంమంత్రి అనిత ఇలాకాలో పోలీసుల చిందులు\n\nనర్సీపట్నం డి.ఎస్.పి, ముగ్గురు సీఐలు, ఎస్ఐ చిందులు. సోషల్ మీడియాలో వైరల్ అవుతున్న పాయకరావుపేట పోలీసుల చిందుల వీడియోలు.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2137593418960314658",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "Political Super Star 🔥"
+  },
+  {
+   "id": "2137591910428504282",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "pawankalyan"
+   ],
+   "text": "ఆరోపణులు వస్తేనే క్రమశిక్షణ కమిటీ కి రిఫర్ చేసి లేదా పార్టీ కి దూరంగా ఉండమని చెప్పే @pawankalyan,\n\n CMRF మరియు ప్రమాద భీమా చెక్కులు ఎందరో సీనియర్ నాయకులను కాదు అని సీరియస్ ఆరోపణలు "
+  },
+  {
+   "id": "2137561517650297311",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "హైదరాబాద్ చేరుకున్న మాజీ సీఎం వైయస్ జగన్\n\nఎయిర్ పోర్టులో ఘన స్వాగతం పలికిన అభిమానులు. కాసేపట్లో వైసీపీ ఎంపీ నిరంజన్ రెడ్డి కుమారుడి వివాహ వేడుకకు హాజరు.\n\n#Telangana #Hyderabad"
+  },
+  {
+   "id": "2137546330339696916",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "శ్రీశైలంలో సీల్డ్ వాటర్ బాటిల్‌లో నాచు, పాచి\n\nశ్రీశైలం కొండపై విక్రయిస్తున్న సీల్ తెరవని వాటర్ బాటిల్‌లో మలినాలు ఉన్నాయని భక్తులు ఆగ్రహం వ్యక్తం చేశారు.\n\n#AndhraPradesh"
+  },
+  {
+   "id": "2137515995988369595",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పవన్ కళ్యాణ్ లేని రాజకీయం లేదు.. పవన్ లేకుండా ఏ పార్టీకి పవర్ కూడా రాదు\n\nపవన్ కళ్యాణ్ తల్లిని, భార్యను తిట్టారు.. ఆయ‌న‌కంటే గొప్ప‌వాళ్ల‌మా మ‌నం.. జ‌న‌సేన ఎమ్మెల్యే బొలిశెట్టి ప్రసం"
+  },
+  {
+   "id": "2137481702595563622",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "విజయ డైరీ ఎండీ కొల్లి ఈశ్వర బాబు రాజీనామా\n\nమంత్రుల ఒత్తిడితోనే రాజీనామా చేయించారని వైసీపీ ఆరోపణ. ఛైర్మన్ ఇంకా నిర్ణయం తీసుకోలేదు.\n\n#VijayaDairy #AndhraPradesh"
+  },
+  {
+   "id": "2137477494269739062",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:dense-text:3009c/50l; table-digits:90",
+   "mentions": [],
+   "text": "#YSRCPForHindu 🙏💙🤍💚\nఅభివృద్ధి పేరుతో ఆలయాల ఉనికినే ప్రశ్నార్థకం చేసే పరిస్థితులు రాకూడదు.\n భక్తుల మనోభావాలు, ఆగమ సంప్రదాయాలు, మన సనాతన ధర్మ వారసత్వాన్ని కాపాడటం ప్రభుత్వ బాధ్యత. రా"
+  },
+  {
+   "id": "2137469425884246338",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:masthead:ప్రజాశక్తి; ocr-stats:1,902 కోట్ల,రూ.1,902",
+   "mentions": [],
+   "text": "ముందు సరిగా డబ్బులు ఇవ్వండి  https://twitter.com/JanaSenaParty/status/2136457502657327307"
+  },
+  {
+   "id": "2137457847730352339",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "సూర్యాపేట జిల్లాలో రెండు రోడ్డు ప్ర‌మాదాలు\n\nమునగాల మండలం తాడువాయి వద్ద హైవే- 65పై ఒకే ప్రాంతంలో రెండు వేర్వేరు రోడ్డు ప్రమాదాలు. విజయవాడ నుంచి హైదరాబాద్ వైపు ఆగి ఉన్న లారీని వెనుక "
+  },
+  {
+   "id": "2137457817111892314",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "కుప్పం చిత్రకారుడి నైపుణ్యం\n\nకొబ్బరికాయలో అయ్యప్పస్వామి రూపాన్ని చిత్రీకరించిన కుప్పం చిత్రకళాకారుడు పురుషోత్తం. సోషల్ మీడియా లో వైరల్ గా మారిన వీడియో.\n\n#AndhraPradesh #Chittoor"
+  },
+  {
+   "id": "2137449838019063975",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Telugufeedsite"
+   ],
+   "text": "అనంతపురం: టీడీపీ ఎమ్మెల్యే దగ్గుపాటి ప్రసాద్ అనుచరులు దాడి చేశారని తల్లీకూతుళ్ల ఆరోపణ\n\nరేషన్ షాపును ఎమ్మెల్యే అడ్డుకున్నారని, పోలీసులు పట్టించుకోలేదని బాధితుల ఆరోపణ. ఎమ్మెల్యే స్పం"
+  },
+  {
+   "id": "2137445818147958876",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "https://x.com/i/spaces/1onjgkVQgdKbQB"
+  },
+  {
+   "id": "2137424186695893188",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "పాపం ప్రజలు జగన్ మా సొమ్ముతో మా ప్రాంతాన్ని అభివృద్ధి చేశాడు అని అనుకుంటున్నారు 😂  https://twitter.com/vibeofswetha/status/2137418665926828369"
+  },
+  {
+   "id": "2137422414208471331",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "iTDP_Official"
+   ],
+   "text": "ఒరేయ్ @iTDP_Official పేటీఎం కూలి\n\nబజ్జీ తాత నుంచి బొల్లి నాయుడు వరకి మొదలెట్టి\n\nమేస్తూనే ఉన్నారు కదరా సన్నాసి 🤣\n\nనా దగ్గర 237 పేజీల పుస్తకం ఉంది\n\nచదువుకో రా ఈవీఎం కూలి 🤡\n\n https://"
+  },
+  {
+   "id": "2137418785434771598",
+   "included": true,
+   "categories": [
+    "video"
+   ],
+   "reason": "native-video",
+   "mentions": [],
+   "text": "First send your minister For schooling  https://twitter.com/awinashawii/status/2137387215890375014"
+  },
+  {
+   "id": "2137414170333126914",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Telugufeedsite"
+   ],
+   "text": "మంచిర్యాల: బెల్లంపల్లిలో కారు ప్రమాదం\n\nఏఎంసీ చౌరస్తా వద్ద నడుచుకుంటూ వెళ్తున్న ఇద్దరిపైకి దూసుకెళ్లిన కారు బోల్తా పడింది. ఇద్దరికి గాయాలు. మద్యం మత్తు, అతి వేగమే కారణమని స్థానికులు"
+  },
+  {
+   "id": "2137413970831020274",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Telugufeedsite"
+   ],
+   "text": "నిర్మల్ జిల్లాలో రోడ్డు ప్రమాదం.. ఇద్దరు యువకులు మృతి\n\nభైంసా-బాసర జాతీయ రహదారిపై టిప్పర్ ద్విచక్ర వాహనాన్ని ఢీకొట్టింది. బైక్‌పై వెళ్తున్న ఇద్దరు యువకులు మృతి చెందారు. పూర్తి వివరా"
+  },
+  {
+   "id": "2137387305597796810",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "కట్ చేసి కోసిన బ్రతుకు మనది 🤣\n\nఒక్క లీకేజీ కూడా లేకుండా 3 ఏళ్ళు ఉంది భవనం\n\nమీరు కట్టిన లీకేజీ భవనాలకు తేడా సుస్పష్టం 🤣\n\nఇంకా ట్రై చెయ్యకు భయ్యా 😂😂  https://twitter.com/sbsusa007/st"
+  },
+  {
+   "id": "2137367716193251648",
+   "included": false,
+   "categories": [],
+   "reason": "tagged-tweet",
+   "mentions": [
+    "Telugufeedsite"
+   ],
+   "text": "ఎన్టీఆర్ జిల్లా గుమ్మడిదూరులో ఫ్లెక్సీల వివాదం\n\nపెనుగంచిప్రోలు మండలంలో వైసీపీ ఫ్లెక్సీలను గుర్తుతెలియని వ్యక్తులు చించివేశారు. వైసీపీ నేతల ఆగ్రహం; ఉద్రిక్తత తలెత్తకుండా భారీ పోలీస్"
+  },
+  {
+   "id": "2137355673742573735",
+   "included": true,
+   "categories": [
+    "clipping",
+    "data"
+   ],
+   "reason": "image:document:government of andhra pradesh; ocr-stats:16.40 Crores,Rs.16.40; text-stats:16.40 Crores,Rs. 16.40",
+   "mentions": [],
+   "text": "The heading itself clearly states\n\n“Administrative Sanction for Rs. 16.40 Crores.”\n\nParagraph 4 explicitly states that the Government accords administrative sanction.\n\n also Refer "
+  },
+  {
+   "id": "2137348183256699326",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "స్కూల్ పిక్నిక్‌కి వెళ్లిన పిల్లలు… తిరిగి రాలేదు 💔\nపూతిగుంట జలాశయంలో మునిగి ఇద్దరు పదో తరగతి విద్యార్థులు మృతి (అమలాపురం స్కూల్ ట్రిప్).\nపిల్లల్ని నీళ్ల దగ్గరకు తీసుకెళ్తే పర్యవేక"
+  },
+  {
+   "id": "2137347744326938907",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "రోజుల తరబడి క్యూలో భక్తులు… చివరికి బిస్కెట్ ప్యాకెట్ల కోసం చేతులు చాచాలా? 🙏\n\nవైకుంఠ ఏకాదశి ఏర్పాట్లలో ప్రభుత్వం విఫలమైంది, సామాన్య భక్తులకు అవమానం అని జగన్ విమర్శ.\n\nSource: New In"
+  },
+  {
+   "id": "2137345981129642211",
+   "included": false,
+   "categories": [],
+   "reason": "not-video-clipping-or-data",
+   "mentions": [],
+   "text": "విజయ డెయిరీ రైతులదా… హెరిటేజ్ కోసమా? 🥛\n\nMD రాజీనామా బలవంతంగా చేయించారని, పాల సేకరణ ధర పెంపు నిర్ణయం ఆగిపోయిందని YSRCP నేత కైలే అనిల్ కుమార్ ఆరోపణ.\n\nSource: Deccan Chronicle\nhttps:/"
+  },
+  {
+   "id": "2137345947860373563",
+   "included": true,
+   "categories": [
+    "data"
+   ],
+   "reason": "text-stats:రూ.50",
+   "mentions": [],
+   "text": "లక్ష రూపాయల పశువు… రూ.50 వేలకే అమ్ముకుంటున్న రైతు!\n\nఅనంతపురంలో పశుగ్రాసం కొరతతో పశువులు కబేళాలకు వెళ్తున్నాయి, ప్రభుత్వం వెంటనే ఆదుకోవాలని మాజీ మంత్రి శైలజానాథ్ డిమాండ్.\n\nSource: H"
+  },
   {
    "id": "2137331226901885361",
    "included": true,
